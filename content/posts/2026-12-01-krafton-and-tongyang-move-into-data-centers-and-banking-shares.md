@@ -19,7 +19,9 @@ Krafton’s planned share purchase adds an infrastructure investment to its busi
 
 ## Tongyang’s stake in Woori
 
-Tongyang’s planned purchase would give it a stake in Seoul-based Woori Financial Group. Woori recorded net profit of 3.14 trillion won in 2025. That figure provides context for the company Tongyang is investing in; it does not indicate what return Tongyang will earn from the shares.
+Tongyang’s planned purchase would give it a stake in Seoul-based Woori Financial Group. Woori reported 2025 net profit attributable to its shareholders of 3.12 trillion won, according to its annual report filed with DART. That figure provides context for the company Tongyang is investing in; it does not indicate what return Tongyang will earn from the shares.
+
+*Correction (2026-12-01): An earlier version cited Woori’s 2025 net profit as 3.14 trillion won without a source. The figure has been updated from its annual report filed with DART.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers
@@ -31,7 +33,7 @@ Tongyang’s planned purchase would give it a stake in Seoul-based Woori Financi
 | Operating margin (DART filing) — KRAFTON, Inc. | Operating profit ÷ revenue (latest filed report) | 23.16% | Q3 2026 |
 
 <details class="sources">
-<summary>Sources (6) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (7) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20261201146600008">Yonhap News Agency</a>, 2026-12-01</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261201128900008">Yonhap News Agency</a>, 2026-12-01</li>
@@ -39,6 +41,7 @@ Tongyang’s planned purchase would give it a stake in Seoul-based Woori Financi
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800529">DART (Financial Supervisory Service)</a>, 2026-12-01</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800459">DART (Financial Supervisory Service)</a>, 2026-12-01</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001814">DART (Financial Supervisory Service)</a>, 2026-11-16</li>
+<li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001235">DART (Financial Supervisory Service)</a>, 2026-03-13</li>
 </ul>
 <p>출처: 금융감독원 전자공시시스템(DART)</p>
 </details>

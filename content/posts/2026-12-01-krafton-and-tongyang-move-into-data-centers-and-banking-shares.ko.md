@@ -19,7 +19,9 @@ og_image: "images/posts/krafton-and-tongyang-move-into-data-centers-and-banking-
 
 ## 동양의 우리금융지주 지분 투자
 
-동양은 서울에 본사를 둔 우리금융지주의 지분을 취득할 계획이다. 우리금융지주의 2025년 순이익은 3조 1400억 원이었다. 이는 동양이 투자하려는 기업의 실적이며, 동양이 해당 지분에서 얻을 수익을 뜻하지는 않는다.
+동양은 서울에 본사를 둔 우리금융지주의 지분을 취득할 계획이다. 우리금융지주가 공시한 2025년 사업보고서에 따르면 지배기업 소유주 귀속 당기순이익은 3조 1243억 원이었다. 이는 동양이 투자하려는 기업의 실적이며, 동양이 해당 지분에서 얻을 수익을 뜻하지는 않는다.
+
+*정정(2026-12-01): 처음 게시된 글은 우리금융지주의 2025년 순이익을 출처 없이 3조 1400억 원으로 적었다. 공시된 사업보고서 값으로 고쳤다.*
 
 <!-- syndicator:derived-data -->
 ## 데이터로 보기
@@ -31,7 +33,7 @@ og_image: "images/posts/krafton-and-tongyang-move-into-data-centers-and-banking-
 | 영업이익률(DART 공시) — 크래프톤 | 영업이익 ÷ 매출액(최근 공시 기준) | 23.16% | Q3 2026 |
 
 <details class="sources">
-<summary>Sources (6) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (7) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20261201146600008">Yonhap News Agency</a>, 2026-12-01</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261201128900008">Yonhap News Agency</a>, 2026-12-01</li>
@@ -39,6 +41,7 @@ og_image: "images/posts/krafton-and-tongyang-move-into-data-centers-and-banking-
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800529">DART (Financial Supervisory Service)</a>, 2026-12-01</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800459">DART (Financial Supervisory Service)</a>, 2026-12-01</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001814">DART (Financial Supervisory Service)</a>, 2026-11-16</li>
+<li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260313001235">DART (Financial Supervisory Service)</a>, 2026-03-13</li>
 </ul>
 <p>출처: 금융감독원 전자공시시스템(DART)</p>
 </details>
