@@ -11,17 +11,19 @@ news: {"dateline": null, "source_names": ["rss_hitnews", "rss_chosunbiz"], "sour
 og_image: "images/posts/celltrion-reports-similar-drug-behavior-for-herceptin-injection-rival.jpg"
 ---
 
-Celltrion says its under-the-skin version of the breast cancer drug trastuzumab showed drug characteristics similar to Roche’s Herceptin injection in an early clinical trial. The finding supports further development of CT-P6 SC, but it does not establish that the two treatments work equally well for patients.
+Celltrion says CT-P6 SC, an under-the-skin version of its trastuzumab biosimilar Herzuma, matched Roche’s subcutaneous Herceptin on the main drug-exposure measures in a phase 1 trial. The trial enrolled healthy volunteers, so it shows how the two products behave in the body, not whether they treat breast cancer equally well.
 
 ## What the trial compared
 
-Celltrion presented the results at the ESMO Asia oncology congress in Singapore. The trial compared CT-P6 SC with the under-the-skin form of Herceptin in healthy adult men, rather than in people receiving breast cancer treatment.
+Celltrion presented the results as a poster at ESMO Asia 2026, held in Singapore on December 4–6. The trial split 200 healthy adult men into two groups, one given CT-P6 SC and the other the subcutaneous form of Herceptin, and followed them for 64 days after dosing.
 
-That distinction matters: a comparison of how a drug behaves after injection cannot, on its own, show whether patients have the same treatment outcomes.
+According to the company, CT-P6 SC met the pharmacokinetic equivalence criteria set before the trial on both primary endpoints: peak blood concentration (Cmax) and total exposure over time (AUC). No serious adverse events were reported, and safety and immune-response results were similar to those of the reference product.
+
+These are blood-level measures taken in healthy men. On their own, they do not show that patients will have the same treatment outcomes.
 
 ## What comes next
 
-The reported similarity gives Celltrion a basis to advance the product’s development. Evidence from patients will be needed to assess its clinical performance as a treatment option.
+The new form relies on Celltrion’s in-house hyaluronidase platform. Hyaluronidase is an enzyme that briefly breaks down hyaluronic acid under the skin, which lets a drug normally given by intravenous infusion be injected under the skin instead. Celltrion says it has been seeking marketing approval in Europe, South Korea and other markets since the first half of 2026 on the basis of these results, and plans to roll out the product globally as approvals come through.
 
 <!-- syndicator:derived-data -->
 ## By the Numbers
