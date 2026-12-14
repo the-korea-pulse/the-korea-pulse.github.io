@@ -7,7 +7,7 @@ slug: "twelve-seoul-apartment-sales-hit-three-year-highs-in-a-single-day-of-fili
 keywords: ["서울 아파트 실거래가", "국토교통부 실거래 신고", "노원구 아파트", "강남 아파트", "3년 최고가", "주택시장"]
 categories: ["Policy & Regulation"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "gov_press_mofe"], "source_urls": ["https://www.mk.co.kr/news/realestate/12157073", "https://www.mk.co.kr/news/realestate/12157070", "https://www.mk.co.kr/news/realestate/12157068", "https://www.mk.co.kr/news/realestate/12157067", "https://www.mk.co.kr/news/realestate/12157064", "https://www.mk.co.kr/news/realestate/12157075", "https://www.mk.co.kr/news/realestate/12157065", "https://www.mk.co.kr/news/realestate/12157066", "https://www.mk.co.kr/news/realestate/12157071", "https://www.mk.co.kr/news/realestate/12157063", "https://www.mk.co.kr/news/realestate/12157069", "https://www.mk.co.kr/news/realestate/12157074", "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079323"], "issue_cluster_id": "c-9c3f5ae9fcb0"}
+news: {"dateline": null, "source_names": ["rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "gov_press_mofe"], "source_urls": ["https://www.mk.co.kr/news/realestate/12157073", "https://www.mk.co.kr/news/realestate/12157070", "https://www.mk.co.kr/news/realestate/12157068", "https://www.mk.co.kr/news/realestate/12157067", "https://www.mk.co.kr/news/realestate/12157064", "https://www.mk.co.kr/news/realestate/12157075", "https://www.mk.co.kr/news/realestate/12157065", "https://www.mk.co.kr/news/realestate/12157066", "https://www.mk.co.kr/news/realestate/12157071", "https://www.mk.co.kr/news/realestate/12157063", "https://www.mk.co.kr/news/realestate/12157069", "https://www.mk.co.kr/news/realestate/12157074", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079323"], "issue_cluster_id": "c-9c3f5ae9fcb0"}
 og_image: "images/posts/twelve-seoul-apartment-sales-hit-three-year-highs-in-a-single-day-of-filings.jpg"
 ---
 
@@ -61,7 +61,7 @@ og_image: "images/posts/twelve-seoul-apartment-sales-hit-three-year-highs-in-a-s
 <li><a href="https://www.mk.co.kr/news/realestate/12157063">Maeil Business Newspaper</a>, 2026-09-19</li>
 <li><a href="https://www.mk.co.kr/news/realestate/12157069">Maeil Business Newspaper</a>, 2026-09-19</li>
 <li><a href="https://www.mk.co.kr/news/realestate/12157074">Maeil Business Newspaper</a>, 2026-09-19</li>
-<li><a href="http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079323">Ministry of Economy and Finance</a>, 2026-09-11</li>
+<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079323">Ministry of Economy and Finance</a>, 2026-09-11</li>
 </ul>
 <p>출처: 재정경제부 보도자료, 공공누리 제1유형</p>
 </details>

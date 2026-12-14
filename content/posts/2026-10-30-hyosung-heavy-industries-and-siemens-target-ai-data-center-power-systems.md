@@ -7,7 +7,7 @@ slug: "hyosung-heavy-industries-and-siemens-target-ai-data-center-power-systems"
 keywords: ["Hyosung Heavy Industries", "Siemens", "AI data centers", "digital power infrastructure"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_mk", "dart_disclosure", "gov_press_mofe"], "source_urls": ["https://www.yna.co.kr/view/AKR20261030114800003", "https://www.mk.co.kr/news/stock/12191539", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030800927", "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079712"], "issue_cluster_id": "c-f3ca793b9e81"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_mk", "dart_disclosure", "gov_press_mofe"], "source_urls": ["https://www.yna.co.kr/view/AKR20261030114800003", "https://www.mk.co.kr/news/stock/12191539", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030800927", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079712"], "issue_cluster_id": "c-f3ca793b9e81"}
 og_image: "images/posts/hyosung-heavy-industries-and-siemens-target-ai-data-center-power-systems.jpg"
 ---
 
@@ -36,7 +36,7 @@ Hyosung Heavy Industries enters the effort after a stronger filed quarter. In it
 <li><a href="https://www.yna.co.kr/view/AKR20261030114800003">Yonhap News Agency</a>, 2026-10-30</li>
 <li><a href="https://www.mk.co.kr/news/stock/12191539">Maeil Business Newspaper</a>, 2026-10-30</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030800927">DART (Financial Supervisory Service)</a>, 2026-10-30</li>
-<li><a href="http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079712">Ministry of Economy and Finance</a>, 2026-10-20</li>
+<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079712">Ministry of Economy and Finance</a>, 2026-10-20</li>
 </ul>
 <p>출처: 금융감독원 전자공시시스템(DART) 출처: 재정경제부 보도자료, 공공누리 제1유형</p>
 </details>
