@@ -3,7 +3,7 @@ baseURL = "https://pulse.koreasignals.com/"
 title = "The Korea Pulse"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
-languageCode = "en-US"
+locale = "en-US"
 enableRobotsTXT = true
 timeZone = "Asia/Seoul"
 
@@ -98,7 +98,7 @@ timeZone = "Asia/Seoul"
   websubhub      = "https://pubsubhubbub.appspot.com/"
   googleprune    = true  # 축 A 없는 글은 구글에만 noindex·사이트맵 제외(테마 is-google-pruned.html). false로 되돌리면 원복
   disclaimer     = true  # 금융(YMYL) — 기사 하단 투자 면책(테마 partials/disclaimer.html, §0-69)
-  description    = "Analysis of Korea’s economy, markets and public policy using Korean market and disclosure data, with links to the underlying sources."
+  description    = "Analysis of Korea’s economy, markets and policy from disclosure and market data."
   og_site_name   = "The Korea Pulse"
   og_locale      = "en_US"
   logo           = "/brand/wordmark.svg"

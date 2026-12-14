@@ -2,7 +2,7 @@
 title: "About The Korea Pulse"
 date: 2026-07-07
 media_type: "webpage"
-description: "About The Korea Pulse — English-language analysis of Korea's economy, markets, and policy, with our editorial and AI-use policy."
+description: "About The Korea Pulse: English analysis of Korea’s economy, markets and policy."
 ---
 
 [한국어 안내](#ko)
