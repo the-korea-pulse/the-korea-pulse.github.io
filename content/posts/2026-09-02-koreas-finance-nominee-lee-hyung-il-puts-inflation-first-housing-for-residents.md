@@ -7,7 +7,7 @@ slug: "koreas-finance-nominee-lee-hyung-il-puts-inflation-first-housing-for-resi
 keywords: ["Lee Hyung-il", "South Korea finance minister", "inflation", "Chuseok price measures", "housing policy", "Ministry of Finance and Economy"]
 categories: ["Policy & Regulation"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "gov_press_mofe", "gov_press_mofe", "gov_press_mofe", "gov_press_mofe"], "source_urls": ["https://www.yna.co.kr/view/AKR20260902109600011", "https://www.yna.co.kr/view/AKR20260902088100002", "https://www.yna.co.kr/view/AKR20260902085000002", "https://www.yna.co.kr/view/AKR20260831112400011", "https://www.yna.co.kr/view/AKR20260902086200002", "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079187", "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079191", "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079168", "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079164"], "issue_cluster_id": "c-d8dcf00472f5"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "gov_press_mofe", "gov_press_mofe", "gov_press_mofe", "gov_press_mofe"], "source_urls": ["https://www.yna.co.kr/view/AKR20260902109600011", "https://www.yna.co.kr/view/AKR20260902088100002", "https://www.yna.co.kr/view/AKR20260902085000002", "https://www.yna.co.kr/view/AKR20260831112400011", "https://www.yna.co.kr/view/AKR20260902086200002", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079187", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079191", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079168", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079164"], "issue_cluster_id": "c-d8dcf00472f5"}
 og_image: "images/posts/koreas-finance-nominee-lee-hyung-il-puts-inflation-first-housing-for-residents.jpg"
 ---
 
@@ -50,10 +50,10 @@ Lee's agenda now moves to the confirmation process, where lawmakers will press h
 <li><a href="https://www.yna.co.kr/view/AKR20260902085000002">Yonhap News Agency</a>, 2026-09-02</li>
 <li><a href="https://www.yna.co.kr/view/AKR20260831112400011">Yonhap News Agency</a>, 2026-08-31</li>
 <li><a href="https://www.yna.co.kr/view/AKR20260902086200002">Yonhap News Agency</a>, 2026-09-02</li>
-<li><a href="http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079187">Ministry of Economy and Finance</a>, 2026-09-01</li>
-<li><a href="http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079191">Ministry of Economy and Finance</a>, 2026-09-01</li>
-<li><a href="http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079168">Ministry of Economy and Finance</a>, 2026-08-30</li>
-<li><a href="http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079164">Ministry of Economy and Finance</a>, 2026-08-28</li>
+<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079187">Ministry of Economy and Finance</a>, 2026-09-01</li>
+<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079191">Ministry of Economy and Finance</a>, 2026-09-01</li>
+<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079168">Ministry of Economy and Finance</a>, 2026-08-30</li>
+<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079164">Ministry of Economy and Finance</a>, 2026-08-28</li>
 </ul>
 <p>출처: 재정경제부 보도자료, 공공누리 제1유형</p>
 </details>

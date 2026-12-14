@@ -7,7 +7,7 @@ slug: "oecd-and-adb-raise-south-koreas-2026-growth-outlook"
 keywords: ["한국 경제", "경제성장률 전망", "OECD", "아시아개발은행", "반도체 수출"]
 categories: ["Policy & Regulation"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_mk", "gov_press_mofe", "gov_press_mofe"], "source_urls": ["https://www.yna.co.kr/view/AKR20260923030400002", "https://www.yna.co.kr/view/AKR20260923144200002", "https://www.mk.co.kr/news/economy/12160553", "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079441", "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079440"], "issue_cluster_id": "c-11eba32ab3c8"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_mk", "gov_press_mofe", "gov_press_mofe"], "source_urls": ["https://www.yna.co.kr/view/AKR20260923030400002", "https://www.yna.co.kr/view/AKR20260923144200002", "https://www.mk.co.kr/news/economy/12160553", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079441", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079440"], "issue_cluster_id": "c-11eba32ab3c8"}
 og_image: "images/posts/oecd-and-adb-raise-south-koreas-2026-growth-outlook.jpg"
 ---
 
@@ -34,8 +34,8 @@ ADB는 한국의 2027년 성장률을 **2.3%**, OECD는 **2.6%**로 전망했다
 <li><a href="https://www.yna.co.kr/view/AKR20260923030400002">Yonhap News Agency</a>, 2026-09-23</li>
 <li><a href="https://www.yna.co.kr/view/AKR20260923144200002">Yonhap News Agency</a>, 2026-09-23</li>
 <li><a href="https://www.mk.co.kr/news/economy/12160553">Maeil Business Newspaper</a>, 2026-09-23</li>
-<li><a href="http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079441">Ministry of Economy and Finance</a>, 2026-09-23</li>
-<li><a href="http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079440">Ministry of Economy and Finance</a>, 2026-09-23</li>
+<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079441">Ministry of Economy and Finance</a>, 2026-09-23</li>
+<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079440">Ministry of Economy and Finance</a>, 2026-09-23</li>
 </ul>
 <p>출처: 재정경제부 보도자료, 공공누리 제1유형</p>
 </details>

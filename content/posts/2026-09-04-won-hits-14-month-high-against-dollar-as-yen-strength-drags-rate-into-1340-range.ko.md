@@ -7,7 +7,7 @@ slug: "won-hits-14-month-high-against-dollar-as-yen-strength-drags-rate-into-134
 keywords: ["원·달러 환율", "엔화 강세", "네고 물량", "외환시장 개입", "원화 강세"]
 categories: ["Policy & Regulation"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_mydaily_music", "rss_yna_econ", "gov_press_mofe", "gov_press_mofe"], "source_urls": ["https://www.yna.co.kr/view/AKR20260904117600002", "https://www.yna.co.kr/view/AKR20260904124900002", "https://www.mydaily.co.kr/page/view/2026082713260939835", "https://www.yna.co.kr/view/AKR20260903139100002", "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079187", "http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079164"], "issue_cluster_id": "c-554ffe7598a8"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_mydaily_music", "rss_yna_econ", "gov_press_mofe", "gov_press_mofe"], "source_urls": ["https://www.yna.co.kr/view/AKR20260904117600002", "https://www.yna.co.kr/view/AKR20260904124900002", "https://www.mydaily.co.kr/page/view/2026082713260939835", "https://www.yna.co.kr/view/AKR20260903139100002", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079187", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079164"], "issue_cluster_id": "c-554ffe7598a8"}
 og_image: "images/posts/won-hits-14-month-high-against-dollar-as-yen-strength-drags-rate-into-1340-range.jpg"
 ---
 
@@ -41,8 +41,8 @@ og_image: "images/posts/won-hits-14-month-high-against-dollar-as-yen-strength-dr
 <li><a href="https://www.yna.co.kr/view/AKR20260904124900002">Yonhap News Agency</a>, 2026-09-04</li>
 <li><a href="https://www.mydaily.co.kr/page/view/2026082713260939835">MyDaily (Music)</a>, 2026-08-27</li>
 <li><a href="https://www.yna.co.kr/view/AKR20260903139100002">Yonhap News Agency</a>, 2026-09-03</li>
-<li><a href="http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079187">Ministry of Economy and Finance</a>, 2026-09-01</li>
-<li><a href="http://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079164">Ministry of Economy and Finance</a>, 2026-08-28</li>
+<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079187">Ministry of Economy and Finance</a>, 2026-09-01</li>
+<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079164">Ministry of Economy and Finance</a>, 2026-08-28</li>
 </ul>
 <p>출처: 재정경제부 보도자료, 공공누리 제1유형</p>
 </details>
