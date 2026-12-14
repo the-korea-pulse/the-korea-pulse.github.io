@@ -3,7 +3,7 @@ baseURL = "https://pulse.koreasignals.com/"
 title = "The Korea Pulse"
 defaultContentLanguage = "en"
 defaultContentLanguageInSubdir = false
-languageCode = "en-US"
+locale = "en-US"
 enableRobotsTXT = true
 timeZone = "Asia/Seoul"
 
