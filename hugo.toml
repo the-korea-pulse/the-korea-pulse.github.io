@@ -36,6 +36,14 @@ timeZone = "Asia/Seoul"
       name   = "Privacy"
       pageRef = "/privacy/"
       weight = 5
+    [languages.en.params]
+      home_title = "The Korea Pulse — Korea Economy, Markets & Policy Analysis"
+    [languages.en.params.category_descriptions]
+      "corporate--governance" = "Analysis of Korean corporate governance, M&A, shareholder votes, and regulatory filings from DART disclosures and official records."
+      "markets--stocks" = "Coverage of South Korea's equity, bond, and currency markets, KOSPI and KOSDAQ trends, and capital flows backed by market data."
+      "pharma--bio" = "Reporting and data analysis on Korean pharmaceutical and biotech companies, clinical pipelines, licensing deals, and MFDS approvals."
+      "policy--regulation" = "Analysis of South Korean economic policy, Bank of Korea monetary decisions, financial regulations, and government ministry releases."
+      "trade--industry" = "Coverage of Korea's export sectors, semiconductors, shipbuilding, energy, and industrial supply chains grounded in official statistics."
   [languages.ko]
     label = "한국어"
     weight = 2
@@ -48,6 +56,7 @@ timeZone = "Asia/Seoul"
       pageRef = "/categories/"
       weight = 2
     [languages.ko.params]
+      home_title = "The Korea Pulse — 한국 경제·시장·정책 분석"
       label_byline = "편집 책임"
       author_url = "https://pulse.koreasignals.com/editorial-standards/#ko"
       # F4/B-5: ko 전용 소셜 메타 — 없으면 영문 description + og:locale=en_US가
@@ -61,6 +70,7 @@ timeZone = "Asia/Seoul"
       date_format              = "2006년 1월 2일"
       label_ai_image           = "AI 생성 이미지"
       label_all_categories     = "← 모든 카테고리"
+      label_all_keywords       = "← 모든 키워드"
       label_categories         = "카테고리"
       label_categories_desc    = "카테고리별 기사를 살펴보세요."
       label_count_suffix       = "개 기사"
@@ -91,6 +101,27 @@ timeZone = "Asia/Seoul"
       "policy--regulation" = "정책·규제"  # Policy & Regulation
       "trade--industry" = "무역·산업"  # Trade & Industry
 
+    [languages.ko.params.category_descriptions]
+      "corporate--governance" = "한국 기업의 지배구조·인수합병·주주총회와 전자공시(DART) 주요 공시를 분석합니다."
+      "markets--stocks" = "코스피·코스닥·채권·외환 등 한국 금융시장 흐름과 자금 동향을 자료로 분석합니다."
+      "pharma--bio" = "한국 제약·바이오 기업의 임상·기술이전·식약처 인허가와 공시를 분석합니다."
+      "policy--regulation" = "한국은행 통화정책·금융규제·정부 경제정책과 부처 보도자료를 분석합니다."
+      "trade--industry" = "반도체·조선·에너지 등 한국 주력 산업과 수출·공급망 동향을 통계로 분석합니다."
+
+    # ko 판에는 별도 번역 파일이 없는 신뢰·정책 페이지를 한국어 섹션 앵커로 푸터에 연결한다(E-E-A-T).
+    [[languages.ko.params.footer_fallback_links]]
+      label = "소개"
+      url   = "/about/#ko"
+    [[languages.ko.params.footer_fallback_links]]
+      label = "편집 원칙"
+      url   = "/editorial-standards/#ko"
+    [[languages.ko.params.footer_fallback_links]]
+      label = "연락처"
+      url   = "/contact/#ko"
+    [[languages.ko.params.footer_fallback_links]]
+      label = "개인정보처리방침"
+      url   = "/privacy/"
+
 # 홈에서 검색 색인(index.json) + LLM 인덱스(llms.txt) 생성 — media-hugo-shared 모듈 소비
 [outputs]
   home = ["HTML", "RSS", "JSON", "llms"]
@@ -106,6 +137,8 @@ timeZone = "Asia/Seoul"
   tier           = "B"
   websubhub      = "https://pubsubhubbub.appspot.com/"
   googleprune    = true  # 축 A 없는 글은 구글에만 noindex·사이트맵 제외(테마 is-google-pruned.html). false로 되돌리면 원복
+  noindex_keywords = true  # 자동 부여 키워드 중복 아카이브의 크롤 예산 분산 방지(noindex,follow)
+  noindex_section_posts = true  # 홈 피드와 중복되고 내부 유입이 없는 /posts/ 섹션 루트 제외(noindex,follow)
   disclaimer     = true  # 금융(YMYL) — 기사 하단 투자 면책(테마 partials/disclaimer.html, §0-69)
   description    = "Analysis of Korea’s economy, markets and public policy using Korean market and disclosure data, with links to the underlying sources."
   og_site_name   = "The Korea Pulse"
@@ -140,6 +173,7 @@ timeZone = "Asia/Seoul"
   label_recent              = "Recent Articles"
   label_categories          = "Categories"
   label_all_categories      = "← All Categories"
+  label_all_keywords        = "← All Keywords"
   label_related             = "Related Articles"
   label_no_posts            = "No articles in this category."
   label_count_suffix        = " articles"
