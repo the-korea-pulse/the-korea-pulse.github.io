@@ -15,7 +15,7 @@ Kumyang Green Power plans to acquire 160,000 shares in Gangdong Green Energy for
 
 ## Purchase terms and future commitments
 
-Kumyang Green Power’s board approved the purchase on December 16, 2026. The shares are existing common stock held by 이에스디홀딩스, and Kumyang Green Power plans to pay in cash from its own funds in installments under the contract.
+Kumyang Green Power’s board approved the purchase on December 16, 2026. The shares are existing common stock bought from a current shareholder, and Kumyang Green Power plans to pay in cash from its own funds in installments under the contract.
 
 The filing also says Kumyang Green Power may have to make further contributions in line with its stake under shareholder and investor agreements. The stated purchase amount therefore may not represent its full eventual commitment to the project.
 
