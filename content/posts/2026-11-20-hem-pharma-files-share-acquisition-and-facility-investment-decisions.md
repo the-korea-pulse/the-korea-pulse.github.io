@@ -2,7 +2,7 @@
 title: "HEM Pharma files share acquisition and facility investment decisions"
 date: "2026-11-20"
 draft: false
-description: "HEM Pharma has filed decisions on a share acquisition and facility investment, but their financial scale has not been confirmed."
+description: "HEM Pharma will pay 2.184 billion won to take full ownership of Nice Health Device and invest 1.305 billion won in production equipment."
 slug: "hem-pharma-files-share-acquisition-and-facility-investment-decisions"
 keywords: ["HEM Pharma", "share acquisition", "facility investment", "DART"]
 categories: ["Corporate & Governance"]
@@ -11,15 +11,19 @@ news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_y
 og_image: "images/posts/hem-pharma-files-share-acquisition-and-facility-investment-decisions.jpg"
 ---
 
-HEM Pharma has filed a decision to acquire shares in another company and a separate disclosure concerning new facility investment. The filings establish those two actions, but the transaction terms and investment amount needed to assess their scale were not available.
+HEM Pharma decided on Nov. 20 to pay 2,184,000,000 won in cash for more shares of its subsidiary Nice Health Device Corp. and, separately, to invest 1.305 billion won in new production equipment. The sums equal 34.97% and 20.90% of the company’s equity.
 
 ## What the filings establish
 
-The share acquisition filing records a corporate decision; it does not establish that the purchase has been completed. The facility investment filing is a separate disclosure. Without its budget and timetable, its effect on future spending cannot be quantified.
+The share deal covers 280,000 redeemable convertible preferred shares bought from an individual holder. It would give HEM Pharma all 660,000 shares of the company, which the filing describes as a financial investment business established in 2026. Closing is expected on Dec. 9; the filing records a decision, not a completed purchase.
+
+The equipment plan covers a 200-kilogram freeze dryer, a centrifuge and changes to the fermenter of a 2,000-liter media preparation tank, with connected equipment. It runs from Nov. 20 to May 31, 2027, and the company expects better raw-material productivity and quality and lower production costs.
 
 ## Financial context
 
-Figures derived from HEM Pharma’s regulatory filing show revenue growth of +269.06% from Q3 2025 to Q3 2026 and an operating margin of −9.64% in Q3 2026. Those figures describe the company’s reported operating performance. How either decision will be funded, or how it will affect that performance, could not be confirmed.
+Figures derived from HEM Pharma’s regulatory filing show revenue growth of +269.06% from Q3 2025 to Q3 2026 and an operating margin of −9.64% in Q3 2026. Those figures describe the company’s reported operating performance. The share purchase is to be paid in cash. The filings do not say how the equipment will be funded or how either decision will affect that performance.
+
+*Correction (2026-12-23): An earlier version said the transaction terms and investment amount were not available and described a purchase of shares in another company. The Nov. 20 filings state both, and the company being acquired is already a subsidiary.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

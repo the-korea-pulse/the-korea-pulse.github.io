@@ -1,8 +1,8 @@
 ---
-title: "Krafton and Tongyang move into data centers and banking shares"
+title: "Krafton funds a data center unit while Tongyang receives Woori shares"
 date: "2026-12-01"
 draft: false
-description: "Krafton plans to buy shares in an AI data center operator, while Tongyang is acquiring a stake in Woori Financial Group."
+description: "Krafton will put 250 billion won into a new AI data center subsidiary, while Tongyang receives Woori Financial shares from a fund liquidation."
 slug: "krafton-and-tongyang-move-into-data-centers-and-banking-shares"
 keywords: ["Krafton", "Krafton Grid", "Tongyang", "Woori Financial Group", "Korean stocks"]
 categories: ["Corporate & Governance"]
@@ -11,17 +11,21 @@ news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "dart_
 og_image: "images/posts/krafton-and-tongyang-move-into-data-centers-and-banking-shares.jpg"
 ---
 
-Krafton plans to acquire shares in AI data center operator Krafton Grid, while Tongyang plans to buy shares in Woori Financial Group. The purchases would give the two listed companies exposure to different businesses: data center operations and financial services.
+Krafton will put 250 billion won into Krafton Grid, a new AI data center company it will wholly own. Tongyang, meanwhile, has received Woori Financial Group shares from the liquidation of a private equity fund rather than buying them. The two moves give the listed companies exposure to different businesses: data center operations and financial services.
 
 ## Krafton’s data center investment
 
-Krafton’s planned share purchase adds an infrastructure investment to its business. Its latest filed quarterly figures show revenue rose +11.57% from Q3 2025 to Q3 2026, while operating profit changed −35.46% over the same period. Its Q3 2026 operating margin was 23.16%, according to the company’s regulatory filing. Those figures describe Krafton’s earlier filed performance, not the effect of the planned investment.
+Krafton’s Dec. 1 filing shows it will pay 250 billion won in cash for all 250,000 shares of the company, which it is setting up to build and operate AI data centers. The planned payment date is Jan. 29, 2027. The same day, Krafton also decided to acquire 277 billion won of graphics processors and related equipment for its own AI model development, through NHN Cloud and Elice Group, by June 30, 2027. Its latest filed quarterly figures show revenue rose +11.57% from Q3 2025 to Q3 2026, while operating profit changed −35.46% over the same period. Its Q3 2026 operating margin was 23.16%, according to the company’s regulatory filing. Those figures describe Krafton’s earlier filed performance, not the effect of the planned investment.
 
 ## Tongyang’s stake in Woori
 
-Tongyang’s planned purchase would give it a stake in Seoul-based Woori Financial Group. Woori reported 2025 net profit attributable to its shareholders of 3.12 trillion won, according to its annual report filed with DART. That figure provides context for the company Tongyang is investing in; it does not indicate what return Tongyang will earn from the shares.
+Tongyang received 3,288,944 shares of Seoul-based Woori Financial Group, valued at about 103.3 billion won, or 0.45% of its shares, as its portion of the fund’s remaining assets, its Dec. 1 filing shows. Woori reported 2025 net profit attributable to its shareholders of 3.12 trillion won, according to its annual report filed with DART. That figure provides context for the company whose shares Tongyang holds; it does not indicate what return Tongyang will earn from the shares.
 
 *Correction (2026-12-01): An earlier version cited Woori’s 2025 net profit as 3.14 trillion won without a source. The figure has been updated from its annual report filed with DART.*
+
+*Correction (2026-12-23): An earlier version said Tongyang planned to buy Woori shares. Its filing shows it received them from the liquidation of a private equity fund.*
+
+*Update (2026-12-23): Added Krafton’s investment terms and equipment purchase from its Dec. 1 filings with DART.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers
