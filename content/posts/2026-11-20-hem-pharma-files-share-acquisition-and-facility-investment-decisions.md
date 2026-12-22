@@ -2,7 +2,7 @@
 title: "HEM Pharma files share acquisition and facility investment decisions"
 date: "2026-11-20"
 draft: false
-description: "HEM Pharma will pay 2.184 billion won to take full ownership of Nice Health Device and invest 1.305 billion won in production equipment."
+description: "HEM Pharma will pay 2.184 billion won to take full ownership of a subsidiary and invest 1.305 billion won in production equipment."
 slug: "hem-pharma-files-share-acquisition-and-facility-investment-decisions"
 keywords: ["HEM Pharma", "share acquisition", "facility investment", "DART"]
 categories: ["Corporate & Governance"]
@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_y
 og_image: "images/posts/hem-pharma-files-share-acquisition-and-facility-investment-decisions.jpg"
 ---
 
-HEM Pharma decided on Nov. 20 to pay 2,184,000,000 won in cash for more shares of its subsidiary Nice Health Device Corp. and, separately, to invest 1.305 billion won in new production equipment. The sums equal 34.97% and 20.90% of the company’s equity.
+HEM Pharma decided on Nov. 20 to pay 2,184,000,000 won in cash for more shares of a subsidiary (나이스헬스디바이스코퍼레이션) and, separately, to invest 1.305 billion won in new production equipment. The sums equal 34.97% and 20.90% of the company’s equity.
 
 ## What the filings establish
 

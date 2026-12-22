@@ -15,7 +15,7 @@ Kumyang Green Power plans to acquire 160,000 shares in Gangdong Green Energy for
 
 ## Purchase terms and future commitments
 
-Kumyang Green Power’s board approved the purchase on December 16, 2026. The shares are existing common stock held by ESD Holdings, and Kumyang Green Power plans to pay in cash from its own funds in installments under the contract.
+Kumyang Green Power’s board approved the purchase on December 16, 2026. The shares are existing common stock bought from a current shareholder, and Kumyang Green Power plans to pay in cash from its own funds in installments under the contract.
 
 The purchase equals 11.29% of Kumyang Green Power’s equity on its 2025 consolidated accounts. Gangdong Green Energy’s summary financials in the filing show a net loss of 407 million won for 2025.
 
@@ -25,7 +25,7 @@ The filing also says Kumyang Green Power may have to make further contributions 
 
 Kumyang Green Power’s latest regulatory filing shows revenue changed by −2.34% from Q3 2025 to Q3 2026, while operating profit changed by −78.43%. Its operating margin for Q3 2026 was 1.29%. Those figures describe the earlier filed period; the acquisition filing does not quantify when the new stake might contribute to earnings.
 
-*Update (2026-12-23): Added the seller, the purchase’s share of equity and Gangdong Green Energy’s 2025 net loss from the Dec. 16 filing with DART.*
+*Update (2026-12-23): Added the purchase’s share of equity and Gangdong Green Energy’s 2025 net loss from the Dec. 16 filing with DART.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers
