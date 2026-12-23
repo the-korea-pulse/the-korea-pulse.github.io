@@ -6549,6 +6549,24 @@
       "slug_hint": "sangsangin-approves-cancellation-of-all-its-treasury-shares",
       "title": "Sangsangin approves cancellation of all its treasury shares",
       "url": "https://pulse.koreasignals.com/posts/sangsangin-approves-cancellation-of-all-its-treasury-shares/"
+    },
+    {
+      "content_id": "synd:c-f68d6c99bc25",
+      "gate_version": "1.4.0",
+      "keywords": [
+        "KOSDAQ",
+        "Korean stocks",
+        "publishing",
+        "media reproduction",
+        "technology growth"
+      ],
+      "language": "en",
+      "path": "content/posts/2026-12-24-kosdaq-falls-to-74053-as-media-shares-weigh-on-trading.md",
+      "platform": "github_site",
+      "published_at": "2026-12-23T22:10:30.113247Z",
+      "slug_hint": "kosdaq-falls-to-74053-as-media-shares-weigh-on-trading",
+      "title": "KOSDAQ Falls to 740.53 as Media Shares Weigh on Trading",
+      "url": "https://pulse.koreasignals.com/posts/kosdaq-falls-to-74053-as-media-shares-weigh-on-trading/"
     }
   ],
   "version": 1
