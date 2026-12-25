@@ -19,7 +19,7 @@ The initiative brings a drugmaker and a university into the ministry’s effort 
 
 ## What the agreement covers
 
-The ministry signed it on Nov. 24 at Kyung Hee University with six partners: the Hongneung special R&D zone, the university, Kyung Hee University Medical Center, Daewoong Pharmaceutical, MiTech and Synergy IB Investment. Daewoong and MiTech are to set out the technologies they need and co-develop them with smaller firms. The university and medical center are to test them and support clinical research, and Synergy IB is to review initial and follow-on investment.
+The ministry signed it on Nov. 24 at Kyung Hee University with six partners: the Hongneung special R&D zone, the university, Kyung Hee University Medical Center, Daewoong Pharmaceutical, MiTech and Synergy IB Investment. Daewoong and MiTech are to set out the technologies they need and co-develop them with smaller firms. The university and medical center are to check whether promising technologies can be used and support clinical research, and Synergy IB is to review investments and help arrange follow-on funding.
 
 The agreement follows a plan for K-pharma and biotech frontier companies that the SMEs and health ministries announced on Oct. 29. The ministry’s release states no funding amount, eligibility criteria or target markets.
 
