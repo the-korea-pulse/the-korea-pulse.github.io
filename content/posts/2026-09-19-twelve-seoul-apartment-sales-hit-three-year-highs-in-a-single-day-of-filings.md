@@ -7,7 +7,7 @@ slug: "twelve-seoul-apartment-sales-hit-three-year-highs-in-a-single-day-of-fili
 keywords: ["Seoul apartment prices", "Korea real estate", "MOLIT transaction data", "Nowon", "Gangnam", "housing market"]
 categories: ["Policy & Regulation"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "gov_press_mofe"], "source_urls": ["https://www.mk.co.kr/news/realestate/12157073", "https://www.mk.co.kr/news/realestate/12157070", "https://www.mk.co.kr/news/realestate/12157068", "https://www.mk.co.kr/news/realestate/12157067", "https://www.mk.co.kr/news/realestate/12157064", "https://www.mk.co.kr/news/realestate/12157075", "https://www.mk.co.kr/news/realestate/12157065", "https://www.mk.co.kr/news/realestate/12157066", "https://www.mk.co.kr/news/realestate/12157071", "https://www.mk.co.kr/news/realestate/12157063", "https://www.mk.co.kr/news/realestate/12157069", "https://www.mk.co.kr/news/realestate/12157074", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079323"], "issue_cluster_id": "c-9c3f5ae9fcb0"}
+news: {"dateline": null, "source_names": ["rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk"], "source_urls": ["https://www.mk.co.kr/news/realestate/12157073", "https://www.mk.co.kr/news/realestate/12157070", "https://www.mk.co.kr/news/realestate/12157068", "https://www.mk.co.kr/news/realestate/12157067", "https://www.mk.co.kr/news/realestate/12157064", "https://www.mk.co.kr/news/realestate/12157075", "https://www.mk.co.kr/news/realestate/12157065", "https://www.mk.co.kr/news/realestate/12157066", "https://www.mk.co.kr/news/realestate/12157071", "https://www.mk.co.kr/news/realestate/12157063", "https://www.mk.co.kr/news/realestate/12157069", "https://www.mk.co.kr/news/realestate/12157074"], "issue_cluster_id": "c-9c3f5ae9fcb0"}
 og_image: "images/posts/twelve-seoul-apartment-sales-hit-three-year-highs-in-a-single-day-of-filings.jpg"
 ---
 
@@ -37,7 +37,7 @@ A three-year high in this context is a narrow measure. It means no sale of the s
 
 What the list does establish is breadth. Records were set in the Jugong redevelopment-candidate estates of Sanggye and Changdong, in mid-2000s brand complexes in Seongbuk and Seodaemun, and in a Gangnam complex near the Suseo high-speed rail hub, all in one day's filings. Whether the pattern holds will be visible in the coming weeks of ministry registrations, particularly in whether the northeastern complexes see follow-on sales at or above these levels rather than isolated prints.
 
-The Ministry of Economy and Finance released its September assessment of recent economic trends in the same week. That document sets the macro backdrop against which these housing prints should be read, though the specific figures it contains were not available for this article.
+*Correction (2026-12-25): We removed a closing paragraph about the Finance Ministry’s September assessment of economic trends. The report came out on Sept. 11, not in the week of these filings, and the article had not used its contents.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers
@@ -47,7 +47,7 @@ The Ministry of Economy and Finance released its September assessment of recent 
 | Housing price index (KB Kookmin Bank, via ECOS) | Change from the previous period | +0.27% | 2026-07 → 2026-08 |
 
 <details class="sources">
-<summary>Sources (13) — Maeil Business Newspaper · Ministry of Economy and Finance</summary>
+<summary>Sources (12) — Maeil Business Newspaper</summary>
 <ul>
 <li><a href="https://www.mk.co.kr/news/realestate/12157073">Maeil Business Newspaper</a>, 2026-09-19</li>
 <li><a href="https://www.mk.co.kr/news/realestate/12157070">Maeil Business Newspaper</a>, 2026-09-19</li>
@@ -61,7 +61,5 @@ The Ministry of Economy and Finance released its September assessment of recent 
 <li><a href="https://www.mk.co.kr/news/realestate/12157063">Maeil Business Newspaper</a>, 2026-09-19</li>
 <li><a href="https://www.mk.co.kr/news/realestate/12157069">Maeil Business Newspaper</a>, 2026-09-19</li>
 <li><a href="https://www.mk.co.kr/news/realestate/12157074">Maeil Business Newspaper</a>, 2026-09-19</li>
-<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079323">Ministry of Economy and Finance</a>, 2026-09-11</li>
 </ul>
-<p>출처: 재정경제부 보도자료, 공공누리 제1유형</p>
 </details>

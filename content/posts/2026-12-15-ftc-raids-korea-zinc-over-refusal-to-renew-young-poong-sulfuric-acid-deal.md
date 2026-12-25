@@ -29,11 +29,13 @@ The case also fits a broader pattern. Korea Zinc and Young Poong have been locke
 
 The inspection comes as Korea Zinc's profitability is under pressure. According to the company's latest regulatory filing, revenue in the third quarter of 2026 rose 46.31% from a year earlier. Operating profit fell 48.19% over the same period, and the operating margin for Q3 2026 stood at 2.33%. These figures cover the filed third-quarter period and are not connected to the regulatory investigation.
 
-Separately, Korea Zinc has filed a regulatory notice with the Financial Supervisory Service setting a shareholder register closure period or record date. Notices of this kind typically come ahead of events such as shareholder meetings or dividend payments. Further details were not immediately available.
+Separately, Korea Zinc filed a notice on the 15th setting Dec. 31 as the record date that determines which shareholders may take part in its 53rd annual general meeting.
 
 ## What Comes Next for Both Companies
 
 The commission will review the materials gathered during the inspection. It may then seek further explanations from both sides before deciding whether to pursue formal sanctions. For Young Poong, a finding in its favor could restore its access to the handling arrangement or strengthen its hand in other disputes. For Korea Zinc, the investigation adds regulatory scrutiny at a time when its operating earnings are already falling sharply despite higher sales.
+
+*Update (2026-12-25): Added the date and purpose set out in Korea Zinc’s record-date filing.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

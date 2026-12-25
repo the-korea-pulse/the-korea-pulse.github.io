@@ -2,7 +2,7 @@
 title: "Hyundai Department Store Reports Third-Quarter Profit Growth"
 date: "2026-11-04"
 draft: false
-description: "Hyundai Department Store’s third-quarter profit rose, with reports pointing to gains in department stores and duty-free retail."
+description: "Hyundai Department Store’s third-quarter operating profit rose 30.1% to 94.6 billion won, with reports pointing to department stores and duty-free retail."
 slug: "hyundai-department-store-reports-third-quarter-profit-growth"
 keywords: ["Hyundai Department Store", "operating profit", "third-quarter earnings", "duty-free retail"]
 categories: ["Corporate & Governance"]
@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["rss_hankyung", "rss_chosunbiz", "dart
 og_image: "images/posts/hyundai-department-store-reports-third-quarter-profit-growth.jpg"
 ---
 
-Hyundai Department Store’s operating profit rose in the third quarter, with Korean press reports pointing to growth in both its department-store and duty-free businesses. The company has filed preliminary consolidated results with South Korea’s financial regulator, but the quarter’s profit amount and growth rate could not be confirmed for this article.
+Hyundai Department Store’s operating profit rose in the third quarter, with Korean press reports pointing to growth in both its department-store and duty-free businesses. Its preliminary consolidated filing put operating profit at 94.6 billion won, up 30.1% from a year earlier, on revenue of 1.17 trillion won, up 16.0%. Net profit fell 35.7% to 30.7 billion won, while the part attributable to the parent’s owners rose 12.2% to 50.8 billion won.
 
 ## Department stores and duty-free retail
 
@@ -21,7 +21,9 @@ The reports link the improvement to foreign shoppers and luxury sales. Those exp
 
 The company’s regulatory filing shows operating profit changed **−8.7% from Q2 2025 to Q2 2026**, while revenue changed **−1.13%** over the same period. Its operating margin was **7.43% in Q2 2026**. These figures cover the earlier filed period; they are not the newly reported third-quarter results.
 
-Hyundai Department Store has also filed an investor-relations meeting notice and a decision to cancel shares. This article could not confirm the terms of the cancellation or any connection to the third-quarter earnings.
+Hyundai Department Store also filed an investor-relations meeting notice and a share cancellation. It will cancel 232,460 common shares, 1.08% of its 21,564,912, with a book value of 21.0 billion won, on Nov. 20, without reducing capital stock. The cancellation filing does not tie the step to the quarter’s results.
+
+*Update (2026-12-25): Added figures from the company’s preliminary earnings and share-cancellation filings with DART. The earnings are unaudited.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers
