@@ -16,7 +16,7 @@ Four Korean listed companies disclosed on Oct. 29 that they will issue new share
 ## The planned placements
 
 - **Sigetronics:** 762,195 shares at 2,624 won, about 2.0 billion won for operating funds, from K&International. Payment is due Nov. 9. The new shares equal 10.60% of those already outstanding.
-- **UTI:** 711,989 shares at 1,860 won, about 1.32 billion won (US$1 million) for operating funds, from an individual investor, Fernando Oscar Liu. Payment Nov. 6; 3.30%.
+- **UTI:** 711,989 shares at 1,860 won, about 1.32 billion won (US$1 million) for operating funds, from an individual investor. Payment Nov. 6; 3.30%.
 - **CI Tech:** 333,334 shares at 6,000 won, about 2.0 billion won for operating funds, from its largest shareholder, CNC Technology. Payment Feb. 12, 2027; 6.39%.
 - **Taeyoung Construction:** 11,752,022 shares at 2,310 won, about 27.15 billion won, to Korea Housing Finance Corporation. No cash is paid: the shares are exchanged for the lender’s claims under Taeyoung’s corporate improvement plan. Nov. 6; 3.57%.
 
