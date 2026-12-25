@@ -21,9 +21,11 @@ A separate, more modest decline had a different set of leaders: transport and st
 
 ## Samsung C&T’s filing context
 
-Samsung C&T appeared among the rising stocks in the advancing session. Its regulatory filings include a corrected decision concerning a subsidiary’s acquisition of shares in another company and a report on a large holding of Samsung Electronics shares. The filings alone do not establish a reason for Samsung C&T’s share-price move.
+Samsung C&T appeared among the rising stocks in the advancing session. Its Oct. 16 filing corrects the schedule for its subsidiary Samsung Biologics’ planned tender for all of PolyPeptide Group AG, a Swiss peptide contract developer and manufacturer: up to 33,016,411 shares for about 2.706 trillion won, with the expected acquisition date moved from Nov. 30 to Dec. 31. Samsung C&T has also filed a report on its large holding of Samsung Electronics shares. The filings alone do not establish a reason for Samsung C&T’s share-price move.
 
 Samsung C&T’s latest filed figures show revenue up **+19.69% (Q2 2025 → Q2 2026)** and operating profit up **+37.09% (Q2 2025 → Q2 2026)** from a year earlier. Its operating margin was **8.6% (Q2 2026)**. Those figures describe the company’s filed financial period, not the cause of any particular trading session.
+
+*Update (2026-12-25): Added the content of Samsung C&T’s Oct. 16 corrected filing.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

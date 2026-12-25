@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_hankyung"], "sour
 og_image: "images/posts/hyundai-ec-signs-additional-design-contract-for-bulgaria-nuclear-project.jpg"
 ---
 
-현대건설이 불가리아 원자력 회사와 코즐로두이 신규 원전 사업의 추가 설계 계약을 체결했다. 이번 계약으로 현대건설은 해당 사업의 설계 업무를 이어간다. 계약 금액은 확인되지 않았다.
+현대건설이 불가리아 원자력 회사와 코즐로두이 신규 원전 사업의 추가 설계 계약을 체결했다. 이번 계약으로 현대건설은 해당 사업의 설계 업무를 이어간다.
 
 ## 설계 단계에서 추가 계약
 

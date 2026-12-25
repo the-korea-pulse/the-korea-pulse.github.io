@@ -11,7 +11,7 @@ news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_hankyung"], "sour
 og_image: "images/posts/hyundai-ec-signs-additional-design-contract-for-bulgaria-nuclear-project.jpg"
 ---
 
-Hyundai Engineering & Construction has signed an additional design contract with Bulgaria’s nuclear power company for the planned new nuclear project at Kozloduy. The agreement extends Hyundai E&C’s design work on the project. The contract value was not immediately available.
+Hyundai Engineering & Construction has signed an additional design contract with Bulgaria’s nuclear power company for the planned new nuclear project at Kozloduy. The agreement extends Hyundai E&C’s design work on the project.
 
 ## A further step in the design phase
 

@@ -7,7 +7,7 @@ slug: "twelve-seoul-apartment-sales-hit-three-year-highs-in-a-single-day-of-fili
 keywords: ["서울 아파트 실거래가", "국토교통부 실거래 신고", "노원구 아파트", "강남 아파트", "3년 최고가", "주택시장"]
 categories: ["Policy & Regulation"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "gov_press_mofe"], "source_urls": ["https://www.mk.co.kr/news/realestate/12157073", "https://www.mk.co.kr/news/realestate/12157070", "https://www.mk.co.kr/news/realestate/12157068", "https://www.mk.co.kr/news/realestate/12157067", "https://www.mk.co.kr/news/realestate/12157064", "https://www.mk.co.kr/news/realestate/12157075", "https://www.mk.co.kr/news/realestate/12157065", "https://www.mk.co.kr/news/realestate/12157066", "https://www.mk.co.kr/news/realestate/12157071", "https://www.mk.co.kr/news/realestate/12157063", "https://www.mk.co.kr/news/realestate/12157069", "https://www.mk.co.kr/news/realestate/12157074", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079323"], "issue_cluster_id": "c-9c3f5ae9fcb0"}
+news: {"dateline": null, "source_names": ["rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk", "rss_mk"], "source_urls": ["https://www.mk.co.kr/news/realestate/12157073", "https://www.mk.co.kr/news/realestate/12157070", "https://www.mk.co.kr/news/realestate/12157068", "https://www.mk.co.kr/news/realestate/12157067", "https://www.mk.co.kr/news/realestate/12157064", "https://www.mk.co.kr/news/realestate/12157075", "https://www.mk.co.kr/news/realestate/12157065", "https://www.mk.co.kr/news/realestate/12157066", "https://www.mk.co.kr/news/realestate/12157071", "https://www.mk.co.kr/news/realestate/12157063", "https://www.mk.co.kr/news/realestate/12157069", "https://www.mk.co.kr/news/realestate/12157074"], "issue_cluster_id": "c-9c3f5ae9fcb0"}
 og_image: "images/posts/twelve-seoul-apartment-sales-hit-three-year-highs-in-a-single-day-of-filings.jpg"
 ---
 
@@ -37,7 +37,7 @@ og_image: "images/posts/twelve-seoul-apartment-sales-hit-three-year-highs-in-a-s
 
 그럼에도 이 명단이 보여주는 것은 폭이다. 재건축 후보로 꼽히는 상계·창동 주공 단지, 2000년대 중반에 지어진 성북·서대문의 브랜드 단지, 수서 고속철도 거점 인근의 강남 단지에서 하루 신고분 안에 나란히 최고가가 나왔다. 이 흐름이 이어질지는 앞으로 몇 주간의 국토교통부 신고 내역에서 확인할 수 있다. 특히 동북권 단지들에서 이번 가격과 같거나 더 높은 후속 거래가 나오는지, 아니면 한 번으로 그친 거래인지가 관건이다.
 
-같은 주에 기획재정부는 9월 경제동향 평가 자료를 냈다. 이 자료가 이번 주택 거래 가격을 읽을 거시경제 배경을 제공하지만, 그 안에 담긴 구체 수치는 이 기사 작성 시점에 확인할 수 없었다.
+*정정(2026-12-25): 재정경제부 9월 경제동향 자료를 언급한 마지막 문단을 뺐습니다. 이 자료는 9월 11일에 나와 이번 거래 신고와 같은 주의 자료가 아니었고, 기사에서 그 내용을 쓰지도 않았습니다.*
 
 <!-- syndicator:derived-data -->
 ## 데이터로 보기
@@ -47,7 +47,7 @@ og_image: "images/posts/twelve-seoul-apartment-sales-hit-three-year-highs-in-a-s
 | 주택매매가격지수(KB국민은행, ECOS 수록) | 직전 기간 대비 증감 | +0.27% | 2026-07 → 2026-08 |
 
 <details class="sources">
-<summary>Sources (13) — Maeil Business Newspaper · Ministry of Economy and Finance</summary>
+<summary>Sources (12) — Maeil Business Newspaper</summary>
 <ul>
 <li><a href="https://www.mk.co.kr/news/realestate/12157073">Maeil Business Newspaper</a>, 2026-09-19</li>
 <li><a href="https://www.mk.co.kr/news/realestate/12157070">Maeil Business Newspaper</a>, 2026-09-19</li>
@@ -61,7 +61,5 @@ og_image: "images/posts/twelve-seoul-apartment-sales-hit-three-year-highs-in-a-s
 <li><a href="https://www.mk.co.kr/news/realestate/12157063">Maeil Business Newspaper</a>, 2026-09-19</li>
 <li><a href="https://www.mk.co.kr/news/realestate/12157069">Maeil Business Newspaper</a>, 2026-09-19</li>
 <li><a href="https://www.mk.co.kr/news/realestate/12157074">Maeil Business Newspaper</a>, 2026-09-19</li>
-<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079323">Ministry of Economy and Finance</a>, 2026-09-11</li>
 </ul>
-<p>출처: 재정경제부 보도자료, 공공누리 제1유형</p>
 </details>
