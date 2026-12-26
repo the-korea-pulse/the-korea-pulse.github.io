@@ -31,7 +31,7 @@ Those figures describe the company’s filed quarterly performance. The agencies
 <details class="sources">
 <summary>Sources (3) — Yonhap News Agency · ChosunBiz · DART (Financial Supervisory Service)</summary>
 <ul>
-<li><a href="https://www.yna.co.kr/view/AKR20261218136000003">Yonhap News Agency</a>, 2026-12-19</li>
+<li><a href="https://www.yna.co.kr/view/AKR20261218136000003">Yonhap News Agency</a>, 2026-12-20</li>
 <li><a href="https://biz.chosun.com/it-science/ict/2026/12/20/TGU3BAVALBEUTBZ3M7XPKSZVHQ/">ChosunBiz</a>, 2026-12-20</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116000748">DART (Financial Supervisory Service)</a>, 2026-11-16</li>
 </ul>
