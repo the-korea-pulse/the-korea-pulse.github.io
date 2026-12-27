@@ -7,7 +7,7 @@ slug: "hansae-mk-plans-share-placement-to-hansae-yes24-holdings"
 keywords: ["Hansae MK", "Hansae Yes24 Holdings", "share issuance", "DART", "operating margin"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261116156000008", "https://www.yna.co.kr/view/AKR20261117153300008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117800607", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116002004"], "issue_cluster_id": "c-31e0fa3e9805"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261116156000008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117800607", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116002004"], "issue_cluster_id": "c-31e0fa3e9805"}
 og_image: "images/posts/hansae-mk-plans-share-placement-to-hansae-yes24-holdings.jpg"
 ---
 
@@ -23,6 +23,8 @@ The new shares equal about 48.1% of the 21,735,481 shares issued before the deal
 
 *Correction (2026-12-23): An earlier version said the proceeds, share count and price of the placement were not established and described it as raising capital. The company’s Nov. 16 filing states all three and shows the shares are paid for by offsetting loans, with no new cash.*
 
+*Correction (2026-12-27): The source list included a news report about a different company. It has been removed; the text and figures are unchanged.*
+
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
@@ -32,10 +34,9 @@ The new shares equal about 48.1% of the 21,735,481 shares issued before the deal
 | Operating margin (DART filing) — HANSAEMK CO.,LTD. | Operating profit ÷ revenue (latest filed report) | −6.79% | Q3 2026 |
 
 <details class="sources">
-<summary>Sources (4) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (3) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20261116156000008">Yonhap News Agency</a>, 2026-11-16</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261117153300008">Yonhap News Agency</a>, 2026-11-17</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117800607">DART (Financial Supervisory Service)</a>, 2026-11-17</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116002004">DART (Financial Supervisory Service)</a>, 2026-11-16</li>
 </ul>

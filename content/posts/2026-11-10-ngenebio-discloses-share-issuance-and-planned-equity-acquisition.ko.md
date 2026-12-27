@@ -7,7 +7,7 @@ slug: "ngenebio-discloses-share-issuance-and-planned-equity-acquisition"
 keywords: ["엔젠바이오", "신주 발행", "지분 취득", "전자공시", "코스닥"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure", "dart_disclosure", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261109136300008", "https://www.yna.co.kr/view/AKR20261110126500008", "https://www.yna.co.kr/view/AKR20261110098500008", "https://www.yna.co.kr/view/AKR20261110128100008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900440", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900418", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900415", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000237", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000233"], "issue_cluster_id": "c-acc10c259885"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure", "dart_disclosure", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261110126500008", "https://www.yna.co.kr/view/AKR20261110128100008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900440", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900418", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900415", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000237", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000233"], "issue_cluster_id": "c-acc10c259885"}
 og_image: "images/posts/ngenebio-discloses-share-issuance-and-planned-equity-acquisition.jpg"
 ---
 
@@ -25,7 +25,7 @@ og_image: "images/posts/ngenebio-discloses-share-issuance-and-planned-equity-acq
 
 *추가(2026-12-25): 11월 10일 엔젠바이오 DART 공시에 나온 금액, 발행가, 일정, 주총 안건을 더했습니다.*
 
-*정정(2026-12-27): 출처 목록에 다른 회사의 DART 공시가 들어 있어 뺐습니다. 본문과 수치는 그대로입니다.*
+*정정(2026-12-27): 출처 목록에 다른 회사의 DART 공시와 기사들이 들어 있어 뺐습니다. 본문과 수치는 그대로입니다.*
 
 <!-- syndicator:derived-data -->
 ## 데이터로 보기
@@ -36,11 +36,9 @@ og_image: "images/posts/ngenebio-discloses-share-issuance-and-planned-equity-acq
 | 영업이익률(DART 공시) — 엔젠바이오 | 영업이익 ÷ 매출액(최근 공시 기준) | −9.52% | Q2 2026 |
 
 <details class="sources">
-<summary>Sources (9) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (7) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
-<li><a href="https://www.yna.co.kr/view/AKR20261109136300008">Yonhap News Agency</a>, 2026-11-09</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261110126500008">Yonhap News Agency</a>, 2026-11-10</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261110098500008">Yonhap News Agency</a>, 2026-11-10</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261110128100008">Yonhap News Agency</a>, 2026-11-10</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900440">DART (Financial Supervisory Service)</a>, 2026-11-10</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900418">DART (Financial Supervisory Service)</a>, 2026-11-10</li>

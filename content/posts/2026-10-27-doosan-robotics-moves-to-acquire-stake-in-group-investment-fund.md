@@ -7,7 +7,7 @@ slug: "doosan-robotics-moves-to-acquire-stake-in-group-investment-fund"
 keywords: ["Doosan Robotics", "Doosan Tesna", "investment fund", "DART disclosure"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261027151400008", "https://www.yna.co.kr/view/AKR20261027161300008", "https://www.yna.co.kr/view/AKR20261026089100008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800562", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027900472"], "issue_cluster_id": "c-847e06969747"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261027151400008", "https://www.yna.co.kr/view/AKR20261027161300008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800562", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027900472"], "issue_cluster_id": "c-847e06969747"}
 og_image: "images/posts/doosan-robotics-moves-to-acquire-stake-in-group-investment-fund.jpg"
 ---
 
@@ -25,6 +25,8 @@ The effect on Robotics’ finances will depend on when capital is called and how
 
 *Update (2026-12-25): Added the amount, share and payment schedule from both companies’ Oct. 27 DART filings.*
 
+*Correction (2026-12-27): The source list included a news report about a different company. It has been removed; the text and figures are unchanged.*
+
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
@@ -34,11 +36,10 @@ The effect on Robotics’ finances will depend on when capital is called and how
 | Operating margin (DART filing) — Doosan Robotics Inc. | Operating profit ÷ revenue (latest filed report) | −81.57% | Q2 2026 |
 
 <details class="sources">
-<summary>Sources (5) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (4) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20261027151400008">Yonhap News Agency</a>, 2026-10-27</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261027161300008">Yonhap News Agency</a>, 2026-10-27</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261026089100008">Yonhap News Agency</a>, 2026-10-26</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800562">DART (Financial Supervisory Service)</a>, 2026-10-27</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027900472">DART (Financial Supervisory Service)</a>, 2026-10-27</li>
 </ul>

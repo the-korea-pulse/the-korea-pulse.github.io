@@ -7,7 +7,7 @@ slug: "kumyang-green-power-plans-108-billion-won-fuel-cell-investment"
 keywords: ["Kumyang Green Power", "Gangdong Green Energy", "fuel cells", "equity investment"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261215133300008", "https://www.yna.co.kr/view/AKR20261216170500008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901917", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001006"], "issue_cluster_id": "c-3738eb6a19a6"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261216170500008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901917", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001006"], "issue_cluster_id": "c-3738eb6a19a6"}
 og_image: "images/posts/kumyang-green-power-plans-108-billion-won-fuel-cell-investment.jpg"
 ---
 
@@ -27,6 +27,8 @@ Kumyang Green Power’s latest regulatory filing shows revenue changed by −2.3
 
 *Update (2026-12-23): Added the purchase’s share of equity and Gangdong Green Energy’s 2025 net loss from the Dec. 16 filing with DART.*
 
+*Correction (2026-12-27): The source list included a news report about a different company. It has been removed; the text and figures are unchanged.*
+
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
@@ -37,9 +39,8 @@ Kumyang Green Power’s latest regulatory filing shows revenue changed by −2.3
 | Operating margin (DART filing) — KUMYANG GREEN POWER | Operating profit ÷ revenue (latest filed report) | 1.29% | Q3 2026 |
 
 <details class="sources">
-<summary>Sources (4) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (3) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
-<li><a href="https://www.yna.co.kr/view/AKR20261215133300008">Yonhap News Agency</a>, 2026-12-15</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261216170500008">Yonhap News Agency</a>, 2026-12-16</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901917">DART (Financial Supervisory Service)</a>, 2026-12-16</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001006">DART (Financial Supervisory Service)</a>, 2026-11-13</li>

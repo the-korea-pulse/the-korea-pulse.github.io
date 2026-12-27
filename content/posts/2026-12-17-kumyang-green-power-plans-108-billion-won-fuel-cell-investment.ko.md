@@ -7,7 +7,7 @@ slug: "kumyang-green-power-plans-108-billion-won-fuel-cell-investment"
 keywords: ["금양그린파워", "강동그린에너지", "수소연료전지", "지분 투자"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261215133300008", "https://www.yna.co.kr/view/AKR20261216170500008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901917", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001006"], "issue_cluster_id": "c-3738eb6a19a6"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261216170500008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901917", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001006"], "issue_cluster_id": "c-3738eb6a19a6"}
 og_image: "images/posts/kumyang-green-power-plans-108-billion-won-fuel-cell-investment.jpg"
 ---
 
@@ -27,6 +27,8 @@ og_image: "images/posts/kumyang-green-power-plans-108-billion-won-fuel-cell-inve
 
 *추가(2026-12-23): 12월 16일 DART 공시를 바탕으로 자기자본 대비 취득금액 비율과 강동그린에너지의 2025년 순손실을 더했다.*
 
+*정정(2026-12-27): 출처 목록에 다른 회사를 다룬 기사가 들어 있어 뺐습니다. 본문과 수치는 그대로입니다.*
+
 <!-- syndicator:derived-data -->
 ## 데이터로 보기
 
@@ -37,9 +39,8 @@ og_image: "images/posts/kumyang-green-power-plans-108-billion-won-fuel-cell-inve
 | 영업이익률(DART 공시) — 금양그린파워 | 영업이익 ÷ 매출액(최근 공시 기준) | 1.29% | Q3 2026 |
 
 <details class="sources">
-<summary>출처 (4) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>출처 (3) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
-<li><a href="https://www.yna.co.kr/view/AKR20261215133300008">Yonhap News Agency</a>, 2026-12-15</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261216170500008">Yonhap News Agency</a>, 2026-12-16</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261216901917">DART (Financial Supervisory Service)</a>, 2026-12-16</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261113001006">DART (Financial Supervisory Service)</a>, 2026-11-13</li>

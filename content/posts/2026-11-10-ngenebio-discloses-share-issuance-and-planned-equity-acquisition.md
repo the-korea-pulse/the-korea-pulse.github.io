@@ -7,7 +7,7 @@ slug: "ngenebio-discloses-share-issuance-and-planned-equity-acquisition"
 keywords: ["NGeneBio", "share issuance", "equity acquisition", "DART", "KOSDAQ"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure", "dart_disclosure", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261109136300008", "https://www.yna.co.kr/view/AKR20261110126500008", "https://www.yna.co.kr/view/AKR20261110098500008", "https://www.yna.co.kr/view/AKR20261110128100008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900440", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900418", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900415", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000237", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000233"], "issue_cluster_id": "c-acc10c259885"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure", "dart_disclosure", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261110126500008", "https://www.yna.co.kr/view/AKR20261110128100008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900440", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900418", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900415", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000237", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110000233"], "issue_cluster_id": "c-acc10c259885"}
 og_image: "images/posts/ngenebio-discloses-share-issuance-and-planned-equity-acquisition.jpg"
 ---
 
@@ -25,7 +25,7 @@ The company’s regulatory filing shows revenue increased **+573.76% (Q2 2025 �
 
 *Update (2026-12-25): Added the amounts, prices, dates and meeting agenda from NGeneBio’s Nov. 10 DART filings.*
 
-*Correction (2026-12-27): The source list included a DART filing by a different company. It has been removed; the text and figures are unchanged.*
+*Correction (2026-12-27): The source list included a DART filing and news reports about other companies. They have been removed; the text and figures are unchanged.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers
@@ -36,11 +36,9 @@ The company’s regulatory filing shows revenue increased **+573.76% (Q2 2025 �
 | Operating margin (DART filing) — NGeneBio Co., Ltd. | Operating profit ÷ revenue (latest filed report) | −9.52% | Q2 2026 |
 
 <details class="sources">
-<summary>Sources (9) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (7) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
-<li><a href="https://www.yna.co.kr/view/AKR20261109136300008">Yonhap News Agency</a>, 2026-11-09</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261110126500008">Yonhap News Agency</a>, 2026-11-10</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261110098500008">Yonhap News Agency</a>, 2026-11-10</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261110128100008">Yonhap News Agency</a>, 2026-11-10</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900440">DART (Financial Supervisory Service)</a>, 2026-11-10</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110900418">DART (Financial Supervisory Service)</a>, 2026-11-10</li>

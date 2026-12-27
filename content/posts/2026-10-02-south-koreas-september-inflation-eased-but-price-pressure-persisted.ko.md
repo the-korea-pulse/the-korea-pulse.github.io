@@ -7,7 +7,7 @@ slug: "south-koreas-september-inflation-eased-but-price-pressure-persisted"
 keywords: ["한국 물가", "소비자물가", "한국은행", "9월 물가 상승률"]
 categories: ["Policy & Regulation"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_hankyung", "rss_yna_econ", "gov_press_mofe", "gov_press_mofe"], "source_urls": ["https://www.hankyung.com/article/202610020339i", "https://www.yna.co.kr/view/AKR20261002036500002", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079526", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079454"], "issue_cluster_id": "c-d9206bb1be4c"}
+news: {"dateline": null, "source_names": ["rss_hankyung", "rss_yna_econ", "gov_press_mofe"], "source_urls": ["https://www.hankyung.com/article/202610020339i", "https://www.yna.co.kr/view/AKR20261002036500002", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079526"], "issue_cluster_id": "c-d9206bb1be4c"}
 og_image: "images/posts/south-koreas-september-inflation-eased-but-price-pressure-persisted.jpg"
 ---
 
@@ -23,6 +23,8 @@ og_image: "images/posts/south-koreas-september-inflation-eased-but-price-pressur
 
 금요일에 전해진 한국은행의 평가에 따르면, 한국은행은 10월에도 물가 상승률이 높은 수준을 유지할 것으로 예상한다. 이는 전망이지 10월의 실제 물가 수치는 아니다. 9월에는 연간 상승률이 둔화했지만 전월 대비 물가는 계속 올랐다. 전체 소비자물가 상승률의 둔화가 이어질지는 다음 발표에서 확인할 수 있다.
 
+*정정(2026-12-27): 출처 목록에 본문에 쓰지 않은 정부 보도자료가 들어 있어 뺐습니다. 본문과 수치는 그대로입니다.*
+
 <!-- syndicator:derived-data -->
 ## 데이터로 보기
 
@@ -31,12 +33,11 @@ og_image: "images/posts/south-koreas-september-inflation-eased-but-price-pressur
 | 소비자물가지수(국가데이터처, ECOS 수록) | 직전 기간 대비 증감 | +0.23% | 2026-07 → 2026-08 |
 
 <details class="sources">
-<summary>Sources (4) — The Korea Economic Daily · Yonhap News Agency · Ministry of Economy and Finance</summary>
+<summary>Sources (3) — The Korea Economic Daily · Yonhap News Agency · Ministry of Economy and Finance</summary>
 <ul>
 <li><a href="https://www.hankyung.com/article/202610020339i">The Korea Economic Daily</a>, 2026-10-02</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261002036500002">Yonhap News Agency</a>, 2026-10-02</li>
 <li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079526">Ministry of Economy and Finance</a>, 2026-10-02</li>
-<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079454">Ministry of Economy and Finance</a>, 2026-09-28</li>
 </ul>
 <p>출처: 재정경제부 보도자료, 공공누리 제1유형</p>
 </details>

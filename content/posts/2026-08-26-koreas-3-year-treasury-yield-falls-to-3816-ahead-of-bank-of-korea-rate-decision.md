@@ -7,7 +7,7 @@ slug: "koreas-3-year-treasury-yield-falls-to-3816-ahead-of-bank-of-korea-rate-de
 keywords: ["Korean treasury bonds", "3-year KTB yield", "Bank of Korea", "Monetary Policy Board", "interest rates"]
 categories: ["Policy & Regulation"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "gov_press_mofe"], "source_urls": ["https://www.yna.co.kr/view/AKR20260826151200008", "https://www.yna.co.kr/view/AKR20260825092400008", "https://www.yna.co.kr/view/AKR20260824079400008", "https://www.yna.co.kr/view/AKR20260826151251008", "https://www.yna.co.kr/view/AKR20260825148000008", "https://www.yna.co.kr/view/AKR20260824137200008", "https://www.yna.co.kr/view/AKR20260825148051008", "https://www.yna.co.kr/view/AKR20260826085800008", "https://www.yna.co.kr/view/AKR20260824137251008", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000078809"], "issue_cluster_id": "c-ca74f457306f"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ"], "source_urls": ["https://www.yna.co.kr/view/AKR20260826151200008", "https://www.yna.co.kr/view/AKR20260825092400008", "https://www.yna.co.kr/view/AKR20260824079400008", "https://www.yna.co.kr/view/AKR20260826151251008", "https://www.yna.co.kr/view/AKR20260825148000008", "https://www.yna.co.kr/view/AKR20260824137200008", "https://www.yna.co.kr/view/AKR20260825148051008", "https://www.yna.co.kr/view/AKR20260826085800008", "https://www.yna.co.kr/view/AKR20260824137251008"], "issue_cluster_id": "c-ca74f457306f"}
 og_image: "images/posts/koreas-3-year-treasury-yield-falls-to-3816-ahead-of-bank-of-korea-rate-decision.jpg"
 ---
 
@@ -31,6 +31,8 @@ The decision now in focus rests with the Monetary Policy Board, the Bank of Kore
 
 That institutional math matters for markets. A close or split vote can move yields as much as the rate decision itself, since dissents are read as a guide to the board's future direction. With the 3-year yield already down three sessions running, much of an accommodative outcome is arguably priced in — which is precisely why the rally thinned out as the meeting drew near. A decision that merely matches expectations could leave yields near current levels; any surprise in the vote count or the accompanying statement would test the week's lows.
 
+*Correction (2026-12-27): The source list included a government press release this article does not draw on. It has been removed; the text and figures are unchanged.*
+
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
@@ -39,7 +41,7 @@ That institutional math matters for markets. A close or split vote can move yiel
 | Base rate (Bank of Korea) | Change from the previous period | +25 bp | 2026-06 → 2026-07 |
 
 <details class="sources">
-<summary>Sources (10) — Yonhap News Agency · Ministry of Economy and Finance</summary>
+<summary>Sources (9) — Yonhap News Agency</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20260826151200008">Yonhap News Agency</a>, 2026-08-26</li>
 <li><a href="https://www.yna.co.kr/view/AKR20260825092400008">Yonhap News Agency</a>, 2026-08-25</li>
@@ -50,7 +52,5 @@ That institutional math matters for markets. A close or split vote can move yiel
 <li><a href="https://www.yna.co.kr/view/AKR20260825148051008">Yonhap News Agency</a>, 2026-08-25</li>
 <li><a href="https://www.yna.co.kr/view/AKR20260826085800008">Yonhap News Agency</a>, 2026-08-26</li>
 <li><a href="https://www.yna.co.kr/view/AKR20260824137251008">Yonhap News Agency</a>, 2026-08-24</li>
-<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000078809">Ministry of Economy and Finance</a>, 2026-08-03</li>
 </ul>
-<p>출처: 재정경제부 보도자료, 공공누리 제1유형</p>
 </details>
