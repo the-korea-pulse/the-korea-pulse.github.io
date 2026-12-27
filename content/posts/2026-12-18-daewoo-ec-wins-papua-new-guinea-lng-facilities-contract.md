@@ -4,6 +4,8 @@ date: "2026-12-18"
 draft: false
 description: "Daewoo E&C filed a 1.97 trillion won Papua New Guinea LNG contract, as its latest filed quarterly operating profit rose."
 slug: "daewoo-ec-wins-papua-new-guinea-lng-facilities-contract"
+url: "/reports/daewoo-ec-wins-papua-new-guinea-lng-facilities-contract/"
+aliases: ["/posts/daewoo-ec-wins-papua-new-guinea-lng-facilities-contract/"]
 keywords: ["Daewoo E&C", "Papua New Guinea", "LNG", "construction", "earnings"]
 categories: ["Trade & Industry"]
 media_type: "news"

@@ -4,6 +4,8 @@ date: "2026-12-14"
 draft: false
 description: "Record-date notices led a week of 3,728 DART filings, while five filing types accounted for 38.65% of the total."
 slug: "koreas-dart-received-3728-filings-in-week-50"
+url: "/reports/koreas-dart-received-3728-filings-in-week-50/"
+aliases: ["/posts/koreas-dart-received-3728-filings-in-week-50/"]
 keywords: ["DART", "Korea disclosures", "record dates", "shareholdings", "securities filings"]
 categories: ["Markets & Stocks"]
 media_type: "news"
