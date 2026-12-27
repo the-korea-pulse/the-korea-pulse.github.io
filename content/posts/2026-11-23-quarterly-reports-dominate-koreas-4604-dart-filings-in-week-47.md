@@ -26,6 +26,8 @@ Those five submitters filed 275 documents combined, or 5.97% of the total. The w
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
+*Update (2026-12-28): DART keeps adding entries after a week closes. This article used the count on 2026-11-23; the week now shows 4,759.*
+
 | Metric | What it measures | Value | Period |
 |---|---|---|---|
 | Filing type (DART, FSS) | Share of the most common filing type | 39.66% | 2026-W47 |

@@ -26,6 +26,8 @@ Mirae Asset Global Investments submitted the most filings, with 52. NH Investmen
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
+*Update (2026-12-28): DART keeps adding entries after a week closes. This article used the count on 2026-11-30; the week now shows 5,388.*
+
 | Metric | What it measures | Value | Period |
 |---|---|---|---|
 | Filing type (DART, FSS) | Share of the most common filing type | 40.61% | 2026-W48 |

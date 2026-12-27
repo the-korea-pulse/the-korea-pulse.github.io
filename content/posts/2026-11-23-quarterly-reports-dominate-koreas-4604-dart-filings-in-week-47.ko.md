@@ -26,6 +26,8 @@ og_image: "images/posts/quarterly-reports-dominate-koreas-4604-dart-filings-in-w
 <!-- syndicator:derived-data -->
 ## 데이터로 보기
 
+*갱신(2026-12-28): DART는 주가 끝난 뒤에도 며칠 동안 접수분을 더 올립니다. 이 글은 2026-11-23 기준 건수를 썼으며, 현재 해당 주 총건수는 4,759건입니다.*
+
 | 지표 | 측정 | 값 | 기간 |
 |---|---|---|---|
 | 공시 유형(금융감독원 전자공시) | 최다 공시 유형의 비중 | 39.66% | 2026-W47 |
