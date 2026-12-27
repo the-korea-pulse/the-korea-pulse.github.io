@@ -15,6 +15,8 @@ description: "About The Korea Pulse — English-language analysis of Korea's eco
 - **Company financial tables from periodic filings**: When covering corporate events such as treasury share cancellations, private share placements, credit-rating outlook revisions, overseas engineering awards, or biotech licensing deals, we pair Korean business reporting with the company’s latest periodic DART filing. Each table computes year-over-year revenue and operating-profit changes and operating margin (operating profit divided by revenue) for the most recently filed quarter, keeping historical financial performance separate from newly announced events.
 - **Monetary policy and official indicators**: For Bank of Korea rate decisions, we track basis-point moves, the count of rate adjustments in the review window, and lending-rate context from the Economic Statistics System (ECOS), alongside inflation and regulatory releases from ministries and the Fair Trade Commission.
 
+We also maintain long-term weekly DART trackers in our [Data](/data/) section, covering [South Korea Corporate Filings](/data/korea-corporate-filings/) (total, audit-report-excluded, and listed-company disclosure volume) and [South Korea Corporate Actions](/data/korea-corporate-actions/) (KOSPI and KOSDAQ capital-raising, shareholder-return, supply-contract, and merger decisions).
+
 ## Recent examples of our coverage
 
 - Corporate governance and capital actions: [Sangsangin approves cancellation of all its treasury shares](/posts/sangsangin-approves-cancellation-of-all-its-treasury-shares/)
@@ -33,6 +35,8 @@ The Korea Pulse provides informational reporting only. We do not offer investmen
 The Korea Pulse는 금융감독원 전자공시시스템(DART), 한국은행 경제통계시스템(ECOS), 정부 부처 자료를 바탕으로 한국 기업 공시와 금융시장, 경제정책을 분석합니다. 매주 월요일에 지난주 DART 공시 건수와 유형 비중, 가장 많이 등장한 회사의 비중을 원자료에서 직접 집계하고(DART는 며칠 동안 접수분을 더 올리므로 조회일 기준 값입니다), 기업 기사에서는 최근 정기보고서 기준 매출·영업이익 증감률과 영업이익률을 별도 표로 정리해 새 공시 사안과 구분해 보여줍니다.
 
 초안 작성에는 AI 도구를 활용하며, 원자료 대조·품질 검사·AI 검수를 통과한 글은 자동 발행할 수 있습니다. 보류된 글은 추가 검토를 거치며, 편집 책임자 HW가 발행본 표본을 점검합니다. 모든 기사는 정보 제공 목적이며 투자 권유가 아닙니다. 자세한 기준은 [편집 방침](../editorial-standards/#ko)에서 확인할 수 있습니다.
+
+장기 시계열은 [데이터](/ko/data/) 섹션에 모아 둡니다. [한국 기업 주간 공시 흐름](/ko/data/korea-corporate-filings/)과 [상장사 자금 조달·주주환원 결정](/ko/data/korea-corporate-actions/) 페이지에서 최근 52주와 전년 대비 추이를 확인할 수 있습니다.
 
 ## Corrections and feedback
 

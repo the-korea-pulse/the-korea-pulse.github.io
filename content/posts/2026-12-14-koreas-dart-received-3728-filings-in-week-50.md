@@ -26,6 +26,8 @@ Mirae Asset Global Investments submitted 122 filings, followed by Hanwha Asset M
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
+*Update (2026-12-28): DART keeps adding entries after a week closes. This article used the count on 2026-12-14; the week now shows 3,960.*
+
 | Metric | What it measures | Value | Period |
 |---|---|---|---|
 | Filing type (DART, FSS) | Share of the most common filing type | 12.5% | 2026-W50 |

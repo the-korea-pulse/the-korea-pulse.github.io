@@ -28,6 +28,8 @@ The counts show where disclosure activity was concentrated by filing type and su
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
+*Update (2026-12-28): DART keeps adding entries after a week closes. This article used the count on 2026-12-07; the week now shows 4,500.*
+
 | Metric | What it measures | Value | Period |
 |---|---|---|---|
 | Filing type (DART, FSS) | Share of the most common filing type | 28.2% | 2026-W49 |

@@ -28,6 +28,8 @@ The counts describe filing frequency; they do not measure the financial size or 
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
+*Update (2026-12-28): DART keeps adding entries after a week closes. This article used the count on 2026-11-16; the week now shows 4,752.*
+
 | Metric | What it measures | Value | Period |
 |---|---|---|---|
 | Filing type (DART, FSS) | Share of the most common filing type | 29.54% | 2026-W46 |

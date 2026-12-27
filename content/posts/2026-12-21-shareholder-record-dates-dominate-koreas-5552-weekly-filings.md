@@ -28,6 +28,8 @@ The five most active submitters filed 464 items, or 8.36% of all filings. Four i
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
+*Update (2026-12-28): DART keeps adding entries after a week closes. This article used the count on 2026-12-21; the week now shows 5,773.*
+
 | Metric | What it measures | Value | Period |
 |---|---|---|---|
 | Filing type (DART, FSS) | Share of the most common filing type | 34.47% | 2026-W51 |
