@@ -1,0 +1,7 @@
+---
+title: "Policy & Regulation"
+---
+
+This section examines monetary policy decisions, inflation trends, competition enforcement, and state-backed industrial projects in South Korea. Recent coverage focuses on three areas: Bank of Korea interest-rate decisions including the [increase to 3.25% in November](/posts/bank-of-korea-raises-policy-rate-to-325/) and the [hold at 3.00% in October](/posts/bank-of-korea-holds-policy-rate-at-300/); consumer price trends such as [September’s easing headline inflation alongside persistent price pressure](/posts/south-koreas-september-inflation-eased-but-price-pressure-persisted/); and regulatory enforcement and energy policy such as the [Fair Trade Commission probe into CJ Freshway](/posts/cj-freshway-faces-korean-antitrust-probe-over-food-supply-bids/) and [Hyundai E&C’s Bulgaria nuclear design contract](/posts/hyundai-ec-signs-additional-design-contract-for-bulgaria-nuclear-project/).
+
+Monetary and macro pieces draw from the Bank of Korea’s Economic Statistics System (ECOS) and ministry releases, presenting policy moves alongside lagged household lending or price series so readers can separate new decisions from prior-month data. The **Bank of Korea Base Rate** is the policy rate set eight times a year by the Monetary Policy Board as the benchmark for repurchase agreements and liquidity facilities with financial institutions, transmitting through short-term market rates to bank deposit and lending rates.
