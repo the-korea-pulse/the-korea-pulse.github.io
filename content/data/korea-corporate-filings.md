@@ -157,18 +157,18 @@ Cumulative filings through W51 of 2026 reached **273,090**, up 12.1% compared wi
 
 </div>
 
-## Periodic Report Deadline Concentration (2026)
+## Peak Weeks for Periodic Reports (2026)
 
-The four peak weeks around 2026 periodic report deadlines accounted for **43,567 filings**, or **16.0%** of year-to-date volume (against a weekly median of 4,060). The largest spike occurred in 2026-W14 (Annual report deadline (Mar)) with 21,880 filings.
+The busiest week for periodic reports in 2026 was 2026-W33, when **3,075** half-year reports made up 32.1% of all filings. Audit reports peak separately: they accounted for 15,361 of the 21,880 filings received in 2026-W14. Report counts cover first filings only, not corrections.
 
 <div class="data-table-wrap">
 
-| Filing window | Peak week | Dates | Weekly filings | Multiple of median | Share of YTD |
+| Report | Peak week | Dates | Reports filed | All filings that week | Share of the week |
 |---|---|---|---:|---:|---:|
-| Annual report deadline (Mar) | 2026-W14 | 2026-03-30 – 2026-04-05 | 21,880 | 5.39x | 8.0% |
-| Q1 report deadline (May) | 2026-W20 | 2026-05-11 – 2026-05-17 | 7,351 | 1.81x | 2.7% |
-| Half-year report deadline (Aug) | 2026-W33 | 2026-08-10 – 2026-08-16 | 9,577 | 2.36x | 3.5% |
-| Q3 report deadline (Nov) | 2026-W47 | 2026-11-16 – 2026-11-22 | 4,759 | 1.17x | 1.7% |
+| Annual report | 2026-W12 | 2026-03-16 – 2026-03-22 | 1,760 | 8,877 | 19.8% |
+| Q1 report | 2026-W20 | 2026-05-11 – 2026-05-17 | 3,058 | 7,351 | 41.6% |
+| Half-year report | 2026-W33 | 2026-08-10 – 2026-08-16 | 3,075 | 9,577 | 32.1% |
+| Q3 report | 2026-W47 | 2026-11-16 – 2026-11-22 | 1,777 | 4,759 | 37.3% |
 
 </div>
 
