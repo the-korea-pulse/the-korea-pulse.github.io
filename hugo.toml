@@ -25,17 +25,21 @@ timeZone = "Asia/Seoul"
       pageRef = "/categories/"
       weight = 2
     [[languages.en.menu.main]]
+      name   = "Data"
+      pageRef = "/data/"
+      weight = 3
+    [[languages.en.menu.main]]
       name   = "About"
       pageRef = "/about/"
-      weight = 3
+      weight = 4
     [[languages.en.menu.main]]
       name   = "Contact"
       pageRef = "/contact/"
-      weight = 4
+      weight = 5
     [[languages.en.menu.main]]
       name   = "Privacy"
       pageRef = "/privacy/"
-      weight = 5
+      weight = 6
     [languages.en.params]
       home_title = "The Korea Pulse — Korea Economy, Markets & Policy Analysis"
     [languages.en.params.category_descriptions]
@@ -55,6 +59,10 @@ timeZone = "Asia/Seoul"
       name   = "카테고리"
       pageRef = "/categories/"
       weight = 2
+    [[languages.ko.menu.main]]
+      name   = "데이터"
+      pageRef = "/data/"
+      weight = 3
     [languages.ko.params]
       home_title = "The Korea Pulse — 한국 경제·시장·정책 분석"
       label_byline = "편집 책임"
