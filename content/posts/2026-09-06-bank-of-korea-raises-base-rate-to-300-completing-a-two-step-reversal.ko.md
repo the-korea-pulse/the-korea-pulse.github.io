@@ -7,7 +7,7 @@ slug: "bank-of-korea-raises-base-rate-to-300-completing-a-two-step-reversal"
 keywords: ["한국은행", "기준금리", "금리 인상", "통화정책", "주택담보대출 금리"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["bok_rate_digest", "dart_disclosure"], "source_urls": ["https://ecos.bok.or.kr", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260904000507"], "issue_cluster_id": "c-73637c326a00"}
+news: {"dateline": null, "source_names": ["bok_rate_digest"], "source_urls": ["https://ecos.bok.or.kr"], "issue_cluster_id": "c-73637c326a00"}
 og_image: "images/posts/bank-of-korea-raises-base-rate-to-300-completing-a-two-step-reversal.jpg"
 ---
 
@@ -37,6 +37,8 @@ og_image: "images/posts/bank-of-korea-raises-base-rate-to-300-completing-a-two-s
 
 연 3.00%는 2025년 2월 인하 직전과 정확히 같은 수준이고, 2024년 10월의 3.25%보다는 0.50%p 낮다. 금통위가 지금 금리를 종착점으로 볼지 중간 기착지로 볼지는, 이번 인상을 미리 반영했던 바로 그 시장 가격들 — 콜금리, CD 금리, 그리고 국고채 3년물과 기준금리의 격차 — 에서 가장 먼저 드러날 것이다.
 
+*정정(2026-12-27): 출처 목록에 이 글과 무관한 회사의 DART 공시가 들어 있어 뺐습니다. 본문 수치의 출처는 한국은행입니다.*
+
 <!-- syndicator:derived-data -->
 ## 데이터로 보기
 
@@ -46,10 +48,9 @@ og_image: "images/posts/bank-of-korea-raises-base-rate-to-300-completing-a-two-s
 | 기준금리(한국은행) | 관측 기간 내 금리 변경 횟수 | 6 | 2026-08-27 |
 
 <details class="sources">
-<summary>Sources (2) — Bank of Korea (ECOS) · DART (Financial Supervisory Service)</summary>
+<summary>Sources (1) — Bank of Korea (ECOS)</summary>
 <ul>
 <li><a href="https://ecos.bok.or.kr">Bank of Korea (ECOS)</a>, 2026-08-27</li>
-<li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260904000507">DART (Financial Supervisory Service)</a>, 2026-09-04</li>
 </ul>
-<p>출처: 한국은행 경제통계시스템(ECOS) 출처: 금융감독원 전자공시시스템(DART)</p>
+<p>출처: 한국은행 경제통계시스템(ECOS)</p>
 </details>

@@ -7,7 +7,7 @@ slug: "bank-of-korea-raises-base-rate-to-300-completing-a-two-step-reversal"
 keywords: ["Bank of Korea", "base rate", "interest rates", "monetary policy", "Korea economy"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["bok_rate_digest", "dart_disclosure"], "source_urls": ["https://ecos.bok.or.kr", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260904000507"], "issue_cluster_id": "c-73637c326a00"}
+news: {"dateline": null, "source_names": ["bok_rate_digest"], "source_urls": ["https://ecos.bok.or.kr"], "issue_cluster_id": "c-73637c326a00"}
 og_image: "images/posts/bank-of-korea-raises-base-rate-to-300-completing-a-two-step-reversal.jpg"
 ---
 
@@ -37,6 +37,8 @@ The committee has functioned since the Bank of Korea's founding in 1950, and a 2
 
 At 3.00%, policy sits exactly where it did before the February 2025 cut, and 50 basis points below the 3.25% level of October 2024. Whether the committee treats the current rate as a stopping point or a waypoint will show up first in the same market prices that anticipated this move — the call rate, CD pricing, and the three-year bond's premium over the policy rate.
 
+*Correction (2026-12-27): The source list included an unrelated company’s DART filing. It has been removed; the figures come from the Bank of Korea.*
+
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
@@ -46,10 +48,9 @@ At 3.00%, policy sits exactly where it did before the February 2025 cut, and 50 
 | Base rate (Bank of Korea) | Rate changes within the review window | 6 | 2026-08-27 |
 
 <details class="sources">
-<summary>Sources (2) — Bank of Korea (ECOS) · DART (Financial Supervisory Service)</summary>
+<summary>Sources (1) — Bank of Korea (ECOS)</summary>
 <ul>
 <li><a href="https://ecos.bok.or.kr">Bank of Korea (ECOS)</a>, 2026-08-27</li>
-<li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20260904000507">DART (Financial Supervisory Service)</a>, 2026-09-04</li>
 </ul>
-<p>출처: 한국은행 경제통계시스템(ECOS) 출처: 금융감독원 전자공시시스템(DART)</p>
+<p>출처: 한국은행 경제통계시스템(ECOS)</p>
 </details>
