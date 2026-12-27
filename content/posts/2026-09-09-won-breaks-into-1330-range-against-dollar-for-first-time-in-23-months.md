@@ -27,12 +27,7 @@ The pattern of the past three sessions also shows the decline was not a straight
 
 Where the rate settles from here will determine whether the 1,330 range marks a brief undershoot or a new operating band for the currency. The next daily fixings will show whether the two-year threshold holds as a floor or gives way further.
 
-<!-- syndicator:derived-data -->
-## By the Numbers
-
-| Metric | What it measures | Value | Period |
-|---|---|---|---|
-| Won–dollar exchange rate (Seoul Money Brokerage Services) | Change from the previous period | −0.11% | 2026-09-08 → 2026-09-09 |
+*Update (2026-12-27): We removed a one-line table of the won–dollar reference rate. Seoul Money Brokerage Services publishes that rate, and reusing it on this site needs its approval.*
 
 <details class="sources">
 <summary>Sources (7) — Yonhap News Agency · ChosunBiz</summary>

@@ -31,12 +31,7 @@ The reported figures come with real limits. They do not reveal how much rent the
 
 What the number does measure is a starting-line gap. A five-year-old with rental income begins accumulating capital before entering elementary school, while most Koreans will spend decades of wages trying to buy a first home. In a country where housing already sits at the center of debates over inequality, fertility, and generational fairness, 179 children earning rent before kindergarten is the kind of statistic that gives an abstract argument a face — one that, as the reports pointedly note, is still in diapers.
 
-<!-- syndicator:derived-data -->
-## By the Numbers
-
-| Metric | What it measures | Value | Period |
-|---|---|---|---|
-| Housing price index (KB Kookmin Bank, via ECOS) | Change from the previous period | +0.27% | 2026-07 → 2026-08 |
+*Update (2026-12-27): We removed a one-line table of nationwide home prices. KB Kookmin Bank publishes that index, and reusing it on this site needs its approval.*
 
 <details class="sources">
 <summary>Sources (3) — Yonhap News Agency · The Korea Economic Daily · Maeil Business Newspaper</summary>

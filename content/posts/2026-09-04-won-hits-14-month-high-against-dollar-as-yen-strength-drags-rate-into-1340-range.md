@@ -27,12 +27,7 @@ A sustained move below the mid-1,300s would matter well beyond trading desks. A 
 
 Whether the move holds is the open question. It rests partly on factors outside Korea's control — above all whether Japanese authorities act, or merely keep markets guessing, and how the dollar behaves globally. The intraday dip into the 1,340 range is a milestone after 14 months above it, but the rate has not yet shown it can close and stay there.
 
-<!-- syndicator:derived-data -->
-## By the Numbers
-
-| Metric | What it measures | Value | Period |
-|---|---|---|---|
-| Won–dollar exchange rate (Seoul Money Brokerage Services) | Change from the previous period | −0.72% | 2026-09-03 → 2026-09-04 |
+*Update (2026-12-27): We removed a one-line table of the won–dollar reference rate. Seoul Money Brokerage Services publishes that rate, and reusing it on this site needs its approval.*
 
 <details class="sources">
 <summary>Sources (6) — Yonhap News Agency · MyDaily (Music) · Ministry of Economy and Finance</summary>

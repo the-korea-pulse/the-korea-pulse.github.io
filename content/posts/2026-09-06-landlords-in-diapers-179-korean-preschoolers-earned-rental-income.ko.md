@@ -31,12 +31,7 @@ og_image: "images/posts/landlords-in-diapers-179-korean-preschoolers-earned-rent
 
 이 숫자가 확실하게 보여주는 것은 출발선의 격차다. 임대소득이 있는 다섯 살 아이는 초등학교 입학 전부터 자본을 쌓기 시작하지만, 대부분의 한국인은 첫 집을 마련하기 위해 수십 년 치 월급을 쏟아붓는다. 주거 문제가 이미 불평등, 저출산, 세대 간 공정 논쟁의 한복판에 놓인 나라에서, 유치원에 가기도 전에 월세를 받는 아이 179명은 추상적인 논쟁에 얼굴을 붙여주는 통계다. 그리고 보도가 꼬집듯, 그 얼굴은 아직 기저귀를 차고 있다.
 
-<!-- syndicator:derived-data -->
-## 데이터로 보기
-
-| 지표 | 측정 | 값 | 기간 |
-|---|---|---|---|
-| 주택매매가격지수(KB국민은행, ECOS 수록) | 직전 기간 대비 증감 | +0.27% | 2026-07 → 2026-08 |
+*수정(2026-12-27): 전국 주택매매가격지수 한 줄 표를 뺐습니다. 이 지수는 KB국민은행이 만들며, 이 사이트에 다시 실으려면 그 기관의 승인이 필요합니다.*
 
 <details class="sources">
 <summary>Sources (3) — Yonhap News Agency · The Korea Economic Daily · Maeil Business Newspaper</summary>
