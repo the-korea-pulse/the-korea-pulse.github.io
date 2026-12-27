@@ -27,12 +27,7 @@ og_image: "images/posts/won-hits-14-month-high-against-dollar-as-yen-strength-dr
 
 이 흐름이 이어질지는 아직 열린 질문이다. 상당 부분은 한국 밖의 변수에 달려 있다. 무엇보다 일본 당국이 실제로 행동에 나설지 아니면 시장을 계속 긴장시키기만 할지, 그리고 달러가 세계적으로 어떻게 움직일지가 관건이다. 장중 1340원대 진입은 14개월 만의 이정표지만, 환율이 그 수준에서 종가를 형성하고 유지될 수 있다는 사실은 아직 확인되지 않았다.
 
-<!-- syndicator:derived-data -->
-## 데이터로 보기
-
-| 지표 | 측정 | 값 | 기간 |
-|---|---|---|---|
-| 원/달러 환율(서울외국환중개 고시, ECOS 수록) | 직전 기간 대비 증감 | −0.72% | 2026-09-03 → 2026-09-04 |
+*수정(2026-12-27): 원/달러 매매기준율 한 줄 표를 뺐습니다. 이 환율은 서울외국환중개가 고시하며, 이 사이트에 다시 실으려면 그 기관의 승인이 필요합니다.*
 
 <details class="sources">
 <summary>Sources (6) — Yonhap News Agency · MyDaily (Music) · Ministry of Economy and Finance</summary>

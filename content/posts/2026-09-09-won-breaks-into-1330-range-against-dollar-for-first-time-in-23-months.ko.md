@@ -27,12 +27,7 @@ og_image: "images/posts/won-breaks-into-1330-range-against-dollar-for-first-time
 
 앞으로 환율이 어느 수준에 자리 잡느냐에 따라 1,330원대가 잠깐 스쳐 간 저점이 될지, 원화의 새로운 등락 범위가 될지 갈린다. 2년 가까이 지켜져 온 이 선이 바닥 역할을 할지, 아니면 더 밀려 내려갈지는 다음 기준 환율들이 보여줄 것이다.
 
-<!-- syndicator:derived-data -->
-## 데이터로 보기
-
-| 지표 | 측정 | 값 | 기간 |
-|---|---|---|---|
-| 원/달러 환율(서울외국환중개 고시, ECOS 수록) | 직전 기간 대비 증감 | −0.11% | 2026-09-08 → 2026-09-09 |
+*수정(2026-12-27): 원/달러 매매기준율 한 줄 표를 뺐습니다. 이 환율은 서울외국환중개가 고시하며, 이 사이트에 다시 실으려면 그 기관의 승인이 필요합니다.*
 
 <details class="sources">
 <summary>Sources (7) — Yonhap News Agency · ChosunBiz</summary>

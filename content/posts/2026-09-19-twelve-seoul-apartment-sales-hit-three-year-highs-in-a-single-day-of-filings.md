@@ -39,12 +39,7 @@ What the list does establish is breadth. Records were set in the Jugong redevelo
 
 *Correction (2026-12-25): We removed a closing paragraph about the Finance Ministry’s September assessment of economic trends. The report came out on Sept. 11, not in the week of these filings, and the article had not used its contents.*
 
-<!-- syndicator:derived-data -->
-## By the Numbers
-
-| Metric | What it measures | Value | Period |
-|---|---|---|---|
-| Housing price index (KB Kookmin Bank, via ECOS) | Change from the previous period | +0.27% | 2026-07 → 2026-08 |
+*Update (2026-12-27): We removed a one-line table of nationwide home prices. KB Kookmin Bank publishes that index, and reusing it on this site needs its approval.*
 
 <details class="sources">
 <summary>Sources (12) — Maeil Business Newspaper</summary>

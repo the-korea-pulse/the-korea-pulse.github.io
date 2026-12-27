@@ -39,12 +39,7 @@ og_image: "images/posts/twelve-seoul-apartment-sales-hit-three-year-highs-in-a-s
 
 *정정(2026-12-25): 재정경제부 9월 경제동향 자료를 언급한 마지막 문단을 뺐습니다. 이 자료는 9월 11일에 나와 이번 거래 신고와 같은 주의 자료가 아니었고, 기사에서 그 내용을 쓰지도 않았습니다.*
 
-<!-- syndicator:derived-data -->
-## 데이터로 보기
-
-| 지표 | 측정 | 값 | 기간 |
-|---|---|---|---|
-| 주택매매가격지수(KB국민은행, ECOS 수록) | 직전 기간 대비 증감 | +0.27% | 2026-07 → 2026-08 |
+*수정(2026-12-27): 전국 주택매매가격지수 한 줄 표를 뺐습니다. 이 지수는 KB국민은행이 만들며, 이 사이트에 다시 실으려면 그 기관의 승인이 필요합니다.*
 
 <details class="sources">
 <summary>Sources (12) — Maeil Business Newspaper</summary>
