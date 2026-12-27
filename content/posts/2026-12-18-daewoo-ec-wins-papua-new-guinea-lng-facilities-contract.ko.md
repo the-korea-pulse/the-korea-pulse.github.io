@@ -4,6 +4,8 @@ date: "2026-12-18"
 draft: false
 description: "대우건설이 1조9702억 원 규모의 파푸아뉴기니 LNG 시설 공사 계약을 공시했다. 최근 공시 분기 영업이익도 늘었다."
 slug: "daewoo-ec-wins-papua-new-guinea-lng-facilities-contract"
+url: "/ko/reports/daewoo-ec-wins-papua-new-guinea-lng-facilities-contract/"
+aliases: ["/posts/daewoo-ec-wins-papua-new-guinea-lng-facilities-contract/"]
 keywords: ["대우건설", "파푸아뉴기니", "액화천연가스", "시설 공사", "영업이익"]
 categories: ["Trade & Industry"]
 media_type: "news"

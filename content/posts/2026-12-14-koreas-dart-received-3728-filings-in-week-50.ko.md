@@ -4,6 +4,8 @@ date: "2026-12-14"
 draft: false
 description: "2026년 50주차 DART에는 3,728건의 공시가 접수됐으며, 주주명부 폐쇄·기준일 공시가 가장 많고 상위 5개 유형이 전체의 38.65%를 차지했다."
 slug: "koreas-dart-received-3728-filings-in-week-50"
+url: "/ko/reports/koreas-dart-received-3728-filings-in-week-50/"
+aliases: ["/posts/koreas-dart-received-3728-filings-in-week-50/"]
 keywords: ["전자공시시스템", "DART", "기준일", "주식 보유 보고", "증권 공시"]
 categories: ["Markets & Stocks"]
 media_type: "news"
