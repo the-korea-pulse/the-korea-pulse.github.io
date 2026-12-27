@@ -7,7 +7,7 @@ slug: "samsung-keeps-chip-and-galaxy-chiefs-names-new-leaders-below-them"
 keywords: ["삼성전자", "전영현", "노태문", "메모리 반도체", "갤럭시"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261120040151003", "https://www.yna.co.kr/view/AKR20261120040100003", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000607"], "issue_cluster_id": "c-fbf1c3367654"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261120040151003", "https://www.yna.co.kr/view/AKR20261120040100003", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001482"], "issue_cluster_id": "c-fbf1c3367654"}
 og_image: "images/posts/samsung-keeps-chip-and-galaxy-chiefs-names-new-leaders-below-them.jpg"
 ---
 
@@ -20,6 +20,8 @@ og_image: "images/posts/samsung-keeps-chip-and-galaxy-chiefs-names-new-leaders-b
 ## 실적 배경
 
 삼성전자 공시에 따르면 2025년 3분기부터 2026년 3분기까지 매출은 **+126.88%**, 영업이익은 **+783.12%** 증가했다. 2026년 3분기 영업이익률은 **55.03%**였다. 이 수치는 해당 기간의 실적을 보여주지만, 삼성전자가 이번 인사를 단행한 이유를 설명하지는 않는다.
+
+*정정(2026-12-27): 출처 목록에 삼성바이오로직스 지분 보고가 잘못 연결돼 있었습니다. 실적 수치의 출처인 삼성전자 분기보고서로 바꿨습니다.*
 
 <!-- syndicator:derived-data -->
 ## 데이터로 보기
@@ -35,7 +37,7 @@ og_image: "images/posts/samsung-keeps-chip-and-galaxy-chiefs-names-new-leaders-b
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20261120040151003">Yonhap News Agency</a>, 2026-11-20</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261120040100003">Yonhap News Agency</a>, 2026-11-20</li>
-<li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120000607">DART (Financial Supervisory Service)</a>, 2026-11-20</li>
+<li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116001482">DART (Financial Supervisory Service)</a>, 2026-11-16</li>
 </ul>
 <p>출처: 금융감독원 전자공시시스템(DART)</p>
 </details>
