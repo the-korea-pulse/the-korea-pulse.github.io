@@ -7,22 +7,33 @@ description: "About The Korea Pulse — English-language analysis of Korea's eco
 
 [한국어 안내](#ko)
 
-**The Korea Pulse** publishes English-language analysis of Korea's economy, financial markets, corporate activity, and public policy for a global audience of investors, analysts, and Korea-focused readers who do not read Korean.
+**The Korea Pulse** reports on South Korean corporate filings, financial markets, and economic policy in English, pairing Korean-language disclosures and official statistics with plain-language context.
 
-## What we cover
+## What we count and compile
 
-We track developments across Korean markets and industry — equities, currency and monetary policy, semiconductors and biotech, real estate, and government economic policy — and explain what they mean, not just what happened.
+- **Weekly DART disclosure tallies**: Each Monday we count the previous week’s filings on the Financial Supervisory Service’s Electronic Disclosure System (DART): the total, the number of distinct filing types, the leading type’s share, the share of the company that appears most often, and the change from the week before. DART keeps adding entries for several days after a week closes, so our counts are as of the day we took them. One example is [Shareholder Record Dates Dominate Korea’s 5,552 Weekly Filings](/posts/shareholder-record-dates-dominate-koreas-5552-weekly-filings/).
+- **Company financial tables from periodic filings**: When covering corporate events such as treasury share cancellations, private share placements, credit-rating outlook revisions, overseas engineering awards, or biotech licensing deals, we pair Korean business reporting with the company’s latest periodic DART filing. Each table computes year-over-year revenue and operating-profit changes and operating margin (operating profit divided by revenue) for the most recently filed quarter, keeping historical financial performance separate from newly announced events.
+- **Monetary policy and official indicators**: For Bank of Korea rate decisions, we track basis-point moves, the count of rate adjustments in the review window, and lending-rate context from the Economic Statistics System (ECOS), alongside inflation and regulatory releases from ministries and the Fair Trade Commission.
 
-## How our articles are made
+## Recent examples of our coverage
 
-For data stories, we calculate measures such as a weekly count of regulatory filings in DART from the underlying records. Other pieces bring together figures and reporting from several sources. Each article links to its sources.
+- Corporate governance and capital actions: [Sangsangin approves cancellation of all its treasury shares](/posts/sangsangin-approves-cancellation-of-all-its-treasury-shares/)
+- Central bank policy: [Bank of Korea Raises Policy Rate to 3.25%](/posts/bank-of-korea-raises-policy-rate-to-325/)
+- Overseas industrial contracts: [Hyundai E&C Wins Papua New Guinea LNG Construction Project](/posts/hyundai-ec-wins-papua-new-guinea-lng-construction-project/)
+- Pharmaceutical licensing: [G2GBIO licenses long-acting dementia drug technology for Europe](/posts/g2gbio-licenses-long-acting-dementia-drug-technology-for-europe/)
 
-We use AI to help draft the text. Articles can publish automatically after source-data checks, quality checks and an AI review. Flagged articles are held for further review. HW has editorial responsibility and we spot-check published work. Read our [editorial standards](../editorial-standards/).
+## Data checks, editorial scope, and AI use
+
+Derived figures in our tables are computed by software from the underlying DART and ECOS records, and every article links to its sources at the foot of the page. Drafts are assisted by AI and screened by source-data checks, quality rules, and an AI review; pieces that pass may publish automatically, while flagged drafts are held for further review. HW holds editorial responsibility and spot-checks published articles, posting visible notes when filings prompt an update or correction. Full sourcing and correction policies are set out in our [editorial standards](../editorial-standards/).
+
+The Korea Pulse provides informational reporting only. We do not offer investment advice, stock recommendations, or price targets, and we do not publish sponsored coverage.
 
 ## 한국어 안내 {#ko}
 
-전자공시시스템(DART) 자료로 한 주 동안 유형별 공시 건수를 직접 집계합니다. 여러 자료를 대조해 쓴 분석도 있습니다. 각 기사의 하단에서 출처를 확인할 수 있습니다. AI가 초안 작성을 돕고, 원자료 대조와 품질 검사, AI 검수를 통과한 글은 자동 발행할 수 있습니다. 보류된 글은 추가 검토하며 발행 뒤에도 표본을 점검합니다. [편집 책임자와 정정 방침](../editorial-standards/#ko)을 확인하세요.
+The Korea Pulse는 금융감독원 전자공시시스템(DART), 한국은행 경제통계시스템(ECOS), 정부 부처 자료를 바탕으로 한국 기업 공시와 금융시장, 경제정책을 분석합니다. 매주 월요일에 지난주 DART 공시 건수와 유형 비중, 가장 많이 등장한 회사의 비중을 원자료에서 직접 집계하고(DART는 며칠 동안 접수분을 더 올리므로 조회일 기준 값입니다), 기업 기사에서는 최근 정기보고서 기준 매출·영업이익 증감률과 영업이익률을 별도 표로 정리해 새 공시 사안과 구분해 보여줍니다.
+
+초안 작성에는 AI 도구를 활용하며, 원자료 대조·품질 검사·AI 검수를 통과한 글은 자동 발행할 수 있습니다. 보류된 글은 추가 검토를 거치며, 편집 책임자 HW가 발행본 표본을 점검합니다. 모든 기사는 정보 제공 목적이며 투자 권유가 아닙니다. 자세한 기준은 [편집 방침](../editorial-standards/#ko)에서 확인할 수 있습니다.
 
 ## Corrections and feedback
 
-If you believe an article contains an error, please see our [Contact](../contact/) page.
+To flag an error or request a review, reach us through the [Contact](../contact/) page.
