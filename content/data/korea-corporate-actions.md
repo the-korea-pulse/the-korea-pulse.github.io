@@ -1,14 +1,14 @@
 ---
 title: "South Korea Corporate Actions 2026: Capital Raising & Buybacks"
-date: "2026-12-14"
-lastmod: "2026-12-20"
+date: "2026-12-21"
+lastmod: "2026-12-27"
 draft: false
-description: "KOSPI and KOSDAQ logged 147 tracked corporate-action decisions in W51 2026 (provisional): 25 capital raising, 41 buybacks/cancellations."
-summary_md: "In the week of December 14–20, 2026 (W51, provisional), KOSPI and KOSDAQ firms filed **147 tracked decisions**, including 25 capital-raising and 41 shareholder-return filings."
-dataset: {"name": "South Korea KOSPI & KOSDAQ Corporate Action Decisions (2026)", "description": "KOSPI and KOSDAQ logged 147 tracked corporate-action decisions in W51 2026 (provisional): 25 capital raising, 41 buybacks/cancellations.", "temporalCoverage": "2024-12-23/2026-12-20", "measurementTechnique": "weekly KOSPI and KOSDAQ initial corporate action disclosure counts", "variableMeasured": ["Treasury share purchase", "Share cancellation", "Treasury share disposal", "Rights offering", "Convertible bonds", "Supply contract", "Merger"], "isBasedOn": "https://dart.fss.or.kr"}
+description: "KOSPI and KOSDAQ logged 143 tracked corporate-action decisions in W52 2026 (provisional): 27 capital raising, 26 buybacks/cancellations."
+summary_md: "In the week of December 21–27, 2026 (W52, provisional), KOSPI and KOSDAQ firms filed **143 tracked decisions**, including 27 capital-raising and 26 shareholder-return filings."
+dataset: {"name": "South Korea KOSPI & KOSDAQ Corporate Action Decisions (2026)", "description": "KOSPI and KOSDAQ logged 143 tracked corporate-action decisions in W52 2026 (provisional): 27 capital raising, 26 buybacks/cancellations.", "temporalCoverage": "2024-12-23/2026-12-27", "measurementTechnique": "weekly KOSPI and KOSDAQ initial corporate action disclosure counts", "variableMeasured": ["Treasury share purchase", "Share cancellation", "Treasury share disposal", "Rights offering", "Convertible bonds", "Supply contract", "Merger"], "isBasedOn": "https://dart.fss.or.kr"}
 ---
 
-In the week of December 14–20, 2026 (W51, **provisional**), KOSPI and KOSDAQ listed companies filed **147 tracked corporate-action decisions** (56 on KOSPI, 91 on KOSDAQ), unchanged from 2025-W51 (147). Capital-raising decisions (rights offerings and convertible bonds) totaled **25**, shareholder-return decisions (treasury share purchases and share cancellations) totaled **41**, and supply contracts totaled **71**.
+In the week of December 21–27, 2026 (W52, **provisional**), KOSPI and KOSDAQ listed companies filed **143 tracked corporate-action decisions** (64 on KOSPI, 79 on KOSDAQ), down 5.3% from 2025-W52 (151). Capital-raising decisions (rights offerings and convertible bonds) totaled **27**, shareholder-return decisions (treasury share purchases and share cancellations) totaled **26**, and supply contracts totaled **73**.
 
 > **Scope note**: Counts cover initial (non-amended) filings by KOSPI and KOSDAQ listed companies only and exclude subsidiary-level notices. Figures measure filing **counts**, not monetary value, and the latest week is **provisional** due to DART post-week reporting lag.
 
@@ -16,7 +16,7 @@ In the week of December 14–20, 2026 (W51, **provisional**), KOSPI and KOSDAQ l
 <div class="data-chart-desktop">
 <svg viewBox="0 0 640 270" role="img" aria-labelledby="dart-ca-d-en-title dart-ca-d-en-desc" style="width:100%;height:auto;display:block;font-family:inherit">
 <title id="dart-ca-d-en-title">Weekly Capital Raising vs. Shareholder Return Decisions (52 Weeks)</title>
-<desc id="dart-ca-d-en-desc">Weekly counts of KOSPI and KOSDAQ capital-raising decisions (rights offerings and convertible bonds) versus shareholder-return decisions (treasury share purchases and share cancellations) from 2025-W52 to 2026-W51.</desc>
+<desc id="dart-ca-d-en-desc">Weekly counts of KOSPI and KOSDAQ capital-raising decisions (rights offerings and convertible bonds) versus shareholder-return decisions (treasury share purchases and share cancellations) from 2026-W01 to 2026-W52.</desc>
 <rect x="0" y="0" width="640" height="270" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="56.0" y1="22.0" x2="76.0" y2="22.0" stroke="var(--link, #7048e8)" stroke-width="2.5"/>
 <text x="82.0" y="26.0" font-size="12.0" fill="var(--text, #1a1a1a)">Capital raising (rights + CB)</text>
@@ -30,20 +30,20 @@ In the week of December 14–20, 2026 (W51, **provisional**), KOSPI and KOSDAQ l
 <text x="48.0" y="108.0" text-anchor="end" font-size="12.0" fill="var(--text-muted, #666)">40</text>
 <line x1="56.0" y1="44.0" x2="620.0" y2="44.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="48.0" y="48.0" text-anchor="end" font-size="12.0" fill="var(--text-muted, #666)">60</text>
-<polyline fill="none" stroke="#20a779" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="56.0,203.0 67.1,212.0 78.1,182.0 89.2,194.0 100.2,179.0 111.3,173.0 122.4,143.0 133.4,77.0 144.5,197.0 155.5,128.0 166.6,134.0 177.6,122.0 188.7,125.0 199.8,98.0 210.8,161.0 221.9,197.0 232.9,197.0 244.0,155.0 255.1,176.0 266.1,191.0 277.2,152.0 288.2,161.0 299.3,158.0 310.4,140.0 321.4,71.0 332.5,116.0 343.5,119.0 354.6,140.0 365.6,113.0 376.7,170.0 387.8,98.0 398.8,128.0 409.9,149.0 420.9,122.0 432.0,176.0 443.1,176.0 454.1,149.0 465.2,170.0 476.2,155.0 487.3,191.0 498.4,98.0 509.4,179.0 520.5,164.0 531.5,131.0 542.6,137.0 553.6,95.0 564.7,77.0 575.8,83.0 586.8,80.0 597.9,119.0 608.9,122.0 620.0,101.0"/>
-<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="56.0,155.0 67.1,203.0 78.1,197.0 89.2,191.0 100.2,152.0 111.3,191.0 122.4,185.0 133.4,146.0 144.5,206.0 155.5,188.0 166.6,197.0 177.6,155.0 188.7,173.0 199.8,173.0 210.8,158.0 221.9,179.0 232.9,143.0 244.0,158.0 255.1,146.0 266.1,164.0 277.2,116.0 288.2,152.0 299.3,179.0 310.4,194.0 321.4,155.0 332.5,167.0 343.5,131.0 354.6,146.0 365.6,158.0 376.7,182.0 387.8,167.0 398.8,185.0 409.9,164.0 420.9,185.0 432.0,164.0 443.1,143.0 454.1,161.0 465.2,161.0 476.2,167.0 487.3,185.0 498.4,167.0 509.4,179.0 520.5,176.0 531.5,161.0 542.6,173.0 553.6,185.0 564.7,188.0 575.8,176.0 586.8,173.0 597.9,146.0 608.9,164.0 620.0,149.0"/>
-<circle cx="620.0" cy="149.0" r="4" fill="var(--link, #7048e8)"/>
-<text x="56.0" y="244.0" text-anchor="start" font-size="12.0" fill="var(--text-muted, #666)">2025-W52</text>
-<text x="199.8" y="244.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W13</text>
-<text x="343.5" y="244.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W26</text>
-<text x="487.3" y="244.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W39</text>
-<text x="620.0" y="244.0" text-anchor="end" font-size="12.0" fill="var(--text-muted, #666)">2026-W51</text>
+<polyline fill="none" stroke="#20a779" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="56.0,212.0 67.1,182.0 78.1,194.0 89.2,179.0 100.2,173.0 111.3,143.0 122.4,77.0 133.4,197.0 144.5,128.0 155.5,134.0 166.6,122.0 177.6,125.0 188.7,98.0 199.8,161.0 210.8,197.0 221.9,197.0 232.9,155.0 244.0,176.0 255.1,191.0 266.1,152.0 277.2,161.0 288.2,158.0 299.3,140.0 310.4,71.0 321.4,116.0 332.5,119.0 343.5,140.0 354.6,113.0 365.6,170.0 376.7,98.0 387.8,128.0 398.8,149.0 409.9,122.0 420.9,176.0 432.0,176.0 443.1,149.0 454.1,170.0 465.2,155.0 476.2,191.0 487.3,98.0 498.4,179.0 509.4,164.0 520.5,131.0 531.5,137.0 542.6,95.0 553.6,77.0 564.7,83.0 575.8,80.0 586.8,119.0 597.9,122.0 608.9,101.0 620.0,146.0"/>
+<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="56.0,203.0 67.1,197.0 78.1,191.0 89.2,152.0 100.2,191.0 111.3,185.0 122.4,146.0 133.4,206.0 144.5,188.0 155.5,197.0 166.6,155.0 177.6,173.0 188.7,173.0 199.8,158.0 210.8,179.0 221.9,143.0 232.9,158.0 244.0,146.0 255.1,164.0 266.1,116.0 277.2,152.0 288.2,179.0 299.3,194.0 310.4,155.0 321.4,167.0 332.5,131.0 343.5,146.0 354.6,158.0 365.6,182.0 376.7,167.0 387.8,185.0 398.8,164.0 409.9,185.0 420.9,164.0 432.0,143.0 443.1,161.0 454.1,161.0 465.2,167.0 476.2,185.0 487.3,167.0 498.4,179.0 509.4,176.0 520.5,161.0 531.5,173.0 542.6,185.0 553.6,188.0 564.7,176.0 575.8,173.0 586.8,146.0 597.9,164.0 608.9,149.0 620.0,143.0"/>
+<circle cx="620.0" cy="143.0" r="4" fill="var(--link, #7048e8)"/>
+<text x="56.0" y="244.0" text-anchor="start" font-size="12.0" fill="var(--text-muted, #666)">2026-W01</text>
+<text x="199.8" y="244.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W14</text>
+<text x="343.5" y="244.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W27</text>
+<text x="487.3" y="244.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W40</text>
+<text x="620.0" y="244.0" text-anchor="end" font-size="12.0" fill="var(--text-muted, #666)">2026-W52</text>
 </svg>
 </div>
 <div class="data-chart-mobile">
 <svg viewBox="0 0 360 252" role="img" aria-labelledby="dart-ca-m-en-title dart-ca-m-en-desc" style="width:100%;height:auto;display:block;font-family:inherit">
 <title id="dart-ca-m-en-title">Weekly Capital Raising vs. Shareholder Return Decisions (52 Weeks)</title>
-<desc id="dart-ca-m-en-desc">Weekly counts of KOSPI and KOSDAQ capital-raising decisions (rights offerings and convertible bonds) versus shareholder-return decisions (treasury share purchases and share cancellations) from 2025-W52 to 2026-W51.</desc>
+<desc id="dart-ca-m-en-desc">Weekly counts of KOSPI and KOSDAQ capital-raising decisions (rights offerings and convertible bonds) versus shareholder-return decisions (treasury share purchases and share cancellations) from 2026-W01 to 2026-W52.</desc>
 <rect x="0" y="0" width="360" height="252" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="44.0" y1="18.0" x2="62.0" y2="18.0" stroke="var(--link, #7048e8)" stroke-width="2.5"/>
 <text x="68.0" y="22.0" font-size="11.5" fill="var(--text, #1a1a1a)">Capital raising (rights + CB)</text>
@@ -57,54 +57,54 @@ In the week of December 14–20, 2026 (W51, **provisional**), KOSPI and KOSDAQ l
 <text x="36.0" y="108.7" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">40</text>
 <line x1="44.0" y1="52.0" x2="346.0" y2="52.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="36.0" y="56.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">60</text>
-<polyline fill="none" stroke="#20a779" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="44.0,191.6 49.9,199.5 55.8,173.1 61.8,183.7 67.7,170.5 73.6,165.2 79.5,138.9 85.5,81.0 91.4,186.3 97.3,125.7 103.2,131.0 109.1,120.5 115.1,123.1 121.0,99.4 126.9,154.7 132.8,186.3 138.7,186.3 144.7,149.4 150.6,167.9 156.5,181.0 162.4,146.8 168.4,154.7 174.3,152.1 180.2,136.3 186.1,75.7 192.0,115.2 198.0,117.8 203.9,136.3 209.8,112.6 215.7,162.6 221.6,99.4 227.6,125.7 233.5,144.2 239.4,120.5 245.3,167.9 251.3,167.9 257.2,144.2 263.1,162.6 269.0,149.4 274.9,181.0 280.9,99.4 286.8,170.5 292.7,157.3 298.6,128.4 304.5,133.6 310.5,96.8 316.4,81.0 322.3,86.2 328.2,83.6 334.2,117.8 340.1,120.5 346.0,102.0"/>
-<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="44.0,149.4 49.9,191.6 55.8,186.3 61.8,181.0 67.7,146.8 73.6,181.0 79.5,175.8 85.5,141.5 91.4,194.2 97.3,178.4 103.2,186.3 109.1,149.4 115.1,165.2 121.0,165.2 126.9,152.1 132.8,170.5 138.7,138.9 144.7,152.1 150.6,141.5 156.5,157.3 162.4,115.2 168.4,146.8 174.3,170.5 180.2,183.7 186.1,149.4 192.0,160.0 198.0,128.4 203.9,141.5 209.8,152.1 215.7,173.1 221.6,160.0 227.6,175.8 233.5,157.3 239.4,175.8 245.3,157.3 251.3,138.9 257.2,154.7 263.1,154.7 269.0,160.0 274.9,175.8 280.9,160.0 286.8,170.5 292.7,167.9 298.6,154.7 304.5,165.2 310.5,175.8 316.4,178.4 322.3,167.9 328.2,165.2 334.2,141.5 340.1,157.3 346.0,144.2"/>
-<circle cx="346.0" cy="144.2" r="4" fill="var(--link, #7048e8)"/>
-<text x="44.0" y="230.0" text-anchor="start" font-size="11.5" fill="var(--text-muted, #666)">25-W52</text>
-<text x="198.0" y="230.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">26-W26</text>
-<text x="346.0" y="230.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">26-W51</text>
+<polyline fill="none" stroke="#20a779" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="44.0,199.5 49.9,173.1 55.8,183.7 61.8,170.5 67.7,165.2 73.6,138.9 79.5,81.0 85.5,186.3 91.4,125.7 97.3,131.0 103.2,120.5 109.1,123.1 115.1,99.4 121.0,154.7 126.9,186.3 132.8,186.3 138.7,149.4 144.7,167.9 150.6,181.0 156.5,146.8 162.4,154.7 168.4,152.1 174.3,136.3 180.2,75.7 186.1,115.2 192.0,117.8 198.0,136.3 203.9,112.6 209.8,162.6 215.7,99.4 221.6,125.7 227.6,144.2 233.5,120.5 239.4,167.9 245.3,167.9 251.3,144.2 257.2,162.6 263.1,149.4 269.0,181.0 274.9,99.4 280.9,170.5 286.8,157.3 292.7,128.4 298.6,133.6 304.5,96.8 310.5,81.0 316.4,86.2 322.3,83.6 328.2,117.8 334.2,120.5 340.1,102.0 346.0,141.5"/>
+<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="44.0,191.6 49.9,186.3 55.8,181.0 61.8,146.8 67.7,181.0 73.6,175.8 79.5,141.5 85.5,194.2 91.4,178.4 97.3,186.3 103.2,149.4 109.1,165.2 115.1,165.2 121.0,152.1 126.9,170.5 132.8,138.9 138.7,152.1 144.7,141.5 150.6,157.3 156.5,115.2 162.4,146.8 168.4,170.5 174.3,183.7 180.2,149.4 186.1,160.0 192.0,128.4 198.0,141.5 203.9,152.1 209.8,173.1 215.7,160.0 221.6,175.8 227.6,157.3 233.5,175.8 239.4,157.3 245.3,138.9 251.3,154.7 257.2,154.7 263.1,160.0 269.0,175.8 274.9,160.0 280.9,170.5 286.8,167.9 292.7,154.7 298.6,165.2 304.5,175.8 310.5,178.4 316.4,167.9 322.3,165.2 328.2,141.5 334.2,157.3 340.1,144.2 346.0,138.9"/>
+<circle cx="346.0" cy="138.9" r="4" fill="var(--link, #7048e8)"/>
+<text x="44.0" y="230.0" text-anchor="start" font-size="11.5" fill="var(--text-muted, #666)">26-W01</text>
+<text x="198.0" y="230.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">26-W27</text>
+<text x="346.0" y="230.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">26-W52</text>
 </svg>
 </div>
 <figcaption>Weekly Capital Raising vs. Shareholder Return Decisions (52 Weeks)</figcaption>
 </figure>
 
-## Year-to-Date Comparison (2026 W01–W51)
+## Year-to-Date Comparison (2026 W01–W52)
 
-Through W51 of 2026, listed companies filed **940 capital-raising decisions** (up 20.1% vs. 783 in 2025) and **1,381 shareholder-return decisions** (up 86.4% vs. 741 in 2025).
+Through W52 of 2026, listed companies filed **967 capital-raising decisions** (up 20.0% vs. 806 in 2025) and **1,407 shareholder-return decisions** (up 88.1% vs. 748 in 2025).
 
 <div class="data-table-wrap">
 
-| Action type | 2026 (W01–W51) | 2025 (W01–W51) | YoY | 2026 peak week |
+| Action type | 2026 (W01–W52) | 2025 (W01–W52) | YoY | 2026 peak week |
 |---|---:|---:|---:|---|
-| Treasury share purchase | 688 | 460 | +49.6% | 2026-W24 (38) |
-| Share cancellation | 693 | 281 | +146.6% | 2026-W51 (32) |
-| Treasury share disposal | 473 | 588 | -19.6% | 2026-W09 (40) |
-| Rights offering | 509 | 421 | +20.9% | 2026-W26 (22) |
-| Convertible bonds | 431 | 362 | +19.1% | 2026-W20 (25) |
-| Supply contract | 1,998 | 1,414 | +41.3% | 2026-W51 (71) |
-| Merger | 152 | 115 | +32.2% | 2026-W44 (10) |
-| **Capital raising subtotal** | **940** | **783** | **+20.1%** | 2026-W20 (36) |
-| **Shareholder returns subtotal** | **1,381** | **741** | **+86.4%** | 2026-W24 (51) |
-| **All tracked decisions** | **4,944** | **3,641** | **+35.8%** | 2026-W07 (155) |
+| Treasury share purchase | 698 | 463 | +50.8% | 2026-W24 (38) |
+| Share cancellation | 709 | 285 | +148.8% | 2026-W51 (32) |
+| Treasury share disposal | 489 | 627 | -22.0% | 2026-W09 (40) |
+| Rights offering | 523 | 437 | +19.7% | 2026-W26 (22) |
+| Convertible bonds | 444 | 369 | +20.3% | 2026-W20 (25) |
+| Supply contract | 2,071 | 1,494 | +38.6% | 2026-W52 (73) |
+| Merger | 153 | 117 | +30.8% | 2026-W44 (10) |
+| **Capital raising subtotal** | **967** | **806** | **+20.0%** | 2026-W20 (36) |
+| **Shareholder returns subtotal** | **1,407** | **748** | **+88.1%** | 2026-W24 (51) |
+| **All tracked decisions** | **5,087** | **3,792** | **+34.2%** | 2026-W07 (155) |
 
 </div>
 
 ## KOSPI vs. KOSDAQ Breakdown (2026 YTD)
 
-Across W01–W51 of 2026, KOSDAQ accounted for **3,183 decisions** (64.4%) and KOSPI for **1,761** (35.6%).
+Across W01–W52 of 2026, KOSDAQ accounted for **3,262 decisions** (64.1%) and KOSPI for **1,825** (35.9%).
 
 <div class="data-table-wrap">
 
 | Action type | KOSPI | KOSDAQ | Total | KOSDAQ share |
 |---|---:|---:|---:|---:|
-| Treasury share purchase | 246 | 442 | 688 | 64.2% |
-| Share cancellation | 309 | 384 | 693 | 55.4% |
-| Treasury share disposal | 172 | 301 | 473 | 63.6% |
-| Rights offering | 83 | 426 | 509 | 83.7% |
-| Convertible bonds | 67 | 364 | 431 | 84.5% |
-| Supply contract | 835 | 1,163 | 1,998 | 58.2% |
-| Merger | 49 | 103 | 152 | 67.8% |
-| **Total** | **1,761** | **3,183** | **4,944** | **64.4%** |
+| Treasury share purchase | 248 | 450 | 698 | 64.5% |
+| Share cancellation | 318 | 391 | 709 | 55.1% |
+| Treasury share disposal | 182 | 307 | 489 | 62.8% |
+| Rights offering | 85 | 438 | 523 | 83.7% |
+| Convertible bonds | 70 | 374 | 444 | 84.2% |
+| Supply contract | 873 | 1,198 | 2,071 | 57.8% |
+| Merger | 49 | 104 | 153 | 68.0% |
+| **Total** | **1,825** | **3,262** | **5,087** | **64.1%** |
 
 </div>
 
@@ -116,7 +116,7 @@ Monthly tracked corporate-action volume peaked in **2025-12** with 598 filings a
 
 | Month | Weeks | Buyback | Cancel | Disposal | Rights | CB | Supply | Merger | Total |
 |---|---:| ---: | ---: | ---: | ---: | ---: | ---: | ---: |---:|
-| 2026-12 (through W51) | 2 | 24 | 51 | 18 | 27 | 18 | 112 | 8 | 258 |
+| 2026-12 (through W52) | 3 | 34 | 67 | 34 | 41 | 31 | 185 | 9 | 401 |
 | 2026-11 | 5 | 107 | 115 | 32 | 49 | 35 | 212 | 14 | 564 |
 | 2026-10 | 4 | 47 | 48 | 21 | 39 | 30 | 183 | 21 | 389 |
 | 2026-09 | 4 | 45 | 49 | 9 | 45 | 27 | 151 | 10 | 336 |
@@ -151,7 +151,8 @@ Over the past 52 weeks, weekly tracked decisions ranged from **34** (2026-W08) t
 
 | Week | Dates | Buyback | Cancel | Disposal | Rights | CB | Supply | Merger | Total |
 |---|---| ---: | ---: | ---: | ---: | ---: | ---: | ---: |---:|
-| 2026-W51 (prov.) | 2026-12-14 – 12-20 | 9 | 32 | 8 | 16 | 9 | 71 | 2 | 147 |
+| 2026-W52 (prov.) | 2026-12-21 – 12-27 | 10 | 16 | 16 | 14 | 13 | 73 | 1 | 143 |
+| 2026-W51 | 2026-12-14 – 12-20 | 9 | 32 | 8 | 16 | 9 | 71 | 2 | 147 |
 | 2026-W50 | 2026-12-07 – 12-13 | 15 | 19 | 10 | 11 | 9 | 41 | 6 | 111 |
 | 2026-W49 | 2026-11-30 – 12-06 | 20 | 15 | 8 | 15 | 11 | 55 | 5 | 129 |
 | 2026-W48 | 2026-11-23 – 11-29 | 27 | 21 | 12 | 11 | 6 | 53 | 3 | 133 |
@@ -202,7 +203,6 @@ Over the past 52 weeks, weekly tracked decisions ranged from **34** (2026-W08) t
 | 2026-W03 | 2026-01-12 – 01-18 | 4 | 6 | 22 | 7 | 4 | 27 | 4 | 74 |
 | 2026-W02 | 2026-01-05 – 01-11 | 10 | 4 | 17 | 5 | 4 | 28 | 0 | 68 |
 | 2026-W01 | 2025-12-29 – 01-04 | 2 | 2 | 16 | 3 | 4 | 57 | 0 | 84 |
-| 2025-W52 | 2025-12-22 – 12-28 | 3 | 4 | 39 | 16 | 7 | 80 | 2 | 151 |
 
 </div>
 
@@ -248,12 +248,12 @@ Only initial (non-amended) KOSPI and KOSDAQ filings matching the exact DART disc
 ## Data Date & Source
 
 - **Primary source**: [Financial Supervisory Service (FSS) DART Electronic Disclosure System](https://dart.fss.or.kr), weekly filing records
-- **Data through**: 2026-12-20
+- **Data through**: 2026-12-27
 
 <details class="sources">
 <summary>Sources (1) — Financial Supervisory Service (FSS) DART</summary>
 <ul>
-<li><a href="https://dart.fss.or.kr">Financial Supervisory Service (FSS) DART Electronic Disclosure System</a>, 2026-12-20</li>
+<li><a href="https://dart.fss.or.kr">Financial Supervisory Service (FSS) DART Electronic Disclosure System</a>, 2026-12-27</li>
 </ul>
 <p>Source: Financial Supervisory Service (FSS) DART Electronic Disclosure System</p>
 </details>

@@ -1,22 +1,22 @@
 ---
 title: "South Korea Corporate Filings 2026: Weekly DART Volume and Trends"
-date: "2026-12-14"
-lastmod: "2026-12-20"
+date: "2026-12-21"
+lastmod: "2026-12-27"
 draft: false
-description: "DART logged 5,773 filings in W51 2026 (provisional, up 10.3% year on year). Weekly KOSPI, KOSDAQ, correction rates, and 52-week data."
-summary_md: "In the week of December 14–20, 2026 (W51, provisional), DART recorded **5,773 filings** (1,681 KOSPI, 2,636 KOSDAQ) from 2,507 filing entities."
-dataset: {"name": "South Korea Weekly DART Corporate Filings (2026)", "description": "DART logged 5,773 filings in W51 2026 (provisional, up 10.3% year on year). Weekly KOSPI, KOSDAQ, correction rates, and 52-week data.", "temporalCoverage": "2024-12-23/2026-12-20", "measurementTechnique": "weekly DART corporate disclosure counts", "variableMeasured": ["weekly total filings", "filings by market segment (KOSPI, KOSDAQ, KONEX, other/unlisted)", "correction filing rate (%)", "distinct filing entities per week", "single-day peak filing count"], "isBasedOn": "https://dart.fss.or.kr"}
+description: "DART logged 2,775 filings in W52 2026 (provisional, down 22.0% year on year). Weekly KOSPI, KOSDAQ, correction rates, and 52-week data."
+summary_md: "In the week of December 21–27, 2026 (W52, provisional), DART recorded **2,775 filings** (935 KOSPI, 910 KOSDAQ) from 1,122 filing entities."
+dataset: {"name": "South Korea Weekly DART Corporate Filings (2026)", "description": "DART logged 2,775 filings in W52 2026 (provisional, down 22.0% year on year). Weekly KOSPI, KOSDAQ, correction rates, and 52-week data.", "temporalCoverage": "2024-12-23/2026-12-27", "measurementTechnique": "weekly DART corporate disclosure counts", "variableMeasured": ["weekly total filings", "filings by market segment (KOSPI, KOSDAQ, KONEX, other/unlisted)", "correction filing rate (%)", "distinct filing entities per week", "single-day peak filing count"], "isBasedOn": "https://dart.fss.or.kr"}
 ---
 
-In the week of December 14–20, 2026 (W51, **provisional**), South Korea's DART electronic disclosure system recorded **5,773 filings** from **2,507 filing entities**, up 10.3% from the same week a year earlier (2025-W51: 5,236). By market segment, KOSPI accounted for 1,681 filings, KOSDAQ for 2,636, KONEX for 102, and other or unlisted entities for 1,354, while corrections represented 15.7% (909 filings). The busiest single day of the week was 2026-12-16 with 1,595 filings.
+In the week of December 21–27, 2026 (W52, **provisional**), South Korea's DART electronic disclosure system recorded **2,775 filings** from **1,122 filing entities**, down 22.0% from the same week a year earlier (2025-W52: 3,557). By market segment, KOSPI accounted for 935 filings, KOSDAQ for 910, KONEX for 31, and other or unlisted entities for 899, while corrections represented 20.2% (561 filings). The busiest single day of the week was 2026-12-24 with 780 filings.
 
-> **Provisional figure notice**: DART continues posting entries for several days after a week closes. In a measured check of 2026-W51, the count rose from 5,552 at 07:00 KST on Monday (December 21) to 5,683 on Tuesday and 5,773 from Thursday onward. The latest week is therefore marked **provisional**, and counts on this page may differ from the Monday-morning snapshot published in weekly articles.
+> **Provisional figure notice**: DART continues posting entries for several days after a week closes. In a measured check of 2026-W51, the count rose from 5,552 at 16:00 KST on Monday (December 21) to 5,683 at 07:00 on Wednesday and 5,773 at 16:00 on Thursday. The latest week is therefore marked **provisional**, and counts on this page may differ from weekly articles, which use the count taken on the Monday right after the week ends.
 
 <figure class="data-chart">
 <div class="data-chart-desktop">
 <svg viewBox="0 0 640 272" role="img" aria-labelledby="dart-total-d-en-title dart-total-d-en-desc" style="width:100%;height:auto;display:block;font-family:inherit">
 <title id="dart-total-d-en-title">Weekly DART Filings: Total, Excl. Audit Reports, and Listed Firms (52 Weeks)</title>
-<desc id="dart-total-d-en-desc">Weekly DART total filings, filings excluding audit reports, and KOSPI/KOSDAQ listed-company filings from 2025-W52 to 2026-W51.</desc>
+<desc id="dart-total-d-en-desc">Weekly DART total filings, filings excluding audit reports, and KOSPI/KOSDAQ listed-company filings from 2026-W01 to 2026-W52.</desc>
 <rect x="0" y="0" width="640" height="272" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="64.0" y1="22.0" x2="84.0" y2="22.0" stroke="var(--link, #7048e8)" stroke-width="2.5"/>
 <text x="90.0" y="26.0" font-size="12.0" fill="var(--text, #1a1a1a)">Excl. audit reports</text>
@@ -32,21 +32,21 @@ In the week of December 14–20, 2026 (W51, **provisional**), South Korea's DART
 <text x="56.0" y="108.7" text-anchor="end" font-size="12.0" fill="var(--text-muted, #666)">20,000</text>
 <line x1="64.0" y1="44.0" x2="620.0" y2="44.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="56.0" y="48.0" text-anchor="end" font-size="12.0" fill="var(--text-muted, #666)">30,000</text>
-<polyline fill="none" stroke="#d97706" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" opacity="0.88" points="64.0,204.4 74.9,205.2 85.8,204.5 96.7,205.7 107.6,209.2 118.5,199.5 129.4,187.6 140.3,177.6 151.2,216.0 162.1,168.9 173.0,194.5 183.9,170.5 194.8,172.1 205.7,161.7 216.6,93.3 227.5,109.0 238.4,174.2 249.3,201.4 260.2,192.0 271.1,206.8 282.0,181.4 292.9,206.4 303.8,191.9 314.7,196.4 325.6,202.7 336.5,206.6 347.5,203.5 358.4,196.5 369.3,204.4 380.2,207.2 391.1,200.0 402.0,201.4 412.9,202.5 423.8,167.9 434.7,212.2 445.6,192.1 456.5,202.2 467.4,207.3 478.3,207.3 489.2,214.0 500.1,200.5 511.0,211.5 521.9,207.8 532.8,207.6 543.7,202.0 554.6,207.2 565.5,197.2 576.4,197.1 587.3,193.3 598.2,198.7 609.1,202.0 620.0,191.0"/>
-<polyline fill="none" stroke="#20a779" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="64.0,214.0 74.9,214.3 85.8,213.9 96.7,217.1 107.6,216.3 118.5,211.6 129.4,197.0 140.3,200.9 151.2,219.5 162.1,196.7 173.0,203.7 183.9,181.2 194.8,184.1 205.7,187.9 216.6,200.1 227.5,208.0 238.4,214.4 249.3,212.6 260.2,210.0 271.1,213.6 282.0,196.4 292.9,213.4 303.8,211.4 314.7,211.6 325.6,212.3 336.5,214.7 347.5,213.0 358.4,208.1 369.3,212.9 380.2,215.0 391.1,208.2 402.0,210.8 412.9,211.6 423.8,192.9 434.7,217.1 445.6,212.4 456.5,212.8 467.4,214.6 478.3,214.8 489.2,219.3 500.1,211.2 511.0,217.7 521.9,214.6 532.8,214.6 543.7,211.6 554.6,213.5 565.5,206.1 576.4,205.7 587.3,212.2 598.2,211.5 609.1,210.4 620.0,199.8"/>
-<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="64.0,204.7 74.9,205.8 85.8,204.9 96.7,206.0 107.6,209.3 118.5,199.6 129.4,187.8 140.3,177.8 151.2,216.2 162.1,169.6 173.0,196.0 183.9,175.3 194.8,186.2 205.7,177.8 216.6,186.5 227.5,200.5 238.4,206.7 249.3,204.7 260.2,201.5 271.1,207.9 282.0,182.5 292.9,207.1 303.8,192.5 314.7,197.2 325.6,203.6 336.5,207.3 347.5,204.2 358.4,198.6 369.3,205.5 380.2,207.7 391.1,200.2 402.0,201.7 412.9,202.8 423.8,168.3 434.7,212.3 445.6,192.4 456.5,202.6 467.4,207.6 478.3,207.7 489.2,214.3 500.1,201.5 511.0,212.1 521.9,208.5 532.8,207.7 543.7,202.2 554.6,207.3 565.5,197.3 576.4,197.3 587.3,193.4 598.2,198.9 609.1,202.2 620.0,191.1"/>
-<circle cx="620.0" cy="191.1" r="4" fill="var(--link, #7048e8)"/>
-<text x="64.0" y="246.0" text-anchor="start" font-size="12.0" fill="var(--text-muted, #666)">2025-W52</text>
-<text x="205.7" y="246.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W13</text>
-<text x="347.5" y="246.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W26</text>
-<text x="489.2" y="246.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W39</text>
-<text x="620.0" y="246.0" text-anchor="end" font-size="12.0" fill="var(--text-muted, #666)">2026-W51</text>
+<polyline fill="none" stroke="#d97706" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" opacity="0.88" points="64.0,205.2 74.9,204.5 85.8,205.7 96.7,209.2 107.6,199.5 118.5,187.6 129.4,177.6 140.3,216.0 151.2,168.9 162.1,194.5 173.0,170.5 183.9,172.1 194.8,161.7 205.7,93.3 216.6,109.0 227.5,174.2 238.4,201.4 249.3,192.0 260.2,206.8 271.1,181.4 282.0,206.4 292.9,191.9 303.8,196.4 314.7,202.7 325.6,206.6 336.5,203.5 347.5,196.5 358.4,204.4 369.3,207.2 380.2,200.0 391.1,201.4 402.0,202.5 412.9,167.9 423.8,212.2 434.7,192.1 445.6,202.2 456.5,207.3 467.4,207.3 478.3,214.0 489.2,200.5 500.1,211.5 511.0,207.8 521.9,207.6 532.8,202.0 543.7,207.2 554.6,197.2 565.5,197.1 576.4,193.3 587.3,198.7 598.2,202.0 609.1,191.0 620.0,209.2"/>
+<polyline fill="none" stroke="#20a779" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="64.0,214.3 74.9,213.9 85.8,217.1 96.7,216.3 107.6,211.6 118.5,197.0 129.4,200.9 140.3,219.5 151.2,196.7 162.1,203.7 173.0,181.2 183.9,184.1 194.8,187.9 205.7,200.1 216.6,208.0 227.5,214.4 238.4,212.6 249.3,210.0 260.2,213.6 271.1,196.4 282.0,213.4 292.9,211.4 303.8,211.6 314.7,212.3 325.6,214.7 336.5,213.0 347.5,208.1 358.4,212.9 369.3,215.0 380.2,208.2 391.1,210.8 402.0,211.6 412.9,192.9 423.8,217.1 434.7,212.4 445.6,212.8 456.5,214.6 467.4,214.8 478.3,219.3 489.2,211.2 500.1,217.7 511.0,214.6 521.9,214.6 532.8,211.6 543.7,213.5 554.6,206.1 565.5,205.7 576.4,212.2 587.3,211.5 598.2,210.4 609.1,199.8 620.0,214.8"/>
+<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="64.0,205.8 74.9,204.9 85.8,206.0 96.7,209.3 107.6,199.6 118.5,187.8 129.4,177.8 140.3,216.2 151.2,169.6 162.1,196.0 173.0,175.3 183.9,186.2 194.8,177.8 205.7,186.5 216.6,200.5 227.5,206.7 238.4,204.7 249.3,201.5 260.2,207.9 271.1,182.5 282.0,207.1 292.9,192.5 303.8,197.2 314.7,203.6 325.6,207.3 336.5,204.2 347.5,198.6 358.4,205.5 369.3,207.7 380.2,200.2 391.1,201.7 402.0,202.8 412.9,168.3 423.8,212.3 434.7,192.4 445.6,202.6 456.5,207.6 467.4,207.7 478.3,214.3 489.2,201.5 500.1,212.1 511.0,208.5 521.9,207.7 532.8,202.2 543.7,207.3 554.6,197.3 565.5,197.3 576.4,193.4 587.3,198.9 598.2,202.2 609.1,191.1 620.0,209.3"/>
+<circle cx="620.0" cy="209.3" r="4" fill="var(--link, #7048e8)"/>
+<text x="64.0" y="246.0" text-anchor="start" font-size="12.0" fill="var(--text-muted, #666)">2026-W01</text>
+<text x="205.7" y="246.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W14</text>
+<text x="347.5" y="246.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W27</text>
+<text x="489.2" y="246.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W40</text>
+<text x="620.0" y="246.0" text-anchor="end" font-size="12.0" fill="var(--text-muted, #666)">2026-W52</text>
 </svg>
 </div>
 <div class="data-chart-mobile">
 <svg viewBox="0 0 360 270" role="img" aria-labelledby="dart-total-m-en-title dart-total-m-en-desc" style="width:100%;height:auto;display:block;font-family:inherit">
 <title id="dart-total-m-en-title">Weekly DART Filings: Total, Excl. Audit Reports, and Listed Firms (52 Weeks)</title>
-<desc id="dart-total-m-en-desc">Weekly DART total filings, filings excluding audit reports, and KOSPI/KOSDAQ listed-company filings from 2025-W52 to 2026-W51.</desc>
+<desc id="dart-total-m-en-desc">Weekly DART total filings, filings excluding audit reports, and KOSPI/KOSDAQ listed-company filings from 2026-W01 to 2026-W52.</desc>
 <rect x="0" y="0" width="360" height="270" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="52.0" y1="18.0" x2="70.0" y2="18.0" stroke="var(--link, #7048e8)" stroke-width="2.5"/>
 <text x="76.0" y="22.0" font-size="11.5" fill="var(--text, #1a1a1a)">Excl. audit reports</text>
@@ -62,13 +62,13 @@ In the week of December 14–20, 2026 (W51, **provisional**), South Korea's DART
 <text x="44.0" y="125.3" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">20,000</text>
 <line x1="52.0" y1="68.0" x2="346.0" y2="68.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="44.0" y="72.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">30,000</text>
-<polyline fill="none" stroke="#d97706" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" opacity="0.88" points="52.0,209.0 57.8,209.7 63.5,209.1 69.3,210.2 75.1,213.2 80.8,204.7 86.6,194.3 92.4,185.4 98.1,219.2 103.9,177.8 109.6,200.3 115.4,179.2 121.2,180.7 126.9,171.5 132.7,111.3 138.5,125.1 144.2,182.4 150.0,206.4 155.8,198.1 161.5,211.1 167.3,188.8 173.1,210.8 178.8,198.0 184.6,202.0 190.4,207.5 196.1,210.9 201.9,208.2 207.6,202.0 213.4,209.0 219.2,211.5 224.9,205.1 230.7,206.3 236.5,207.3 242.2,176.9 248.0,215.8 253.8,198.2 259.5,207.0 265.3,211.5 271.1,211.6 276.8,217.5 282.6,205.6 288.4,215.3 294.1,212.0 299.9,211.8 305.6,206.9 311.4,211.5 317.2,202.7 322.9,202.6 328.7,199.3 334.5,204.0 340.2,206.9 346.0,197.2"/>
-<polyline fill="none" stroke="#20a779" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="52.0,217.4 57.8,217.8 63.5,217.3 69.3,220.2 75.1,219.5 80.8,215.3 86.6,202.5 92.4,205.9 98.1,222.2 103.9,202.3 109.6,208.4 115.4,188.6 121.2,191.2 126.9,194.5 132.7,205.3 138.5,212.2 144.2,217.8 150.0,216.2 155.8,213.9 161.5,217.1 167.3,202.0 173.1,216.9 178.8,215.2 184.6,215.3 190.4,215.9 196.1,218.0 201.9,216.6 207.6,212.3 213.4,216.5 219.2,218.3 224.9,212.3 230.7,214.7 236.5,215.4 242.2,198.9 248.0,220.2 253.8,216.0 259.5,216.4 265.3,218.0 271.1,218.1 276.8,222.1 282.6,215.0 288.4,220.7 294.1,217.9 299.9,217.9 305.6,215.3 311.4,217.0 317.2,210.5 322.9,210.1 328.7,215.8 334.5,215.2 340.2,214.3 346.0,205.0"/>
-<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="52.0,209.2 57.8,210.3 63.5,209.5 69.3,210.4 75.1,213.3 80.8,204.8 86.6,194.4 92.4,185.7 98.1,219.4 103.9,178.4 109.6,201.6 115.4,183.5 121.2,193.0 126.9,185.6 132.7,193.2 138.5,205.6 144.2,211.0 150.0,209.2 155.8,206.5 161.5,212.1 167.3,189.7 173.1,211.3 178.8,198.5 184.6,202.7 190.4,208.3 196.1,211.6 201.9,208.8 207.6,203.9 213.4,210.0 219.2,211.9 224.9,205.3 230.7,206.6 236.5,207.6 242.2,177.3 248.0,216.0 253.8,198.4 259.5,207.4 265.3,211.9 271.1,211.9 276.8,217.7 282.6,206.5 288.4,215.8 294.1,212.6 299.9,212.0 305.6,207.1 311.4,211.6 317.2,202.8 322.9,202.7 328.7,199.4 334.5,204.1 340.2,207.1 346.0,197.3"/>
-<circle cx="346.0" cy="197.3" r="4" fill="var(--link, #7048e8)"/>
-<text x="52.0" y="248.0" text-anchor="start" font-size="11.5" fill="var(--text-muted, #666)">25-W52</text>
-<text x="201.9" y="248.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">26-W26</text>
-<text x="346.0" y="248.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">26-W51</text>
+<polyline fill="none" stroke="#d97706" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4,3" opacity="0.88" points="52.0,209.7 57.8,209.1 63.5,210.2 69.3,213.2 75.1,204.7 80.8,194.3 86.6,185.4 92.4,219.2 98.1,177.8 103.9,200.3 109.6,179.2 115.4,180.7 121.2,171.5 126.9,111.3 132.7,125.1 138.5,182.4 144.2,206.4 150.0,198.1 155.8,211.1 161.5,188.8 167.3,210.8 173.1,198.0 178.8,202.0 184.6,207.5 190.4,210.9 196.1,208.2 201.9,202.0 207.6,209.0 213.4,211.5 219.2,205.1 224.9,206.3 230.7,207.3 236.5,176.9 242.2,215.8 248.0,198.2 253.8,207.0 259.5,211.5 265.3,211.6 271.1,217.5 276.8,205.6 282.6,215.3 288.4,212.0 294.1,211.8 299.9,206.9 305.6,211.5 311.4,202.7 317.2,202.6 322.9,199.3 328.7,204.0 334.5,206.9 340.2,197.2 346.0,213.2"/>
+<polyline fill="none" stroke="#20a779" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="52.0,217.8 57.8,217.3 63.5,220.2 69.3,219.5 75.1,215.3 80.8,202.5 86.6,205.9 92.4,222.2 98.1,202.3 103.9,208.4 109.6,188.6 115.4,191.2 121.2,194.5 126.9,205.3 132.7,212.2 138.5,217.8 144.2,216.2 150.0,213.9 155.8,217.1 161.5,202.0 167.3,216.9 173.1,215.2 178.8,215.3 184.6,215.9 190.4,218.0 196.1,216.6 201.9,212.3 207.6,216.5 213.4,218.3 219.2,212.3 224.9,214.7 230.7,215.4 236.5,198.9 242.2,220.2 248.0,216.0 253.8,216.4 259.5,218.0 265.3,218.1 271.1,222.1 276.8,215.0 282.6,220.7 288.4,217.9 294.1,217.9 299.9,215.3 305.6,217.0 311.4,210.5 317.2,210.1 322.9,215.8 328.7,215.2 334.5,214.3 340.2,205.0 346.0,218.2"/>
+<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="52.0,210.3 57.8,209.5 63.5,210.4 69.3,213.3 75.1,204.8 80.8,194.4 86.6,185.7 92.4,219.4 98.1,178.4 103.9,201.6 109.6,183.5 115.4,193.0 121.2,185.6 126.9,193.2 132.7,205.6 138.5,211.0 144.2,209.2 150.0,206.5 155.8,212.1 161.5,189.7 167.3,211.3 173.1,198.5 178.8,202.7 184.6,208.3 190.4,211.6 196.1,208.8 201.9,203.9 207.6,210.0 213.4,211.9 219.2,205.3 224.9,206.6 230.7,207.6 236.5,177.3 242.2,216.0 248.0,198.4 253.8,207.4 259.5,211.9 265.3,211.9 271.1,217.7 276.8,206.5 282.6,215.8 288.4,212.6 294.1,212.0 299.9,207.1 305.6,211.6 311.4,202.8 317.2,202.7 322.9,199.4 328.7,204.1 334.5,207.1 340.2,197.3 346.0,213.3"/>
+<circle cx="346.0" cy="213.3" r="4" fill="var(--link, #7048e8)"/>
+<text x="52.0" y="248.0" text-anchor="start" font-size="11.5" fill="var(--text-muted, #666)">26-W01</text>
+<text x="201.9" y="248.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">26-W27</text>
+<text x="346.0" y="248.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">26-W52</text>
 </svg>
 </div>
 <figcaption>Weekly DART Filings: Total, Excl. Audit Reports, and Listed Firms (52 Weeks)</figcaption>
@@ -78,7 +78,7 @@ In the week of December 14–20, 2026 (W51, **provisional**), South Korea's DART
 <div class="data-chart-desktop">
 <svg viewBox="0 0 640 270" role="img" aria-labelledby="dart-mkt-d-en-title dart-mkt-d-en-desc" style="width:100%;height:auto;display:block;font-family:inherit">
 <title id="dart-mkt-d-en-title">Weekly DART Filings Excluding Audit Reports (52 Weeks vs. Prior Year)</title>
-<desc id="dart-mkt-d-en-desc">Weekly DART filings excluding audit reports from 2025-W52 to 2026-W51 compared with the same ISO week one year earlier.</desc>
+<desc id="dart-mkt-d-en-desc">Weekly DART filings excluding audit reports from 2026-W01 to 2026-W52 compared with the same ISO week one year earlier.</desc>
 <rect x="0" y="0" width="640" height="270" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="64.0" y1="22.0" x2="84.0" y2="22.0" stroke="var(--link, #7048e8)" stroke-width="2.5"/>
 <text x="90.0" y="26.0" font-size="12.0" fill="var(--text, #1a1a1a)">Recent 52 weeks (excl. audit)</text>
@@ -94,20 +94,20 @@ In the week of December 14–20, 2026 (W51, **provisional**), South Korea's DART
 <text x="56.0" y="93.0" text-anchor="end" font-size="12.0" fill="var(--text-muted, #666)">7,500</text>
 <line x1="64.0" y1="44.0" x2="620.0" y2="44.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="56.0" y="48.0" text-anchor="end" font-size="12.0" fill="var(--text-muted, #666)">10,000</text>
-<polyline fill="none" stroke="#d97706" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,4" opacity="0.88" points="64.0,167.1 74.9,178.3 85.8,170.6 96.7,178.7 107.6,151.8 118.5,212.0 129.4,143.6 140.3,87.5 151.2,146.6 162.1,67.5 173.0,144.9 183.9,70.8 194.8,116.5 205.7,98.7 216.6,138.1 227.5,161.1 238.4,175.1 249.3,169.9 260.2,171.2 271.1,190.4 282.0,111.0 292.9,180.0 303.8,114.2 314.7,175.9 325.6,171.9 336.5,175.6 347.5,156.5 358.4,164.9 369.3,176.7 380.2,176.2 391.1,170.3 402.0,157.2 412.9,174.7 423.8,77.4 434.7,178.8 445.6,112.3 456.5,176.3 467.4,174.1 478.3,179.1 489.2,166.9 500.1,166.1 511.0,215.3 521.9,178.1 532.8,174.5 543.7,160.4 554.6,173.0 565.5,110.4 576.4,178.6 587.3,113.8 598.2,170.4 609.1,157.3 620.0,130.6"/>
-<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="64.0,160.7 74.9,164.1 85.8,161.4 96.7,164.7 107.6,174.4 118.5,145.8 129.4,110.7 140.3,81.1 151.2,194.9 162.1,56.6 173.0,135.0 183.9,73.6 194.8,106.0 205.7,80.9 216.6,106.7 227.5,148.3 238.4,166.7 249.3,160.7 260.2,151.4 271.1,170.4 282.0,94.8 292.9,167.8 303.8,124.5 314.7,138.6 325.6,157.6 336.5,168.6 347.5,159.2 358.4,142.6 369.3,163.3 380.2,169.8 391.1,147.5 402.0,151.8 412.9,155.1 423.8,52.9 434.7,183.4 445.6,124.2 456.5,154.5 467.4,169.6 478.3,169.7 489.2,189.2 500.1,151.4 511.0,182.8 521.9,172.1 532.8,169.8 543.7,153.4 554.6,168.7 565.5,138.8 576.4,138.7 587.3,127.3 598.2,143.5 609.1,153.4 620.0,120.5"/>
-<circle cx="620.0" cy="120.5" r="4" fill="var(--link, #7048e8)"/>
-<text x="64.0" y="244.0" text-anchor="start" font-size="12.0" fill="var(--text-muted, #666)">2025-W52</text>
-<text x="205.7" y="244.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W13</text>
-<text x="347.5" y="244.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W26</text>
-<text x="489.2" y="244.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W39</text>
-<text x="620.0" y="244.0" text-anchor="end" font-size="12.0" fill="var(--text-muted, #666)">2026-W51</text>
+<polyline fill="none" stroke="#d97706" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,4" opacity="0.88" points="64.0,178.3 74.9,170.6 85.8,178.7 96.7,151.8 107.6,212.0 118.5,143.6 129.4,87.5 140.3,146.6 151.2,67.5 162.1,144.9 173.0,70.8 183.9,116.5 194.8,98.7 205.7,138.1 216.6,161.1 227.5,175.1 238.4,169.9 249.3,171.2 260.2,190.4 271.1,111.0 282.0,180.0 292.9,114.2 303.8,175.9 314.7,171.9 325.6,175.6 336.5,156.5 347.5,164.9 358.4,176.7 369.3,176.2 380.2,170.3 391.1,157.2 402.0,174.7 412.9,77.4 423.8,178.8 434.7,112.3 445.6,176.3 456.5,174.1 467.4,179.1 478.3,166.9 489.2,166.1 500.1,215.3 511.0,178.1 521.9,174.5 532.8,160.4 543.7,173.0 554.6,110.4 565.5,178.6 576.4,113.8 587.3,170.4 598.2,157.3 609.1,130.6 620.0,160.7"/>
+<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="64.0,164.1 74.9,161.4 85.8,164.7 96.7,174.4 107.6,145.8 118.5,110.7 129.4,81.1 140.3,194.9 151.2,56.6 162.1,135.0 173.0,73.6 183.9,106.0 194.8,80.9 205.7,106.7 216.6,148.3 227.5,166.7 238.4,160.7 249.3,151.4 260.2,170.4 271.1,94.8 282.0,167.8 292.9,124.5 303.8,138.6 314.7,157.6 325.6,168.6 336.5,159.2 347.5,142.6 358.4,163.3 369.3,169.8 380.2,147.5 391.1,151.8 402.0,155.1 412.9,52.9 423.8,183.4 434.7,124.2 445.6,154.5 456.5,169.6 467.4,169.7 478.3,189.2 489.2,151.4 500.1,182.8 511.0,172.1 521.9,169.8 532.8,153.4 543.7,168.7 554.6,138.8 565.5,138.7 576.4,127.3 587.3,143.5 598.2,153.4 609.1,120.5 620.0,174.5"/>
+<circle cx="620.0" cy="174.5" r="4" fill="var(--link, #7048e8)"/>
+<text x="64.0" y="244.0" text-anchor="start" font-size="12.0" fill="var(--text-muted, #666)">2026-W01</text>
+<text x="205.7" y="244.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W14</text>
+<text x="347.5" y="244.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W27</text>
+<text x="489.2" y="244.0" text-anchor="middle" font-size="12.0" fill="var(--text-muted, #666)">2026-W40</text>
+<text x="620.0" y="244.0" text-anchor="end" font-size="12.0" fill="var(--text-muted, #666)">2026-W52</text>
 </svg>
 </div>
 <div class="data-chart-mobile">
 <svg viewBox="0 0 360 252" role="img" aria-labelledby="dart-mkt-m-en-title dart-mkt-m-en-desc" style="width:100%;height:auto;display:block;font-family:inherit">
 <title id="dart-mkt-m-en-title">Weekly DART Filings Excluding Audit Reports (52 Weeks vs. Prior Year)</title>
-<desc id="dart-mkt-m-en-desc">Weekly DART filings excluding audit reports from 2025-W52 to 2026-W51 compared with the same ISO week one year earlier.</desc>
+<desc id="dart-mkt-m-en-desc">Weekly DART filings excluding audit reports from 2026-W01 to 2026-W52 compared with the same ISO week one year earlier.</desc>
 <rect x="0" y="0" width="360" height="252" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="52.0" y1="18.0" x2="70.0" y2="18.0" stroke="var(--link, #7048e8)" stroke-width="2.5"/>
 <text x="76.0" y="22.0" font-size="11.5" fill="var(--text, #1a1a1a)">Recent 52 weeks (excl. audit)</text>
@@ -123,34 +123,34 @@ In the week of December 14–20, 2026 (W51, **provisional**), South Korea's DART
 <text x="44.0" y="95.5" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">7,500</text>
 <line x1="52.0" y1="52.0" x2="346.0" y2="52.0" stroke="var(--border-light, #e5e5e5)" stroke-width="1"/>
 <text x="44.0" y="56.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">10,000</text>
-<polyline fill="none" stroke="#d97706" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,4" opacity="0.88" points="52.0,160.1 57.8,169.9 63.5,163.1 69.3,170.3 75.1,146.6 80.8,199.5 86.6,139.4 92.4,90.1 98.1,142.1 103.9,72.6 109.6,140.5 115.4,75.5 121.2,115.6 126.9,100.0 132.7,134.6 138.5,154.8 144.2,167.1 150.0,162.5 155.8,163.7 161.5,180.5 167.3,110.8 173.1,171.4 178.8,113.6 184.6,167.8 190.4,164.2 196.1,167.5 201.9,150.8 207.6,158.1 213.4,168.5 219.2,168.0 224.9,162.9 230.7,151.3 236.5,166.7 242.2,81.3 248.0,170.3 253.8,111.9 259.5,168.1 265.3,166.2 271.1,170.6 276.8,159.9 282.6,159.2 288.4,202.4 294.1,169.7 299.9,166.5 305.6,154.2 311.4,165.2 317.2,110.3 322.9,170.1 328.7,113.2 334.5,162.9 340.2,151.5 346.0,128.0"/>
-<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="52.0,154.4 57.8,157.4 63.5,155.1 69.3,158.0 75.1,166.5 80.8,141.4 86.6,110.6 92.4,84.6 98.1,184.5 103.9,63.0 109.6,131.9 115.4,78.0 121.2,106.4 126.9,84.4 132.7,107.0 138.5,143.6 144.2,159.7 150.0,154.4 155.8,146.3 161.5,162.9 167.3,96.6 173.1,160.7 178.8,122.7 184.6,135.0 190.4,151.7 196.1,161.3 201.9,153.1 207.6,138.5 213.4,156.7 219.2,162.4 224.9,142.9 230.7,146.6 236.5,149.5 242.2,59.8 248.0,174.4 253.8,122.4 259.5,149.0 265.3,162.2 271.1,162.3 276.8,179.4 282.6,146.3 288.4,173.8 294.1,164.4 299.9,162.5 305.6,148.0 311.4,161.4 317.2,135.2 322.9,135.1 328.7,125.2 334.5,139.3 340.2,148.0 346.0,119.1"/>
-<circle cx="346.0" cy="119.1" r="4" fill="var(--link, #7048e8)"/>
-<text x="52.0" y="230.0" text-anchor="start" font-size="11.5" fill="var(--text-muted, #666)">25-W52</text>
-<text x="201.9" y="230.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">26-W26</text>
-<text x="346.0" y="230.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">26-W51</text>
+<polyline fill="none" stroke="#d97706" stroke-width="2.0" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5,4" opacity="0.88" points="52.0,169.9 57.8,163.1 63.5,170.3 69.3,146.6 75.1,199.5 80.8,139.4 86.6,90.1 92.4,142.1 98.1,72.6 103.9,140.5 109.6,75.5 115.4,115.6 121.2,100.0 126.9,134.6 132.7,154.8 138.5,167.1 144.2,162.5 150.0,163.7 155.8,180.5 161.5,110.8 167.3,171.4 173.1,113.6 178.8,167.8 184.6,164.2 190.4,167.5 196.1,150.8 201.9,158.1 207.6,168.5 213.4,168.0 219.2,162.9 224.9,151.3 230.7,166.7 236.5,81.3 242.2,170.3 248.0,111.9 253.8,168.1 259.5,166.2 265.3,170.6 271.1,159.9 276.8,159.2 282.6,202.4 288.4,169.7 294.1,166.5 299.9,154.2 305.6,165.2 311.4,110.3 317.2,170.1 322.9,113.2 328.7,162.9 334.5,151.5 340.2,128.0 346.0,154.4"/>
+<polyline fill="none" stroke="var(--link, #7048e8)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="52.0,157.4 57.8,155.1 63.5,158.0 69.3,166.5 75.1,141.4 80.8,110.6 86.6,84.6 92.4,184.5 98.1,63.0 103.9,131.9 109.6,78.0 115.4,106.4 121.2,84.4 126.9,107.0 132.7,143.6 138.5,159.7 144.2,154.4 150.0,146.3 155.8,162.9 161.5,96.6 167.3,160.7 173.1,122.7 178.8,135.0 184.6,151.7 190.4,161.3 196.1,153.1 201.9,138.5 207.6,156.7 213.4,162.4 219.2,142.9 224.9,146.6 230.7,149.5 236.5,59.8 242.2,174.4 248.0,122.4 253.8,149.0 259.5,162.2 265.3,162.3 271.1,179.4 276.8,146.3 282.6,173.8 288.4,164.4 294.1,162.5 299.9,148.0 305.6,161.4 311.4,135.2 317.2,135.1 322.9,125.2 328.7,139.3 334.5,148.0 340.2,119.1 346.0,166.5"/>
+<circle cx="346.0" cy="166.5" r="4" fill="var(--link, #7048e8)"/>
+<text x="52.0" y="230.0" text-anchor="start" font-size="11.5" fill="var(--text-muted, #666)">26-W01</text>
+<text x="201.9" y="230.0" text-anchor="middle" font-size="11.5" fill="var(--text-muted, #666)">26-W27</text>
+<text x="346.0" y="230.0" text-anchor="end" font-size="11.5" fill="var(--text-muted, #666)">26-W52</text>
 </svg>
 </div>
 <figcaption>Weekly DART Filings Excluding Audit Reports (52 Weeks vs. Prior Year)</figcaption>
 </figure>
 
-## Year-to-Date Comparison (2026 W01–W51)
+## Year-to-Date Comparison (2026 W01–W52)
 
-Cumulative filings through W51 of 2026 reached **273,090**, up 12.1% compared with 243,575 in the same period of 2025. KOSPI logged 67,019 filings, KOSDAQ 76,525, and other or unlisted entities 127,182.
+Cumulative filings through W52 of 2026 reached **275,865**, up 11.6% compared with 247,132 in the same period of 2025. KOSPI logged 67,954 filings, KOSDAQ 77,435, and other or unlisted entities 128,081.
 
 <div class="data-table-wrap">
 
-| Metric | 2026 (W01–W51) | 2025 (W01–W51) | YoY |
+| Metric | 2026 (W01–W52) | 2025 (W01–W52) | YoY |
 |---|---:|---:|---:|
-| Total filings | 273,090 | 243,575 | +12.1% |
-| Excl. audit reports | 225,846 | 197,356 | +14.4% |
-| Listed (KOSPI+KOSDAQ) | 143,544 | 116,783 | +22.9% |
-| KOSPI | 67,019 | 55,941 | +19.8% |
-| KOSDAQ | 76,525 | 60,842 | +25.8% |
-| KONEX | 2,364 | 2,150 | — |
-| Other / Unlisted | 127,182 | 124,642 | — |
-| Correction rate | 16.0% | 15.8% | +0.2 pp |
-| Avg. filing entities / week | 2,631.4 | 2,467.2 | +6.7% |
+| Total filings | 275,865 | 247,132 | +11.6% |
+| Excl. audit reports | 228,598 | 200,874 | +13.8% |
+| Listed (KOSPI+KOSDAQ) | 145,389 | 118,764 | +22.4% |
+| KOSPI | 67,954 | 56,941 | +19.3% |
+| KOSDAQ | 77,435 | 61,823 | +25.3% |
+| KONEX | 2,395 | 2,187 | — |
+| Other / Unlisted | 128,081 | 126,181 | — |
+| Correction rate | 16.0% | 15.9% | +0.1 pp |
+| Avg. filing entities / week | 2,602.4 | 2,442.0 | +6.6% |
 | Peak week | 2026-W14 (21,880) | 2025-W14 (21,414) | — |
 | Trough week | 2026-W08 (1,654) | 2025-W41 (511) | — |
 | Busiest single day | 2026-03-31 (6,006) | 2025-03-31 (5,112) | — |
@@ -180,7 +180,7 @@ Across complete months in the dataset, monthly volume peaked in **2026-03** (55,
 
 | Month | Weeks | Total | Excl. audit | Listed (Y+K) | Correction % | Avg. entities | Peak day |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 2026-12 (through W51) | 2 | 9,733 | 9,672 | 6,892 | 18.4% | 1,966 | 1,595 (12-16) |
+| 2026-12 (through W52) | 3 | 12,508 | 12,424 | 8,737 | 18.8% | 1,685 | 1,595 (12-16) |
 | 2026-11 | 5 | 22,492 | 22,388 | 13,359 | 16.0% | 2,288 | 2,438 (11-16) |
 | 2026-10 | 4 | 12,389 | 12,108 | 7,517 | 22.7% | 1,171 | 1,110 (10-30) |
 | 2026-09 | 4 | 12,342 | 12,007 | 7,263 | 23.1% | 1,201 | 1,153 (09-30) |
@@ -215,7 +215,8 @@ Over the past 52 weeks, weekly filing counts ranged from **1,654** (2026-W08) to
 
 | Week | Dates | Total | Excl. audit | Listed (Y+K) | KOSPI | KOSDAQ | Correction % | Entities | Peak day |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
-| 2026-W51 (prov.) | 2026-12-14 – 12-20 | 5,773 | 5,751 | 4,317 | 1,681 | 2,636 | 15.7% | 2,507 | 1,595 (12-16) |
+| 2026-W52 (prov.) | 2026-12-21 – 12-27 | 2,775 | 2,752 | 1,845 | 935 | 910 | 20.2% | 1,122 | 780 (12-24) |
+| 2026-W51 | 2026-12-14 – 12-20 | 5,773 | 5,751 | 4,317 | 1,681 | 2,636 | 15.7% | 2,507 | 1,595 (12-16) |
 | 2026-W50 | 2026-12-07 – 12-13 | 3,960 | 3,921 | 2,575 | 1,099 | 1,476 | 22.2% | 1,426 | 1,166 (12-11) |
 | 2026-W49 | 2026-11-30 – 12-06 | 4,500 | 4,472 | 2,391 | 1,162 | 1,229 | 16.9% | 2,288 | 1,994 (11-30) |
 | 2026-W48 | 2026-11-23 – 11-29 | 5,388 | 5,370 | 2,280 | 1,174 | 1,106 | 12.3% | 3,190 | 2,192 (11-27) |
@@ -266,13 +267,12 @@ Over the past 52 weeks, weekly filing counts ranged from **1,654** (2026-W08) to
 | 2026-W03 | 2026-01-12 – 01-18 | 3,339 | 3,293 | 1,459 | 757 | 702 | 20.5% | 991 | 1,122 (01-13) |
 | 2026-W02 | 2026-01-05 – 01-11 | 3,549 | 3,476 | 2,000 | 1,025 | 975 | 24.6% | 1,166 | 842 (01-07) |
 | 2026-W01 | 2025-12-29 – 01-04 | 3,423 | 3,328 | 1,921 | 910 | 1,011 | 23.1% | 1,400 | 1,182 (12-30) |
-| 2025-W52 | 2025-12-22 – 12-28 | 3,557 | 3,518 | 1,981 | 1,000 | 981 | 22.1% | 1,154 | 1,136 (12-23) |
 
 </div>
 
 ## How to Read This Data and Limitations
 
-- **DART late-posting lag and provisional counts**: DART continues adding filings for several days after an ISO week closes. In a measured check of 2026-W51, the weekly count increased from 5,552 at 07:00 KST on Monday (December 21) to 5,683 on Tuesday and 5,773 from Thursday onward. The latest week is therefore labeled provisional and may differ from figures reported in Monday-morning weekly articles.
+- **DART late-posting lag and provisional counts**: DART continues adding filings for several days after an ISO week closes. The 2026-W51 count grew 4.0%, from 5,552 on Monday to 5,773 on Thursday. The latest week is therefore labeled provisional and may differ from weekly articles, which use Monday counts.
 - **Early-April audit-report spike**: In early April (W13–W16), statutory audit-report deadlines for December-fiscal-year unlisted firms push weekly total filings to around 20,000. To avoid mistaking this seasonal surge for listed-company activity, this page reports both an **Excl. audit reports** series and a **Listed (KOSPI+KOSDAQ)** series alongside the headline total.
 - **Market segments**: Beyond KOSPI, KOSDAQ, and KONEX, the Other/Unlisted group covers externally audited private firms, asset managers, funds, and other entities required to file on DART.
 - **Corrections included in totals**: Weekly totals include both initial filings and amended filings; the correction rate measures amended filings as a percentage of the weekly total.
@@ -296,12 +296,12 @@ Over the past 52 weeks, weekly filing counts ranged from **1,654** (2026-W08) to
 ## Data Date & Source
 
 - **Primary source**: [Financial Supervisory Service (FSS) DART Electronic Disclosure System](https://dart.fss.or.kr), weekly filing records
-- **Data through**: 2026-12-20
+- **Data through**: 2026-12-27
 
 <details class="sources">
 <summary>Sources (1) — Financial Supervisory Service (FSS) DART</summary>
 <ul>
-<li><a href="https://dart.fss.or.kr">Financial Supervisory Service (FSS) DART Electronic Disclosure System</a>, 2026-12-20</li>
+<li><a href="https://dart.fss.or.kr">Financial Supervisory Service (FSS) DART Electronic Disclosure System</a>, 2026-12-27</li>
 </ul>
 <p>Source: Financial Supervisory Service (FSS) DART Electronic Disclosure System</p>
 </details>

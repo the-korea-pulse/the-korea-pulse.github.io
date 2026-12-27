@@ -1,7 +1,7 @@
 ---
 title: "Data"
-date: "2026-12-20"
-lastmod: "2026-12-20"
+date: "2026-12-27"
+lastmod: "2026-12-27"
 draft: false
 description: "Long-term weekly trackers for South Korea's DART corporate filings and KOSPI/KOSDAQ capital-raising and shareholder-return decisions."
 outputs: ["HTML"]

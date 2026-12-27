@@ -1,7 +1,7 @@
 ---
 title: "데이터"
-date: "2026-12-20"
-lastmod: "2026-12-20"
+date: "2026-12-27"
+lastmod: "2026-12-27"
 draft: false
 description: "금융감독원 전자공시시스템(DART) 원자료로 매주 계산하는 한국 기업 공시 흐름과 코스피·코스닥 자금 조달·주주환원 결정 장기 지표."
 outputs: ["HTML"]
