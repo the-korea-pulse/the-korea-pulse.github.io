@@ -7,7 +7,7 @@ slug: "hem-pharma-files-share-acquisition-and-facility-investment-decisions"
 keywords: ["HEM Pharma", "share acquisition", "facility investment", "DART"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261120129300008", "https://www.yna.co.kr/view/AKR20261119154000008", "https://www.yna.co.kr/view/AKR20261119163600008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120900621", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120900615"], "issue_cluster_id": "c-335518f32a25"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261120129300008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120900621", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120900615"], "issue_cluster_id": "c-335518f32a25"}
 og_image: "images/posts/hem-pharma-files-share-acquisition-and-facility-investment-decisions.jpg"
 ---
 
@@ -25,6 +25,8 @@ Figures derived from HEM Pharma’s regulatory filing show revenue growth of +26
 
 *Correction (2026-12-23): An earlier version said the transaction terms and investment amount were not available and described a purchase of shares in another company. The Nov. 20 filings state both, and the company being acquired is already a subsidiary.*
 
+*Correction (2026-12-27): The source list included news reports about other companies. They have been removed; the text and figures are unchanged.*
+
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
@@ -34,11 +36,9 @@ Figures derived from HEM Pharma’s regulatory filing show revenue growth of +26
 | Operating margin (DART filing) — HEM Pharma Inc. | Operating profit ÷ revenue (latest filed report) | −9.64% | Q3 2026 |
 
 <details class="sources">
-<summary>Sources (5) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (3) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20261120129300008">Yonhap News Agency</a>, 2026-11-20</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261119154000008">Yonhap News Agency</a>, 2026-11-19</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261119163600008">Yonhap News Agency</a>, 2026-11-19</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120900621">DART (Financial Supervisory Service)</a>, 2026-11-20</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120900615">DART (Financial Supervisory Service)</a>, 2026-11-20</li>
 </ul>

@@ -7,7 +7,7 @@ slug: "hansae-mk-plans-share-placement-to-hansae-yes24-holdings"
 keywords: ["한세엠케이", "한세예스24홀딩스", "제3자 배정 유상증자", "전자공시시스템", "영업이익률"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261116156000008", "https://www.yna.co.kr/view/AKR20261117153300008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117800607", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116002004"], "issue_cluster_id": "c-31e0fa3e9805"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261116156000008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117800607", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116002004"], "issue_cluster_id": "c-31e0fa3e9805"}
 og_image: "images/posts/hansae-mk-plans-share-placement-to-hansae-yes24-holdings.jpg"
 ---
 
@@ -23,6 +23,8 @@ og_image: "images/posts/hansae-mk-plans-share-placement-to-hansae-yes24-holdings
 
 *정정(2026-12-23): 처음 게시된 글은 신주 발행의 조달액, 주식 수, 발행가를 알 수 없다고 적고 자금 조달로 설명했다. 회사의 11월 16일 공시에는 세 가지가 모두 나와 있으며, 주식 대금은 대여금과 상계해 새 현금이 들어오지 않는다.*
 
+*정정(2026-12-27): 출처 목록에 다른 회사를 다룬 기사가 들어 있어 뺐습니다. 본문과 수치는 그대로입니다.*
+
 <!-- syndicator:derived-data -->
 ## 데이터로 보기
 
@@ -32,10 +34,9 @@ og_image: "images/posts/hansae-mk-plans-share-placement-to-hansae-yes24-holdings
 | 영업이익률(DART 공시) — 한세엠케이 | 영업이익 ÷ 매출액(최근 공시 기준) | −6.79% | Q3 2026 |
 
 <details class="sources">
-<summary>Sources (4) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (3) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20261116156000008">Yonhap News Agency</a>, 2026-11-16</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261117153300008">Yonhap News Agency</a>, 2026-11-17</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261117800607">DART (Financial Supervisory Service)</a>, 2026-11-17</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116002004">DART (Financial Supervisory Service)</a>, 2026-11-16</li>
 </ul>

@@ -7,7 +7,7 @@ slug: "creosg-to-convert-curo-holdings-loans-into-equity"
 keywords: ["CreoSG", "Curo Holdings", "KOSDAQ", "share issuance", "debt conversion"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261015117000008", "https://www.yna.co.kr/view/AKR20261015116800008", "https://www.yna.co.kr/view/AKR20261015120200008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261015900354"], "issue_cluster_id": "c-83a14f875518"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261015116800008", "https://www.yna.co.kr/view/AKR20261015120200008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261015900354"], "issue_cluster_id": "c-83a14f875518"}
 og_image: "images/posts/creosg-to-convert-curo-holdings-loans-into-equity.jpg"
 ---
 
@@ -23,6 +23,8 @@ Curo is identified in the filing as CreoSG’s largest shareholder. If the issua
 
 CreoSG’s latest filed results cover an earlier period, not this transaction. Its regulatory filing shows revenue growth of **+15.9% (Q2 2025 → Q2 2026)** and an operating margin of **−4.3% (Q2 2026)**. Those figures provide context for the company taking shares in place of repayment of its loan.
 
+*Correction (2026-12-27): The source list included a news report about a different company. It has been removed; the text and figures are unchanged.*
+
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
@@ -32,9 +34,8 @@ CreoSG’s latest filed results cover an earlier period, not this transaction. I
 | Operating margin (DART filing) — CreoSG Co.,Ltd. | Operating profit ÷ revenue (latest filed report) | −4.3% | Q2 2026 |
 
 <details class="sources">
-<summary>Sources (4) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (3) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
-<li><a href="https://www.yna.co.kr/view/AKR20261015117000008">Yonhap News Agency</a>, 2026-10-15</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261015116800008">Yonhap News Agency</a>, 2026-10-15</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261015120200008">Yonhap News Agency</a>, 2026-10-15</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261015900354">DART (Financial Supervisory Service)</a>, 2026-10-15</li>

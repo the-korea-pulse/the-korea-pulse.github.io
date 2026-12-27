@@ -7,7 +7,7 @@ slug: "koreas-3-year-treasury-yield-falls-to-3816-ahead-of-bank-of-korea-rate-de
 keywords: ["국고채 3년물", "한국은행", "금융통화위원회", "기준금리", "채권 금리"]
 categories: ["Policy & Regulation"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "gov_press_mofe"], "source_urls": ["https://www.yna.co.kr/view/AKR20260826151200008", "https://www.yna.co.kr/view/AKR20260825092400008", "https://www.yna.co.kr/view/AKR20260824079400008", "https://www.yna.co.kr/view/AKR20260826151251008", "https://www.yna.co.kr/view/AKR20260825148000008", "https://www.yna.co.kr/view/AKR20260824137200008", "https://www.yna.co.kr/view/AKR20260825148051008", "https://www.yna.co.kr/view/AKR20260826085800008", "https://www.yna.co.kr/view/AKR20260824137251008", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000078809"], "issue_cluster_id": "c-ca74f457306f"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ"], "source_urls": ["https://www.yna.co.kr/view/AKR20260826151200008", "https://www.yna.co.kr/view/AKR20260825092400008", "https://www.yna.co.kr/view/AKR20260824079400008", "https://www.yna.co.kr/view/AKR20260826151251008", "https://www.yna.co.kr/view/AKR20260825148000008", "https://www.yna.co.kr/view/AKR20260824137200008", "https://www.yna.co.kr/view/AKR20260825148051008", "https://www.yna.co.kr/view/AKR20260826085800008", "https://www.yna.co.kr/view/AKR20260824137251008"], "issue_cluster_id": "c-ca74f457306f"}
 og_image: "images/posts/koreas-3-year-treasury-yield-falls-to-3816-ahead-of-bank-of-korea-rate-decision.jpg"
 ---
 
@@ -31,6 +31,8 @@ og_image: "images/posts/koreas-3-year-treasury-yield-falls-to-3816-ahead-of-bank
 
 이런 제도적 구조 자체가 시장에는 변수다. 표결이 팽팽하거나 갈리면 소수의견이 향후 정책 방향의 힌트로 읽히기 때문에, 금리 결정 못지않게 표 대결 결과가 금리를 움직일 수 있다. 3년물 금리가 이미 사흘 연속 내린 만큼 완화적 결과에 대한 기대는 상당 부분 가격에 반영됐다고 볼 수 있고, 회의가 다가올수록 강세가 잦아든 것도 바로 그래서다. 결정이 예상에 부합하는 데 그친다면 금리는 현 수준 부근에 머물 수 있지만, 표결 구도나 함께 나오는 통화정책방향 문구에서 예상 밖 내용이 나온다면 이번 주 저점을 다시 시험하게 될 것이다.
 
+*정정(2026-12-27): 출처 목록에 본문에 쓰지 않은 정부 보도자료가 들어 있어 뺐습니다. 본문과 수치는 그대로입니다.*
+
 <!-- syndicator:derived-data -->
 ## 데이터로 보기
 
@@ -39,7 +41,7 @@ og_image: "images/posts/koreas-3-year-treasury-yield-falls-to-3816-ahead-of-bank
 | 기준금리(한국은행) | 직전 기간 대비 증감 | +0.25 %p | 2026-06 → 2026-07 |
 
 <details class="sources">
-<summary>Sources (10) — Yonhap News Agency · Ministry of Economy and Finance</summary>
+<summary>Sources (9) — Yonhap News Agency</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20260826151200008">Yonhap News Agency</a>, 2026-08-26</li>
 <li><a href="https://www.yna.co.kr/view/AKR20260825092400008">Yonhap News Agency</a>, 2026-08-25</li>
@@ -50,7 +52,5 @@ og_image: "images/posts/koreas-3-year-treasury-yield-falls-to-3816-ahead-of-bank
 <li><a href="https://www.yna.co.kr/view/AKR20260825148051008">Yonhap News Agency</a>, 2026-08-25</li>
 <li><a href="https://www.yna.co.kr/view/AKR20260826085800008">Yonhap News Agency</a>, 2026-08-26</li>
 <li><a href="https://www.yna.co.kr/view/AKR20260824137251008">Yonhap News Agency</a>, 2026-08-24</li>
-<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000078809">Ministry of Economy and Finance</a>, 2026-08-03</li>
 </ul>
-<p>출처: 재정경제부 보도자료, 공공누리 제1유형</p>
 </details>

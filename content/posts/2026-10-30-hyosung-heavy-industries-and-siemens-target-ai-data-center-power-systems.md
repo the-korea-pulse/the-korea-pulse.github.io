@@ -7,7 +7,7 @@ slug: "hyosung-heavy-industries-and-siemens-target-ai-data-center-power-systems"
 keywords: ["Hyosung Heavy Industries", "Siemens", "AI data centers", "digital power infrastructure"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_mk", "dart_disclosure", "gov_press_mofe"], "source_urls": ["https://www.yna.co.kr/view/AKR20261030114800003", "https://www.mk.co.kr/news/stock/12191539", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030800927", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079712"], "issue_cluster_id": "c-f3ca793b9e81"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_mk", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261030114800003", "https://www.mk.co.kr/news/stock/12191539", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030800927"], "issue_cluster_id": "c-f3ca793b9e81"}
 og_image: "images/posts/hyosung-heavy-industries-and-siemens-target-ai-data-center-power-systems.jpg"
 ---
 
@@ -21,6 +21,8 @@ The proposed work spans both the infrastructure that delivers electricity and th
 
 Hyosung Heavy Industries enters the effort after a stronger filed quarter. In its regulatory filing, revenue for Q2 2026 was **+10.6%** from Q2 2025, while operating profit was **+60.89%** higher. Its operating margin for Q2 2026 was **15.67%**. Those figures describe Hyosung’s earlier filed performance, not financial results from the Siemens collaboration.
 
+*Correction (2026-12-27): The source list included a government press release this article does not draw on. It has been removed; the text and figures are unchanged.*
+
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
@@ -31,12 +33,11 @@ Hyosung Heavy Industries enters the effort after a stronger filed quarter. In it
 | Operating margin (DART filing) — Hyosung Heavy Industries Corporation | Operating profit ÷ revenue (latest filed report) | 15.67% | Q2 2026 |
 
 <details class="sources">
-<summary>Sources (4) — Yonhap News Agency · Maeil Business Newspaper · DART (Financial Supervisory Service) · Ministry of Economy and Finance</summary>
+<summary>Sources (3) — Yonhap News Agency · Maeil Business Newspaper · DART (Financial Supervisory Service)</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20261030114800003">Yonhap News Agency</a>, 2026-10-30</li>
 <li><a href="https://www.mk.co.kr/news/stock/12191539">Maeil Business Newspaper</a>, 2026-10-30</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261030800927">DART (Financial Supervisory Service)</a>, 2026-10-30</li>
-<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079712">Ministry of Economy and Finance</a>, 2026-10-20</li>
 </ul>
-<p>출처: 금융감독원 전자공시시스템(DART) 출처: 재정경제부 보도자료, 공공누리 제1유형</p>
+<p>출처: 금융감독원 전자공시시스템(DART)</p>
 </details>

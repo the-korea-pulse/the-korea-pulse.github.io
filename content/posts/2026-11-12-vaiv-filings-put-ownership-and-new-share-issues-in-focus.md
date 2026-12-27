@@ -7,7 +7,7 @@ slug: "vaiv-filings-put-ownership-and-new-share-issues-in-focus"
 keywords: ["VAIV company", "KOSDAQ", "share issuance", "management control", "DART"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261112164100008", "https://www.yna.co.kr/view/AKR20261112164200008", "https://www.yna.co.kr/view/AKR20261110126500008", "https://www.yna.co.kr/view/AKR20261110098500008", "https://www.yna.co.kr/view/AKR20261110128100008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112901130", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900980", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000633", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000665"], "issue_cluster_id": "c-4c2032d26aab"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261112164100008", "https://www.yna.co.kr/view/AKR20261112164200008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112901130", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900980", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000633", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000665"], "issue_cluster_id": "c-4c2032d26aab"}
 og_image: "images/posts/vaiv-filings-put-ownership-and-new-share-issues-in-focus.jpg"
 ---
 
@@ -29,6 +29,8 @@ Figures calculated from VAIV’s latest regulatory filing show a **−28.63%** c
 
 *Correction (2026-12-25): An earlier version said the filings and the reported share issues could not be connected, and that investors, prices and terms were not available. VAIV’s Nov. 12 DART filings give them and show that one share issue is tied to the sale of control.*
 
+*Correction (2026-12-27): The source list included news reports about other companies. They have been removed; the text and figures are unchanged.*
+
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
@@ -38,13 +40,10 @@ Figures calculated from VAIV’s latest regulatory filing show a **−28.63%** c
 | Operating margin (DART filing) — VAIV company Inc. | Operating profit ÷ revenue (latest filed report) | −30.89% | Q2 2026 |
 
 <details class="sources">
-<summary>Sources (9) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (6) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20261112164100008">Yonhap News Agency</a>, 2026-11-12</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261112164200008">Yonhap News Agency</a>, 2026-11-12</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261110126500008">Yonhap News Agency</a>, 2026-11-10</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261110098500008">Yonhap News Agency</a>, 2026-11-10</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261110128100008">Yonhap News Agency</a>, 2026-11-10</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112901130">DART (Financial Supervisory Service)</a>, 2026-11-12</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900980">DART (Financial Supervisory Service)</a>, 2026-11-12</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000633">DART (Financial Supervisory Service)</a>, 2026-11-12</li>

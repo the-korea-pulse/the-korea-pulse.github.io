@@ -7,7 +7,7 @@ slug: "doosan-robotics-moves-to-acquire-stake-in-group-investment-fund"
 keywords: ["두산로보틱스", "두산테스나", "신기술투자펀드", "전자공시"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261027151400008", "https://www.yna.co.kr/view/AKR20261027161300008", "https://www.yna.co.kr/view/AKR20261026089100008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800562", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027900472"], "issue_cluster_id": "c-847e06969747"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261027151400008", "https://www.yna.co.kr/view/AKR20261027161300008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800562", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027900472"], "issue_cluster_id": "c-847e06969747"}
 og_image: "images/posts/doosan-robotics-moves-to-acquire-stake-in-group-investment-fund.jpg"
 ---
 
@@ -25,6 +25,8 @@ og_image: "images/posts/doosan-robotics-moves-to-acquire-stake-in-group-investme
 
 *추가(2026-12-25): 두 회사의 10월 27일 DART 공시에 나온 출자액, 지분율, 납입 일정을 더했습니다.*
 
+*정정(2026-12-27): 출처 목록에 다른 회사를 다룬 기사가 들어 있어 뺐습니다. 본문과 수치는 그대로입니다.*
+
 <!-- syndicator:derived-data -->
 ## 데이터로 보기
 
@@ -34,11 +36,10 @@ og_image: "images/posts/doosan-robotics-moves-to-acquire-stake-in-group-investme
 | 영업이익률(DART 공시) — 두산로보틱스 | 영업이익 ÷ 매출액(최근 공시 기준) | −81.57% | Q2 2026 |
 
 <details class="sources">
-<summary>Sources (5) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (4) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20261027151400008">Yonhap News Agency</a>, 2026-10-27</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261027161300008">Yonhap News Agency</a>, 2026-10-27</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261026089100008">Yonhap News Agency</a>, 2026-10-26</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800562">DART (Financial Supervisory Service)</a>, 2026-10-27</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027900472">DART (Financial Supervisory Service)</a>, 2026-10-27</li>
 </ul>

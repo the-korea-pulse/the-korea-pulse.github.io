@@ -7,7 +7,7 @@ slug: "eugene-and-other-listed-firms-move-to-buy-woori-financial-shares"
 keywords: ["Eugene Corp", "Woori Financial Group", "Eugene Investment & Securities", "Tongyang", "Korean stocks"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261201170400008", "https://www.yna.co.kr/view/AKR20261201146600008", "https://www.yna.co.kr/view/AKR20261201160600008", "https://www.yna.co.kr/view/AKR20261201149900008", "https://www.yna.co.kr/view/AKR20261201128900008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900765", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800562", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800459"], "issue_cluster_id": "c-8f4b278819b2"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261201170400008", "https://www.yna.co.kr/view/AKR20261201149900008", "https://www.yna.co.kr/view/AKR20261201128900008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900765", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800562", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800459"], "issue_cluster_id": "c-8f4b278819b2"}
 og_image: "images/posts/eugene-and-other-listed-firms-move-to-buy-woori-financial-shares.jpg"
 ---
 
@@ -29,6 +29,8 @@ Eugene Corp’s regulatory filing shows revenue rose **+5.09%** from Q3 2025 to 
 
 *Correction (2026-12-23): An earlier version described these as planned share purchases. The companies’ Dec. 1 filings show the Woori shares are distributed from the liquidation of a private equity fund, not bought.*
 
+*Correction (2026-12-27): The source list included news reports about other companies. They have been removed; the text and figures are unchanged.*
+
 <!-- syndicator:derived-data -->
 ## By the Numbers
 
@@ -39,11 +41,9 @@ Eugene Corp’s regulatory filing shows revenue rose **+5.09%** from Q3 2025 to 
 | Operating margin (DART filing) — EUGENE Corporation | Operating profit ÷ revenue (latest filed report) | 1.9% | Q3 2026 |
 
 <details class="sources">
-<summary>Sources (9) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (7) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20261201170400008">Yonhap News Agency</a>, 2026-12-01</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261201146600008">Yonhap News Agency</a>, 2026-12-01</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261201160600008">Yonhap News Agency</a>, 2026-12-01</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261201149900008">Yonhap News Agency</a>, 2026-12-01</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261201128900008">Yonhap News Agency</a>, 2026-12-01</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900765">DART (Financial Supervisory Service)</a>, 2026-12-01</li>

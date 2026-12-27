@@ -7,7 +7,7 @@ slug: "hem-pharma-files-share-acquisition-and-facility-investment-decisions"
 keywords: ["에이치이엠파마", "주식 취득", "시설투자", "전자공시시스템"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261120129300008", "https://www.yna.co.kr/view/AKR20261119154000008", "https://www.yna.co.kr/view/AKR20261119163600008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120900621", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120900615"], "issue_cluster_id": "c-335518f32a25"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261120129300008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120900621", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120900615"], "issue_cluster_id": "c-335518f32a25"}
 og_image: "images/posts/hem-pharma-files-share-acquisition-and-facility-investment-decisions.jpg"
 ---
 
@@ -25,6 +25,8 @@ og_image: "images/posts/hem-pharma-files-share-acquisition-and-facility-investme
 
 *정정(2026-12-23): 처음 게시된 글은 거래 조건과 투자 금액이 확인되지 않는다고 적고 타사 주식 취득이라고 설명했다. 11월 20일 공시에는 두 가지가 모두 나와 있으며, 취득 대상은 이미 종속회사다.*
 
+*정정(2026-12-27): 출처 목록에 다른 회사를 다룬 기사들이 들어 있어 뺐습니다. 본문과 수치는 그대로입니다.*
+
 <!-- syndicator:derived-data -->
 ## 데이터로 보기
 
@@ -34,11 +36,9 @@ og_image: "images/posts/hem-pharma-files-share-acquisition-and-facility-investme
 | 영업이익률(DART 공시) — HEM파마 | 영업이익 ÷ 매출액(최근 공시 기준) | −9.64% | Q3 2026 |
 
 <details class="sources">
-<summary>Sources (5) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (3) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20261120129300008">Yonhap News Agency</a>, 2026-11-20</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261119154000008">Yonhap News Agency</a>, 2026-11-19</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261119163600008">Yonhap News Agency</a>, 2026-11-19</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120900621">DART (Financial Supervisory Service)</a>, 2026-11-20</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120900615">DART (Financial Supervisory Service)</a>, 2026-11-20</li>
 </ul>

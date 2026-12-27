@@ -7,7 +7,7 @@ slug: "vaiv-filings-put-ownership-and-new-share-issues-in-focus"
 keywords: ["바이브컴퍼니", "코스닥", "신주 발행", "경영권", "전자공시"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261112164100008", "https://www.yna.co.kr/view/AKR20261112164200008", "https://www.yna.co.kr/view/AKR20261110126500008", "https://www.yna.co.kr/view/AKR20261110098500008", "https://www.yna.co.kr/view/AKR20261110128100008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112901130", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900980", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000633", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000665"], "issue_cluster_id": "c-4c2032d26aab"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261112164100008", "https://www.yna.co.kr/view/AKR20261112164200008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112901130", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900980", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000633", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000665"], "issue_cluster_id": "c-4c2032d26aab"}
 og_image: "images/posts/vaiv-filings-put-ownership-and-new-share-issues-in-focus.jpg"
 ---
 
@@ -29,6 +29,8 @@ og_image: "images/posts/vaiv-filings-put-ownership-and-new-share-issues-in-focus
 
 *정정(2026-12-25): 이전 기사는 공시와 보도된 발행 계획의 연결 관계, 투자자와 발행가, 조건을 확인할 수 없다고 썼습니다. 11월 12일 DART 공시에 모두 나와 있으며, 발행 한 건은 경영권 매각과 묶여 있습니다.*
 
+*정정(2026-12-27): 출처 목록에 다른 회사를 다룬 기사들이 들어 있어 뺐습니다. 본문과 수치는 그대로입니다.*
+
 <!-- syndicator:derived-data -->
 ## 데이터로 보기
 
@@ -38,13 +40,10 @@ og_image: "images/posts/vaiv-filings-put-ownership-and-new-share-issues-in-focus
 | 영업이익률(DART 공시) — 바이브컴퍼니 | 영업이익 ÷ 매출액(최근 공시 기준) | −30.89% | Q2 2026 |
 
 <details class="sources">
-<summary>Sources (9) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (6) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20261112164100008">Yonhap News Agency</a>, 2026-11-12</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261112164200008">Yonhap News Agency</a>, 2026-11-12</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261110126500008">Yonhap News Agency</a>, 2026-11-10</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261110098500008">Yonhap News Agency</a>, 2026-11-10</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261110128100008">Yonhap News Agency</a>, 2026-11-10</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112901130">DART (Financial Supervisory Service)</a>, 2026-11-12</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900980">DART (Financial Supervisory Service)</a>, 2026-11-12</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112000633">DART (Financial Supervisory Service)</a>, 2026-11-12</li>

@@ -7,7 +7,7 @@ slug: "koreas-finance-nominee-lee-hyung-il-puts-inflation-first-housing-for-resi
 keywords: ["이형일", "재정경제부", "물가 안정", "추석 물가 대책", "주택 정책", "인사청문회"]
 categories: ["Policy & Regulation"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "gov_press_mofe", "gov_press_mofe", "gov_press_mofe", "gov_press_mofe"], "source_urls": ["https://www.yna.co.kr/view/AKR20260902109600011", "https://www.yna.co.kr/view/AKR20260902088100002", "https://www.yna.co.kr/view/AKR20260902085000002", "https://www.yna.co.kr/view/AKR20260831112400011", "https://www.yna.co.kr/view/AKR20260902086200002", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079187", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079191", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079168", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079164"], "issue_cluster_id": "c-d8dcf00472f5"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "gov_press_mofe", "gov_press_mofe", "gov_press_mofe"], "source_urls": ["https://www.yna.co.kr/view/AKR20260902109600011", "https://www.yna.co.kr/view/AKR20260902088100002", "https://www.yna.co.kr/view/AKR20260902085000002", "https://www.yna.co.kr/view/AKR20260831112400011", "https://www.yna.co.kr/view/AKR20260902086200002", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079187", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079191", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079168"], "issue_cluster_id": "c-d8dcf00472f5"}
 og_image: "images/posts/koreas-finance-nominee-lee-hyung-il-puts-inflation-first-housing-for-residents.jpg"
 ---
 
@@ -35,6 +35,8 @@ og_image: "images/posts/koreas-finance-nominee-lee-hyung-il-puts-inflation-first
 
 이제 공은 인사청문 절차로 넘어간다. 국회는 추석 추가 대책의 재원을 어떻게 마련할지, 주택 정책에서 "합리적 요구"를 어디까지 수용할 수 있다는 뜻인지 따져 물을 것이다. 재정경제부는 동시에 2027년 예산안을 준비하고 있어, 재정 우선순위에 대한 그의 답변은 청문회장 밖에서도 무게를 갖는다. 부총리라는 직함을 그가 말한 조정자 역할로 실제로 바꿔낼 수 있을지가 임기 초반을 가늠하는 가장 뚜렷한 잣대가 될 것이고, 내각의 다른 구성원들도 바로 그 지점을 지켜볼 것이다.
 
+*정정(2026-12-27): 출처 목록에 본문에 쓰지 않은 정부 보도자료가 들어 있어 뺐습니다. 본문과 수치는 그대로입니다.*
+
 <!-- syndicator:derived-data -->
 ## 데이터로 보기
 
@@ -43,7 +45,7 @@ og_image: "images/posts/koreas-finance-nominee-lee-hyung-il-puts-inflation-first
 | 소비자물가지수(국가데이터처, ECOS 수록) | 직전 기간 대비 증감 | −0.18% | 2026-06 → 2026-07 |
 
 <details class="sources">
-<summary>Sources (9) — Yonhap News Agency · Ministry of Economy and Finance</summary>
+<summary>Sources (8) — Yonhap News Agency · Ministry of Economy and Finance</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20260902109600011">Yonhap News Agency</a>, 2026-09-02</li>
 <li><a href="https://www.yna.co.kr/view/AKR20260902088100002">Yonhap News Agency</a>, 2026-09-02</li>
@@ -53,7 +55,6 @@ og_image: "images/posts/koreas-finance-nominee-lee-hyung-il-puts-inflation-first
 <li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079187">Ministry of Economy and Finance</a>, 2026-09-01</li>
 <li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079191">Ministry of Economy and Finance</a>, 2026-09-01</li>
 <li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079168">Ministry of Economy and Finance</a>, 2026-08-30</li>
-<li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079164">Ministry of Economy and Finance</a>, 2026-08-28</li>
 </ul>
 <p>출처: 재정경제부 보도자료, 공공누리 제1유형</p>
 </details>

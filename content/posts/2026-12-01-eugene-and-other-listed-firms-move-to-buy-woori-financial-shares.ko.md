@@ -7,7 +7,7 @@ slug: "eugene-and-other-listed-firms-move-to-buy-woori-financial-shares"
 keywords: ["유진기업", "우리금융지주", "유진투자증권", "동양", "국내 주식"]
 categories: ["Corporate & Governance"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261201170400008", "https://www.yna.co.kr/view/AKR20261201146600008", "https://www.yna.co.kr/view/AKR20261201160600008", "https://www.yna.co.kr/view/AKR20261201149900008", "https://www.yna.co.kr/view/AKR20261201128900008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900765", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800562", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800459"], "issue_cluster_id": "c-8f4b278819b2"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "dart_disclosure", "dart_disclosure", "dart_disclosure"], "source_urls": ["https://www.yna.co.kr/view/AKR20261201170400008", "https://www.yna.co.kr/view/AKR20261201149900008", "https://www.yna.co.kr/view/AKR20261201128900008", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900765", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800562", "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201800459"], "issue_cluster_id": "c-8f4b278819b2"}
 og_image: "images/posts/eugene-and-other-listed-firms-move-to-buy-woori-financial-shares.jpg"
 ---
 
@@ -27,6 +27,8 @@ og_image: "images/posts/eugene-and-other-listed-firms-move-to-buy-woori-financia
 
 *정정(2026-12-23): 처음 게시된 글은 세 회사의 거래를 주식 매입 계획으로 설명했다. 12월 1일 공시에 따르면 우리금융지주 주식은 PEF 청산에 따라 분배받는 것으로, 사들이는 것이 아니다.*
 
+*정정(2026-12-27): 출처 목록에 다른 회사를 다룬 기사들이 들어 있어 뺐습니다. 본문과 수치는 그대로입니다.*
+
 <!-- syndicator:derived-data -->
 ## 데이터로 보기
 
@@ -37,11 +39,9 @@ og_image: "images/posts/eugene-and-other-listed-firms-move-to-buy-woori-financia
 | 영업이익률(DART 공시) — 유진기업 | 영업이익 ÷ 매출액(최근 공시 기준) | 1.9% | Q3 2026 |
 
 <details class="sources">
-<summary>Sources (9) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
+<summary>Sources (7) — Yonhap News Agency · DART (Financial Supervisory Service)</summary>
 <ul>
 <li><a href="https://www.yna.co.kr/view/AKR20261201170400008">Yonhap News Agency</a>, 2026-12-01</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261201146600008">Yonhap News Agency</a>, 2026-12-01</li>
-<li><a href="https://www.yna.co.kr/view/AKR20261201160600008">Yonhap News Agency</a>, 2026-12-01</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261201149900008">Yonhap News Agency</a>, 2026-12-01</li>
 <li><a href="https://www.yna.co.kr/view/AKR20261201128900008">Yonhap News Agency</a>, 2026-12-01</li>
 <li><a href="https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261201900765">DART (Financial Supervisory Service)</a>, 2026-12-01</li>
