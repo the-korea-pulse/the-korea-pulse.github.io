@@ -14,8 +14,7 @@ In the week of December 21–27, 2026 (W52, **provisional**), KOSPI and KOSDAQ l
 
 <figure class="data-chart">
 <div class="data-chart-desktop">
-<svg viewBox="0 0 640 270" role="img" aria-labelledby="dart-ca-d-en-title dart-ca-d-en-desc" style="width:100%;height:auto;display:block;font-family:inherit">
-<title id="dart-ca-d-en-title">Weekly Capital Raising vs. Shareholder Return Decisions (52 Weeks)</title>
+<svg viewBox="0 0 640 270" role="img" aria-label="Weekly Capital Raising vs. Shareholder Return Decisions (52 Weeks)" aria-describedby="dart-ca-d-en-desc" style="width:100%;height:auto;display:block;font-family:inherit">
 <desc id="dart-ca-d-en-desc">Weekly counts of KOSPI and KOSDAQ capital-raising decisions (rights offerings and convertible bonds) versus shareholder-return decisions (treasury share purchases and share cancellations) from 2026-W01 to 2026-W52.</desc>
 <rect x="0" y="0" width="640" height="270" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="56.0" y1="22.0" x2="76.0" y2="22.0" stroke="var(--link, #7048e8)" stroke-width="2.5"/>
@@ -41,8 +40,7 @@ In the week of December 21–27, 2026 (W52, **provisional**), KOSPI and KOSDAQ l
 </svg>
 </div>
 <div class="data-chart-mobile">
-<svg viewBox="0 0 360 252" role="img" aria-labelledby="dart-ca-m-en-title dart-ca-m-en-desc" style="width:100%;height:auto;display:block;font-family:inherit">
-<title id="dart-ca-m-en-title">Weekly Capital Raising vs. Shareholder Return Decisions (52 Weeks)</title>
+<svg viewBox="0 0 360 252" role="img" aria-label="Weekly Capital Raising vs. Shareholder Return Decisions (52 Weeks)" aria-describedby="dart-ca-m-en-desc" style="width:100%;height:auto;display:block;font-family:inherit">
 <desc id="dart-ca-m-en-desc">Weekly counts of KOSPI and KOSDAQ capital-raising decisions (rights offerings and convertible bonds) versus shareholder-return decisions (treasury share purchases and share cancellations) from 2026-W01 to 2026-W52.</desc>
 <rect x="0" y="0" width="360" height="252" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="44.0" y1="18.0" x2="62.0" y2="18.0" stroke="var(--link, #7048e8)" stroke-width="2.5"/>
@@ -236,7 +234,7 @@ Only initial (non-amended) KOSPI and KOSDAQ filings matching the exact DART disc
 
 - [Sangsangin approves cancellation of all its treasury shares](/posts/sangsangin-approves-cancellation-of-all-its-treasury-shares/) (2026-12-22)
 - [Hyundai E&C Wins Papua New Guinea LNG Construction Project](/posts/hyundai-ec-wins-papua-new-guinea-lng-construction-project/) (2026-12-21)
-- [Daewoo E&C wins Papua New Guinea LNG facilities contract](/posts/daewoo-ec-wins-papua-new-guinea-lng-facilities-contract/) (2026-12-18)
+- [Daewoo E&C wins Papua New Guinea LNG facilities contract](/reports/daewoo-ec-wins-papua-new-guinea-lng-facilities-contract/) (2026-12-18)
 - [KOSDAQ firms turn to private share placements for funding](/posts/kosdaq-firms-turn-to-private-share-placements-for-funding/) (2026-12-02)
 - [KS Industry, Dream Insight and UDM Tech Plan Share Placements](/posts/ks-industry-dream-insight-and-udm-tech-plan-share-placements/) (2026-11-26)
 - [Hansae MK plans share placement to Hansae Yes24 Holdings](/posts/hansae-mk-plans-share-placement-to-hansae-yes24-holdings/) (2026-11-17)

@@ -14,8 +14,7 @@ dataset: {"name": "2026년 한국 상장사 자금 조달·주주환원 결정 �
 
 <figure class="data-chart">
 <div class="data-chart-desktop">
-<svg viewBox="0 0 640 270" role="img" aria-labelledby="dart-ca-d-ko-title dart-ca-d-ko-desc" style="width:100%;height:auto;display:block;font-family:inherit">
-<title id="dart-ca-d-ko-title">최근 52주 상장사 자금 조달 대 주주환원 결정 건수 추이</title>
+<svg viewBox="0 0 640 270" role="img" aria-label="최근 52주 상장사 자금 조달 대 주주환원 결정 건수 추이" aria-describedby="dart-ca-d-ko-desc" style="width:100%;height:auto;display:block;font-family:inherit">
 <desc id="dart-ca-d-ko-desc">2026-W01부터 2026-W52까지 코스피·코스닥 상장사의 자금 조달(유상증자·전환사채)과 주주환원(자기주식 취득·주식 소각) 주간 결정 건수</desc>
 <rect x="0" y="0" width="640" height="270" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="56.0" y1="22.0" x2="76.0" y2="22.0" stroke="var(--link, #7048e8)" stroke-width="2.5"/>
@@ -41,8 +40,7 @@ dataset: {"name": "2026년 한국 상장사 자금 조달·주주환원 결정 �
 </svg>
 </div>
 <div class="data-chart-mobile">
-<svg viewBox="0 0 360 252" role="img" aria-labelledby="dart-ca-m-ko-title dart-ca-m-ko-desc" style="width:100%;height:auto;display:block;font-family:inherit">
-<title id="dart-ca-m-ko-title">최근 52주 상장사 자금 조달 대 주주환원 결정 건수 추이</title>
+<svg viewBox="0 0 360 252" role="img" aria-label="최근 52주 상장사 자금 조달 대 주주환원 결정 건수 추이" aria-describedby="dart-ca-m-ko-desc" style="width:100%;height:auto;display:block;font-family:inherit">
 <desc id="dart-ca-m-ko-desc">2026-W01부터 2026-W52까지 코스피·코스닥 상장사의 자금 조달(유상증자·전환사채)과 주주환원(자기주식 취득·주식 소각) 주간 결정 건수</desc>
 <rect x="0" y="0" width="360" height="252" rx="8" fill="var(--surface-panel, transparent)" stroke="var(--border-light, #e5e5e5)"/>
 <line x1="44.0" y1="18.0" x2="62.0" y2="18.0" stroke="var(--link, #7048e8)" stroke-width="2.5"/>
@@ -236,7 +234,7 @@ dataset: {"name": "2026년 한국 상장사 자금 조달·주주환원 결정 �
 
 - [상상인, 보유 자기주식 전량 소각 승인](/ko/posts/sangsangin-approves-cancellation-of-all-its-treasury-shares/) (2026-12-22)
 - [현대건설, 파푸아뉴기니 LNG 하류 설비 공사 수주](/ko/posts/hyundai-ec-wins-papua-new-guinea-lng-construction-project/) (2026-12-21)
-- [대우건설, 파푸아뉴기니 LNG 시설 공사 수주](/ko/posts/daewoo-ec-wins-papua-new-guinea-lng-facilities-contract/) (2026-12-18)
+- [대우건설, 파푸아뉴기니 LNG 시설 공사 수주](/ko/reports/daewoo-ec-wins-papua-new-guinea-lng-facilities-contract/) (2026-12-18)
 - [씨메스 로보틱스·더코디·파인디앤씨, 사모 신주 발행 추진](/ko/posts/kosdaq-firms-turn-to-private-share-placements-for-funding/) (2026-12-02)
 - [케이에스인더스트리·드림인사이트·유디엠텍, 신주 발행 추진](/ko/posts/ks-industry-dream-insight-and-udm-tech-plan-share-placements/) (2026-11-26)
 - [한세엠케이, 한세예스24홀딩스 대상 제3자 배정 유상증자 추진](/ko/posts/hansae-mk-plans-share-placement-to-hansae-yes24-holdings/) (2026-11-17)
