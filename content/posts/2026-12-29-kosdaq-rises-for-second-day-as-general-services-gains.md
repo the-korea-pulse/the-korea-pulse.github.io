@@ -14,13 +14,21 @@ og_image: "images/posts/kosdaq-rises-for-second-day-as-general-services-gains.jp
 
 The Kosdaq rose for a second consecutive session. It reportedly closed at 737.7 points on Dec. 28, up 0.06%, then at 761.8 points on Dec. 29, up 3.27%.
 
+The two gains differed in breadth. On Dec. 28, falling stocks outnumbered rising ones by 1,061 to 599, even as the index edged up. On Dec. 29, 1,165 stocks rose and 523 fell.
+
 ## General services gains on both days
 
 On Dec. 28, the Kosdaq technology growth segment rose 1.64%, while general services gained 0.84%. On Dec. 29, general services rose 5.59% and the Kosdaq TOP 10 index gained 5.57%.
 
 ## Sam Chun Dang Pharm among rising shares
 
-Sam Chun Dang Pharm was among the stocks reported to have risen on Dec. 29. No share price or percentage move was specified for the company.
+Sam Chun Dang Pharm reportedly gained 20.29% on Dec. 29, after rising 3.75% on Dec. 28.
+
+Separately, the company filed a correction on Dec. 29 to a supply contract it signed in 2016 with Breckenridge Pharmaceutical of the United States. The contract covers seven generic eye and ear medicines. Its end date moves from Dec. 29, 2026, to June 30, 2027.
+
+The filing describes the new date as when the company expects to finish talks on the remaining milestones, not as a confirmed completion date. It cites a switch from overseas contract manufacturing to in-house production and a business reorganization at the partner. The company has received $450,000 of the $6.725 million in milestone payments, or 6.7%.
+
+*Correction (2026-12-29): An earlier version said no percentage move was specified for Sam Chun Dang Pharm. The cited market report gives a 20.29% gain. Details of the company’s Dec. 29 filing were also added.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers
