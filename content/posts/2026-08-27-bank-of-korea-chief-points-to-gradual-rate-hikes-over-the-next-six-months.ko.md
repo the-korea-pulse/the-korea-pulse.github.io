@@ -4,6 +4,8 @@ date: "2026-08-27"
 draft: false
 description: "한국은행 금융통화위원회가 6대 1로 두 회의 연속 기준금리를 올린 가운데 신현송 총재는 향후 6개월 점진적 인상을 예고했으며, 위원들의 점도표 전망 상단은 연 3.50%까지 높아졌다."
 slug: "bank-of-korea-chief-points-to-gradual-rate-hikes-over-the-next-six-months"
+url: "/ko/reports/bank-of-korea-chief-points-to-gradual-rate-hikes-over-the-next-six-months/"
+aliases: ["/posts/bank-of-korea-chief-points-to-gradual-rate-hikes-over-the-next-six-months/"]
 keywords: ["한국은행", "기준금리", "신현송", "금융통화위원회", "통화정책"]
 categories: ["Policy & Regulation"]
 media_type: "news"

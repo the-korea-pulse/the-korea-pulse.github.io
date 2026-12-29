@@ -4,6 +4,8 @@ date: "2026-09-06"
 draft: false
 description: "The Bank of Korea lifted its base rate 25bp to 3.00% on August 27, its second straight hike, returning policy to a level last seen in late 2024."
 slug: "bank-of-korea-raises-base-rate-to-300-completing-a-two-step-reversal"
+url: "/reports/bank-of-korea-raises-base-rate-to-300-completing-a-two-step-reversal/"
+aliases: ["/posts/bank-of-korea-raises-base-rate-to-300-completing-a-two-step-reversal/"]
 keywords: ["Bank of Korea", "base rate", "interest rates", "monetary policy", "Korea economy"]
 categories: ["Corporate & Governance"]
 media_type: "news"

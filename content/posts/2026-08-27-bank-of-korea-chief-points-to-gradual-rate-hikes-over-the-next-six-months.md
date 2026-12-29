@@ -4,6 +4,8 @@ date: "2026-08-27"
 draft: false
 description: "After a 6-1 vote for a second straight rate increase, Governor Hyun Song Shin says he expects gradual hikes ahead, with board forecasts topping out at 3.50%."
 slug: "bank-of-korea-chief-points-to-gradual-rate-hikes-over-the-next-six-months"
+url: "/reports/bank-of-korea-chief-points-to-gradual-rate-hikes-over-the-next-six-months/"
+aliases: ["/posts/bank-of-korea-chief-points-to-gradual-rate-hikes-over-the-next-six-months/"]
 keywords: ["Bank of Korea", "interest rates", "Hyun Song Shin", "monetary policy", "Korea economy"]
 categories: ["Policy & Regulation"]
 media_type: "news"

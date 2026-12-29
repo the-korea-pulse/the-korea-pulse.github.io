@@ -4,6 +4,8 @@ date: "2026-12-24"
 draft: false
 description: "KOSPI closed between 5,173.41 and 5,290.34 from Dec. 21 to 24, with autos, securities, construction and pharma stocks rotating into the lead."
 slug: "kospi-holds-above-5100-as-autos-brokers-and-builders-take-turns-leading"
+url: "/reports/kospi-holds-above-5100-as-autos-brokers-and-builders-take-turns-leading/"
+aliases: ["/posts/kospi-holds-above-5100-as-autos-brokers-and-builders-take-turns-leading/"]
 keywords: ["KOSPI", "Korean stocks", "Hyundai Motor", "SK Square", "sector rotation", "securities stocks"]
 categories: ["Corporate & Governance"]
 media_type: "news"

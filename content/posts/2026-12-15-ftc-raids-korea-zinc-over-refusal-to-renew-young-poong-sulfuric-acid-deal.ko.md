@@ -4,6 +4,8 @@ date: "2026-12-15"
 draft: false
 description: "공정거래위원회가 영풍과의 황산 처리 대행 계약 갱신을 부당하게 거절했다는 의혹과 관련해 고려아연에 대한 현장조사를 벌였다."
 slug: "ftc-raids-korea-zinc-over-refusal-to-renew-young-poong-sulfuric-acid-deal"
+url: "/ko/reports/ftc-raids-korea-zinc-over-refusal-to-renew-young-poong-sulfuric-acid-deal/"
+aliases: ["/posts/ftc-raids-korea-zinc-over-refusal-to-renew-young-poong-sulfuric-acid-deal/"]
 keywords: ["고려아연", "영풍", "공정거래위원회", "황산", "계약 갱신 거절", "공정거래법"]
 categories: ["Corporate & Governance"]
 media_type: "news"
