@@ -4,6 +4,8 @@ date: "2026-09-06"
 draft: false
 description: "한국은행 금융통화위원회가 8월 27일 기준금리를 0.25%p 올려 연 3.00%로 되돌렸다. 7월에 이은 두 번 연속 인상으로, 2024년 11월 이후 처음 보는 수준이다."
 slug: "bank-of-korea-raises-base-rate-to-300-completing-a-two-step-reversal"
+url: "/ko/reports/bank-of-korea-raises-base-rate-to-300-completing-a-two-step-reversal/"
+aliases: ["/posts/bank-of-korea-raises-base-rate-to-300-completing-a-two-step-reversal/"]
 keywords: ["한국은행", "기준금리", "금리 인상", "통화정책", "주택담보대출 금리"]
 categories: ["Corporate & Governance"]
 media_type: "news"

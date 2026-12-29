@@ -4,6 +4,8 @@ date: "2026-12-15"
 draft: false
 description: "Korea's antitrust regulator inspected Korea Zinc over claims it unfairly refused to renew a sulfuric acid handling contract with Young Poong."
 slug: "ftc-raids-korea-zinc-over-refusal-to-renew-young-poong-sulfuric-acid-deal"
+url: "/reports/ftc-raids-korea-zinc-over-refusal-to-renew-young-poong-sulfuric-acid-deal/"
+aliases: ["/posts/ftc-raids-korea-zinc-over-refusal-to-renew-young-poong-sulfuric-acid-deal/"]
 keywords: ["Korea Zinc", "Young Poong", "Fair Trade Commission", "sulfuric acid", "contract renewal", "antitrust"]
 categories: ["Corporate & Governance"]
 media_type: "news"

@@ -4,6 +4,8 @@ date: "2026-12-24"
 draft: false
 description: "코스피가 12월 21~24일 4거래일 동안 5173.41~5290.34 사이에서 마감하며 5100선을 지켰고, 자동차·증권·건설·제약주가 번갈아 상승을 이끌었다."
 slug: "kospi-holds-above-5100-as-autos-brokers-and-builders-take-turns-leading"
+url: "/ko/reports/kospi-holds-above-5100-as-autos-brokers-and-builders-take-turns-leading/"
+aliases: ["/posts/kospi-holds-above-5100-as-autos-brokers-and-builders-take-turns-leading/"]
 keywords: ["코스피", "국내 증시", "현대차", "SK스퀘어", "업종 순환매", "증권주"]
 categories: ["Corporate & Governance"]
 media_type: "news"
