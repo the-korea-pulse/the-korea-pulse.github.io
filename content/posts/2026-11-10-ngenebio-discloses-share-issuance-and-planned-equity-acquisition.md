@@ -17,15 +17,17 @@ NGeneBio has disclosed a decision to issue new shares and a separate decision to
 
 The money comes from SH Healthcare Investment No. 1, the largest shareholder, in two placements at 1,000 won a share, the par value. One sells 2,000,000 shares for 2 billion won to repay debt, with payment due Nov. 23. The other sells 6,000,000 shares for 6 billion won for operating funds, with payment due April 1, 2027; its reference price was 746.14 won, below par. Both lots are locked up for a year, and together they equal 49.73% of the 16,086,583 shares outstanding beforehand.
 
-The purchase is all 22,000 shares of Solar AM Holdings for 2 billion won in cash, 6.71% of NGeneBio’s equity, due to close on Nov. 23. Set up on Jan. 16, Solar AM does engineering, procurement and construction of solar plants, electrical work and power generation, and has not yet completed a first fiscal year. A shareholders’ meeting on Dec. 21, with a Nov. 25 record date, has one item: appointing Solar AM Holdings Chief Executive Lee Young-wook as a director.
+The purchase is all 22,000 shares of Solar AM Holdings for 2 billion won in cash, 6.71% of NGeneBio’s equity, due to close on Nov. 23. Set up on Jan. 16, Solar AM does engineering, procurement and construction of solar plants, electrical work and power generation, and has not yet completed a first fiscal year. NGeneBio says the purchase is meant to expand its renewable energy business and take it into building and running solar plants. A shareholders’ meeting on Dec. 21, with a Nov. 25 record date, has one item: appointing Solar AM Holdings Chief Executive Lee Young-wook as a director.
 
 ## Growth and margin in the latest filed quarter
 
-The company’s regulatory filing shows revenue increased **+573.76% (Q2 2025 → Q2 2026)**. Its operating margin was **−9.52% (Q2 2026)**. The figures give investors context for the financing decision, but do not indicate how the new funds will be used or what return the acquisition may produce.
+The company’s regulatory filing shows revenue increased **+573.76% (Q2 2025 → Q2 2026)**. Its operating margin was **−9.52% (Q2 2026)**.
 
 *Update (2026-12-25): Added the amounts, prices, dates and meeting agenda from NGeneBio’s Nov. 10 DART filings.*
 
 *Correction (2026-12-27): The source list included a DART filing and news reports about other companies. They have been removed; the text and figures are unchanged.*
+
+*Update (2026-12-29): Added the stated purpose of the acquisition and removed a sentence suggesting the use of the new funds was not known.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

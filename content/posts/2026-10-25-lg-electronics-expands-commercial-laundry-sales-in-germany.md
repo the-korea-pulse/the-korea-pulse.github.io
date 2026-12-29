@@ -15,13 +15,15 @@ LG Electronics has secured a deal to supply commercial laundry appliances to a G
 
 ## A commercial customer in Germany
 
-The agreement centers on large-capacity laundry appliances. LG is also promoting management solutions as part of its commercial laundry offering. The reported deal establishes a German customer, but the disclosed details do not give an order value, delivery schedule or number of machines.
+The customer is Schilling, which distributes and installs laundry equipment for laundries and launderettes across Germany. LG will supply its large-capacity LG Professional appliances from November. It is reportedly the first time LG has supplied commercial machines of 20 kilograms or more in Germany. LG is also promoting management solutions as part of its commercial laundry offering.
 
 ## The broader business push
 
-Commercial laundry sales extend LG’s appliance business beyond household buyers and into purchases by companies that operate or provide laundry services. The German agreement is one step in that expansion; its financial contribution cannot yet be assessed from the deal details reported.
+Commercial laundry sales extend LG’s appliance business beyond household buyers and into purchases by companies that operate or provide laundry services. The German agreement is one step in that expansion. LG’s commercial washer sales in Europe reportedly rose about 20% from a year earlier in the first nine months of 2026.
 
 LG Electronics’ regulatory filing provides company-wide context. Revenue rose +14.91% from Q2 2025 to Q2 2026, while operating profit rose +146.96% over the same period. Its operating margin was 6.63% in Q2 2026. Those figures cover LG Electronics as a whole and do not measure sales from the German agreement.
+
+*Correction (2026-12-29): An earlier version said the disclosed details gave no delivery schedule. The cited reports say supply starts in November. The customer’s name and LG’s European sales growth were also added.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

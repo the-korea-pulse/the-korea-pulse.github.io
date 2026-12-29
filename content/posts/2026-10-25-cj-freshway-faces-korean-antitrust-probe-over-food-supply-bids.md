@@ -2,7 +2,7 @@
 title: "CJ Freshway Faces Korean Antitrust Probe Over Food Supply Bids"
 date: "2026-10-25"
 draft: false
-description: "Korea’s Fair Trade Commission is investigating suspected bid collusion involving CJ Freshway. An investigation is not a finding of wrongdoing."
+description: "Korea’s Fair Trade Commission is investigating suspected bid collusion involving CJ Freshway. The company denies the allegation."
 slug: "cj-freshway-faces-korean-antitrust-probe-over-food-supply-bids"
 keywords: ["CJ Freshway", "Fair Trade Commission", "bid collusion", "food supply", "antitrust"]
 categories: ["Policy & Regulation"]
@@ -11,15 +11,19 @@ news: {"dateline": null, "source_names": ["rss_chosunbiz", "rss_yna_econ"], "sou
 og_image: "images/posts/cj-freshway-faces-korean-antitrust-probe-over-food-supply-bids.jpg"
 ---
 
-South Korea’s Fair Trade Commission has begun an on-site investigation of CJ Freshway over suspected collusion in food supply bids. The inquiry concerns an allegation; the reported investigation does not establish that the company violated competition law.
+South Korea’s Fair Trade Commission has inspected CJ Freshway offices over suspected collusion in food supply bids, according to reports. The company denies the allegation, and an investigation is not a finding that it broke competition law.
 
 ## The bids under scrutiny
 
-CJ Freshway operates in food distribution and food services. The reports identify suspected bid collusion as the focus of the commission’s inquiry, but do not specify which tenders are under review or name other companies involved.
+CJ Freshway supplies food ingredients to customers such as schools, public institutions and company cafeterias. Investigators visited its sites, including one in Daegu, from Oct. 20 to 22. The commission is reportedly checking whether the company brought other firms into bids and agreed with them on who would win.
+
+A company representative told reporters the allegation was entirely untrue and said the company had shown during the inspection that it did nothing wrong.
 
 ## Financial context
 
 CJ Freshway’s regulatory filing shows revenue rose **+4.51%** from Q2 2025 to Q2 2026, while operating profit changed **−14.23%** over the same period. Its operating margin was **2.55%** in Q2 2026. Those filed figures describe the company’s financial performance; they do not indicate whether collusion occurred.
+
+*Update (2026-12-29): Added the company’s denial, the inspection dates and the conduct under review, from the cited reports.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers
