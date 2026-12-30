@@ -7,7 +7,7 @@ slug: "koreas-finance-nominee-lee-hyung-il-puts-inflation-first-housing-for-resi
 keywords: ["이형일", "재정경제부", "물가 안정", "추석 물가 대책", "주택 정책", "인사청문회"]
 categories: ["Policy & Regulation"]
 media_type: "news"
-news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "gov_press_mofe", "gov_press_mofe", "gov_press_mofe"], "source_urls": ["https://www.yna.co.kr/view/AKR20260902109600011", "https://www.yna.co.kr/view/AKR20260902088100002", "https://www.yna.co.kr/view/AKR20260902085000002", "https://www.yna.co.kr/view/AKR20260831112400011", "https://www.yna.co.kr/view/AKR20260902086200002", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079187", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079191", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079168"], "issue_cluster_id": "c-d8dcf00472f5"}
+news: {"dateline": null, "source_names": ["rss_yna_econ", "rss_yna_econ", "rss_yna_econ", "gov_press_mofe", "gov_press_mofe", "gov_press_mofe"], "source_urls": ["https://www.yna.co.kr/view/AKR20260902088100002", "https://www.yna.co.kr/view/AKR20260902085000002", "https://www.yna.co.kr/view/AKR20260902086200002", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079187", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079191", "https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079168"], "issue_cluster_id": "c-d8dcf00472f5"}
 og_image: "images/posts/koreas-finance-nominee-lee-hyung-il-puts-inflation-first-housing-for-residents.jpg"
 ---
 
@@ -45,12 +45,10 @@ og_image: "images/posts/koreas-finance-nominee-lee-hyung-il-puts-inflation-first
 | 소비자물가지수(국가데이터처, ECOS 수록) | 직전 기간 대비 증감 | −0.18% | 2026-06 → 2026-07 |
 
 <details class="sources">
-<summary>Sources (8) — Yonhap News Agency · Ministry of Economy and Finance</summary>
+<summary>Sources (6) — Yonhap News Agency · Ministry of Economy and Finance</summary>
 <ul>
-<li><a href="https://www.yna.co.kr/view/AKR20260902109600011">Yonhap News Agency</a>, 2026-09-02</li>
 <li><a href="https://www.yna.co.kr/view/AKR20260902088100002">Yonhap News Agency</a>, 2026-09-02</li>
 <li><a href="https://www.yna.co.kr/view/AKR20260902085000002">Yonhap News Agency</a>, 2026-09-02</li>
-<li><a href="https://www.yna.co.kr/view/AKR20260831112400011">Yonhap News Agency</a>, 2026-08-31</li>
 <li><a href="https://www.yna.co.kr/view/AKR20260902086200002">Yonhap News Agency</a>, 2026-09-02</li>
 <li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079187">Ministry of Economy and Finance</a>, 2026-09-01</li>
 <li><a href="https://mofe.go.kr/nw/nes/detailNesDtaView.do?searchBbsId=MOSFBBS_000000000028&menuNo=4010100&searchNttId=MOSF_000000000079191">Ministry of Economy and Finance</a>, 2026-09-01</li>
