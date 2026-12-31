@@ -232,6 +232,7 @@ dataset: {"name": "2026년 한국 상장사 자금 조달·주주환원 결정 �
 
 ## 관련 기사
 
+- [유한양행, 지아이이노베이션 알레르기 후보물질 3종 도입…최대 5035억 원](/ko/reports/yuhan-licenses-three-allergy-candidates-from-gi-innovation/) (2026-12-28)
 - [상상인, 보유 자기주식 전량 소각 승인](/ko/posts/sangsangin-approves-cancellation-of-all-its-treasury-shares/) (2026-12-22)
 - [현대건설, 파푸아뉴기니 LNG 하류 설비 공사 수주](/ko/posts/hyundai-ec-wins-papua-new-guinea-lng-construction-project/) (2026-12-21)
 - [대우건설, 파푸아뉴기니 LNG 시설 공사 수주](/ko/reports/daewoo-ec-wins-papua-new-guinea-lng-facilities-contract/) (2026-12-18)

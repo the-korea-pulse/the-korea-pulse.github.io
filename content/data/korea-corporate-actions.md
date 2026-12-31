@@ -232,6 +232,7 @@ Only initial (non-amended) KOSPI and KOSDAQ filings matching the exact DART disc
 
 ## Related Articles
 
+- [Yuhan licenses three allergy candidates for up to ₩503.5 billion](/reports/yuhan-licenses-three-allergy-candidates-from-gi-innovation/) (2026-12-28)
 - [Sangsangin approves cancellation of all its treasury shares](/posts/sangsangin-approves-cancellation-of-all-its-treasury-shares/) (2026-12-22)
 - [Hyundai E&C Wins Papua New Guinea LNG Construction Project](/posts/hyundai-ec-wins-papua-new-guinea-lng-construction-project/) (2026-12-21)
 - [Daewoo E&C wins Papua New Guinea LNG facilities contract](/reports/daewoo-ec-wins-papua-new-guinea-lng-facilities-contract/) (2026-12-18)
