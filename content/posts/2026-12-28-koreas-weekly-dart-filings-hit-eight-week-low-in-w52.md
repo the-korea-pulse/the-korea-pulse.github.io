@@ -1,5 +1,5 @@
 ---
-title: "Korea’s Weekly DART Filings Hit Eight-Week Low in W52"
+title: "Korea’s DART Received 2,843 Filings in First Count for Week 52"
 date: "2026-12-28"
 draft: false
 description: "DART received 2,843 filings across 328 types in 2026-W52, with ownership reports leading a less concentrated mix."
@@ -12,11 +12,11 @@ news: {"dateline": null, "source_names": ["dart_digest"], "source_urls": ["https
 og_image: "images/posts/koreas-weekly-dart-filings-hit-eight-week-low-in-w52.jpg"
 ---
 
-[DART](https://dart.fss.or.kr) received 2,843 filings across 328 types in 2026-W52, the lowest filing count in an eight-week window. The total was 32.8% below the eight-week average of 4,231. The count was taken on December 28 and may rise as further filings are received.
+[DART](https://dart.fss.or.kr) received 2,843 filings across 328 types in 2026-W52, according to a first count taken on December 28. That was 32.8% below the average of 4,231 for the eight weeks from W45, each as first counted. DART has kept adding entries since: by December 31 the week stood at 3,166.
 
 ## An uneven eight-week run
 
-Weekly volume fell from 5,552 filings in W51 to 2,843 in W52. Across the full W45–W52 window, the change was a more modest 5.3% decline from W45’s 3,002 filings. W52’s low therefore follows substantial swings during the period rather than a steady weekly fall.
+Weekly volume fell from 5,552 filings in W51 to 2,843 in W52. Across the full W45–W52 window, the change was a more modest 5.3% decline from W45’s 3,002 filings. The drop therefore follows substantial swings during the period rather than a steady weekly fall.
 
 ## Ownership reports lead a broader mix
 
@@ -30,6 +30,8 @@ An investment trust manager submitted 44 filings, the most of any filer. Hana Se
 
 <!-- syndicator:related-links -->
 Previous weeks: [Shareholder Record Dates Dominate Korea’s 5,552 Weekly Filings](https://pulse.koreasignals.com/posts/shareholder-record-dates-dominate-koreas-5552-weekly-filings/), [Korea’s DART Received 3,728 Filings in Week 50](https://pulse.koreasignals.com/reports/koreas-dart-received-3728-filings-in-week-50/), and [Korea’s DART Received 4,348 Filings in Week 49](https://pulse.koreasignals.com/posts/koreas-dart-received-4348-filings-in-week-49/). Full weekly series: [South Korea corporate filings data](https://pulse.koreasignals.com/data/korea-corporate-filings/).
+
+*Correction (2026-12-31): The original headline and text called W52 the lowest of the eight weeks. That held only for the December 28 first count. By December 31 the W52 total had risen to 3,166, above W45’s 3,062 at the same stage and its latest total of 3,093, so W52 is now the second-lowest week.*
 
 <!-- syndicator:derived-data -->
 ## By the Numbers

@@ -276,7 +276,7 @@ dataset: {"name": "2026년 한국 기업 DART 주간 공시 지표", "descriptio
 
 ## 관련 기사
 
-- [DART 주간 공시 2,843건, 8주 만에 최저](/ko/reports/koreas-weekly-dart-filings-hit-eight-week-low-in-w52/) (2026-12-28)
+- [2026년 52주차 DART 공시, 첫 집계 2,843건](/ko/reports/koreas-weekly-dart-filings-hit-eight-week-low-in-w52/) (2026-12-28)
 - [2026년 51주차 공시 5,552건, 주주명부 기준일 공시 최다](/ko/posts/shareholder-record-dates-dominate-koreas-5552-weekly-filings/) (2026-12-21)
 - [2026년 50주차 DART 공시 3,728건…기준일 관련 466건](/ko/reports/koreas-dart-received-3728-filings-in-week-50/) (2026-12-14)
 - [2026년 49주차 다트 공시 4,348건 접수](/ko/posts/koreas-dart-received-4348-filings-in-week-49/) (2026-12-07)

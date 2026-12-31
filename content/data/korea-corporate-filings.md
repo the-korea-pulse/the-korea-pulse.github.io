@@ -276,7 +276,7 @@ Over the past 52 weeks, weekly filing counts ranged from **1,654** (2026-W08) to
 
 ## Related Articles
 
-- [Korea’s Weekly DART Filings Hit Eight-Week Low in W52](/reports/koreas-weekly-dart-filings-hit-eight-week-low-in-w52/) (2026-12-28)
+- [Korea’s DART Received 2,843 Filings in First Count for Week 52](/reports/koreas-weekly-dart-filings-hit-eight-week-low-in-w52/) (2026-12-28)
 - [Shareholder Record Dates Dominate Korea’s 5,552 Weekly Filings](/posts/shareholder-record-dates-dominate-koreas-5552-weekly-filings/) (2026-12-21)
 - [Korea’s DART Received 3,728 Filings in Week 50](/reports/koreas-dart-received-3728-filings-in-week-50/) (2026-12-14)
 - [Korea’s DART Received 4,348 Filings in Week 49](/posts/koreas-dart-received-4348-filings-in-week-49/) (2026-12-07)
